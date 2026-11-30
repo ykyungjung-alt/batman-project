@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-30 09:00:20",
+    "last_updated": "2026-11-30 16:58:18",
     "match_details": {
         "3068897": {
             "match_code": "3068897",
@@ -101,10 +101,16 @@
                     ],
                     "away": [
                         {
+                            "league": "FA컵",
+                            "match_time": "2026-12-06 11:00:00",
+                            "teams": "12.06 2026 vs 상하이 하이강 vs 윈난 유쿤 vs 5 일",
+                            "interval": "시작전"
+                        },
+                        {
                             "league": "AFC 챔피언스리그",
                             "match_time": "2027-02-09 10:00:00",
                             "teams": "02.09 2027 vs 상하이 하이강 vs 포트 MTI FC vs 70 일",
-                            "interval": "시작전"
+                            "interval": "70 일"
                         },
                         {
                             "league": "AFC 챔피언스리그",
@@ -644,7 +650,7 @@
                 "match_time_display": "2026-12-01 05:00",
                 "stadium": "RCDE Stadium",
                 "home_stadium": "RCDE Stadium",
-                "weather": ""
+                "weather": "구름 많음,  12℃～13℃"
             },
             "home": "에스파뇰",
             "away": "헤타페",
@@ -653,7 +659,7 @@
                     {
                         "team_type": "홈팀 리그전적",
                         "sub_category": "최근전적",
-                        "rank": "11",
+                        "rank": "12",
                         "team": "에스파뇰",
                         "played": "13",
                         "win": "4",
@@ -837,7 +843,7 @@
                 "match_time_display": "2026-12-01 02:30",
                 "stadium": "Stadio Via del Mare",
                 "home_stadium": "Stadio Via del Mare",
-                "weather": ""
+                "weather": "구름 많음,  5℃～6℃"
             },
             "home": "레체",
             "away": "아탈란타",
@@ -1030,7 +1036,7 @@
                 "match_time_display": "2026-12-01 04:45",
                 "stadium": "Sardegna Arena",
                 "home_stadium": "Sardegna Arena",
-                "weather": ""
+                "weather": "구름 많음,  8℃～9℃"
             },
             "home": "칼리아리",
             "away": "AC 밀란",
@@ -1053,7 +1059,7 @@
                     {
                         "team_type": "원정팀 리그전적",
                         "sub_category": "최근전적",
-                        "rank": "4",
+                        "rank": "5",
                         "team": "AC 밀란",
                         "played": "12",
                         "win": "8",
@@ -1223,7 +1229,7 @@
                 "match_time_display": "2026-12-01 04:30",
                 "stadium": "New carlostier Stadium",
                 "home_stadium": "New carlostier Stadium",
-                "weather": ""
+                "weather": "구름 조금,  9°C"
             },
             "home": "R. 오비에도",
             "away": "셀타비고 B",
