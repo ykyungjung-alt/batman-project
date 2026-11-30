@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-30 02:42:33",
+    "last_updated": "2026-11-30 09:00:20",
     "match_details": {
         "3068897": {
             "match_code": "3068897",
@@ -1372,6 +1372,92 @@
                             "interval": "20 일"
                         }
                     ]
+                }
+            }
+        },
+        "3118106": {
+            "match_code": "3118106",
+            "head_info": {
+                "league": "리그 1",
+                "round": "",
+                "match_time_raw": "11/30/2026 5:00:00 PM",
+                "match_time_display": "2026-12-01 02:00",
+                "stadium": "",
+                "home_stadium": "-",
+                "weather": ""
+            },
+            "home": "겐드림",
+            "away": "폼피어",
+            "meta_details": {
+                "rankings": [],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "5승 4무 1패",
+                        "goals_per_game": "1.40",
+                        "conceded_per_game": "1.00"
+                    },
+                    "away_summary": {
+                        "recent_record": "4승 3무 3패",
+                        "goals_per_game": "1.30",
+                        "conceded_per_game": "0.90"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [
+                        "승 0 (0%)",
+                        "무승부 4 (80%)",
+                        "승 1 (20%)",
+                        "0.40",
+                        "경기당 득점",
+                        "0.80"
+                    ],
+                    "matches": [
+                        {
+                            "row_data": [
+                                "MAU D12026.02.11",
+                                "폼피어",
+                                "0-0",
+                                "겐드림"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "MAU D12025.10.26",
+                                "겐드림",
+                                "0-0",
+                                "폼피어"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "MAU D12025.03.03",
+                                "폼피어",
+                                "3-1",
+                                "겐드림"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "MAU D12024.10.25",
+                                "겐드림",
+                                "0-0",
+                                "폼피어"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "MAU D12023.11.25",
+                                "폼피어",
+                                "1-1",
+                                "겐드림"
+                            ]
+                        }
+                    ]
+                },
+                "fixtures": {
+                    "home": [],
+                    "away": []
                 }
             }
         }
