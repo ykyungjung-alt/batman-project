@@ -1,630 +1,640 @@
 {
-    "last_updated": "2026-12-02 00:01:43",
+    "last_updated": "2026-12-02 22:03:28",
     "match_details": {
-        "3068903": {
-            "match_code": "3068903",
+        "3003972": {
+            "match_code": "3003972",
             "head_info": {
-                "league": "AFC 챔피언스리그",
+                "league": "잉글랜드 프리미어리그",
                 "round": ""
             },
-            "home": "전북",
-            "away": "감바 오사카",
+            "home": "첼시",
+            "away": "크리스탈팰리스",
             "meta_details": {
                 "recent_form": {
                     "form_title": "최근 전적",
-                    "home_team_name": "전북",
+                    "home_team_name": "첼시",
                     "home_matches": [
                         {
-                            "league": "KOR D1",
-                            "match_time": "2026.11.29",
-                            "teams": "울산 vs 전북",
-                            "ft_scores": [
-                                "1",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격C(1.60)/방어D(1.40)"
-                        },
-                        {
-                            "league": "ACLE",
-                            "match_time": "2026.11.25",
-                            "teams": "가시마 vs 전북",
+                            "league": "ENG PR",
+                            "match_time": "2026.11.27",
+                            "teams": "노팅엄 vs 첼시",
                             "ft_scores": [
                                 "3",
-                                "0"
+                                "2"
                             ],
-                            "opponent_tier_info": "공격B(2.00)/방어D(1.30)"
+                            "opponent_tier_info": "공격D(0.90)/방어D(1.40)"
                         },
                         {
-                            "league": "KOR D1",
+                            "league": "ENG PR",
                             "match_time": "2026.11.21",
-                            "teams": "전북 vs 서울",
-                            "ft_scores": [
-                                "0",
-                                "1"
-                            ],
-                            "opponent_tier_info": "공격C(1.50)/방어D(1.30)"
-                        },
-                        {
-                            "league": "KOR D1",
-                            "match_time": "2026.11.08",
-                            "teams": "강원 vs 전북",
-                            "ft_scores": [
-                                "3",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격D(0.70)/방어C(0.90)"
-                        },
-                        {
-                            "league": "ACLE",
-                            "match_time": "2026.11.03",
-                            "teams": "전북 vs 조호르 DT",
-                            "ft_scores": [
-                                "2",
-                                "0"
-                            ],
-                            "opponent_tier_info": "공격A(4.10)/방어A(0.40)"
-                        },
-                        {
-                            "league": "KOR D1",
-                            "match_time": "2026.10.31",
-                            "teams": "전북 vs 대전",
-                            "ft_scores": [
-                                "0",
-                                "0"
-                            ],
-                            "opponent_tier_info": "공격B(2.00)/방어C(1.10)"
-                        },
-                        {
-                            "league": "ACLE",
-                            "match_time": "2026.10.27",
-                            "teams": "베이징 궈안 vs 전북",
-                            "ft_scores": [
-                                "2",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격B(2.20)/방어C(0.90)"
-                        },
-                        {
-                            "league": "KOR D1",
-                            "match_time": "2026.10.24",
-                            "teams": "안양 vs 전북",
+                            "teams": "첼시 vs 리즈",
                             "ft_scores": [
                                 "1",
-                                "1"
+                                "4"
+                            ],
+                            "opponent_tier_info": "공격C(1.20)/방어D(1.40)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.11.08",
+                            "teams": "선덜랜드 vs 첼시",
+                            "ft_scores": [
+                                "1",
+                                "0"
                             ],
                             "opponent_tier_info": "공격C(1.10)/방어E(1.80)"
                         },
                         {
-                            "league": "KOR D1",
-                            "match_time": "2026.10.18",
-                            "teams": "전북 vs 제주",
-                            "ft_scores": [
-                                "3",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격C(1.20)/방어C(0.90)"
-                        },
-                        {
-                            "league": "ACLE",
-                            "match_time": "2026.10.14",
-                            "teams": "고베 vs 전북",
+                            "league": "ENG PR",
+                            "match_time": "2026.10.31",
+                            "teams": "첼시 vs 맨체스터 유나이티드",
                             "ft_scores": [
                                 "2",
                                 "0"
                             ],
-                            "opponent_tier_info": "공격C(1.60)/방어C(0.90)"
+                            "opponent_tier_info": "공격C(1.20)/방어E(1.80)"
                         },
                         {
-                            "league": "KOR D1",
-                            "match_time": "2026.10.09",
-                            "teams": "대전 vs 전북",
-                            "ft_scores": [
-                                "2",
-                                "1"
-                            ],
-                            "opponent_tier_info": "공격A(2.30)/방어D(1.50)"
-                        },
-                        {
-                            "league": "KOR D1",
-                            "match_time": "2026.09.20",
-                            "teams": "전북 vs 광주",
-                            "ft_scores": [
-                                "2",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격D(0.90)/방어D(1.60)"
-                        },
-                        {
-                            "league": "ACLE",
-                            "match_time": "2026.09.16",
-                            "teams": "전북 vs 가시와",
-                            "ft_scores": [
-                                "2",
-                                "1"
-                            ],
-                            "opponent_tier_info": "공격C(1.50)/방어C(1.20)"
-                        },
-                        {
-                            "league": "KOR D1",
-                            "match_time": "2026.09.12",
-                            "teams": "전북 vs 서울",
+                            "league": "ENG LC",
+                            "match_time": "2026.10.28",
+                            "teams": "리버풀 vs 첼시",
                             "ft_scores": [
                                 "1",
+                                "1"
+                            ],
+                            "opponent_tier_info": "공격B(2.20)/방어C(1.20)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.10.24",
+                            "teams": "첼시 vs 토트넘",
+                            "ft_scores": [
+                                "0",
                                 "2"
+                            ],
+                            "opponent_tier_info": "공격C(1.40)/방어D(1.60)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.10.17",
+                            "teams": "에버턴 vs 첼시",
+                            "ft_scores": [
+                                "0",
+                                "2"
+                            ],
+                            "opponent_tier_info": "공격B(1.70)/방어B(0.70)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.10.10",
+                            "teams": "첼시 vs 본머스",
+                            "ft_scores": [
+                                "5",
+                                "1"
+                            ],
+                            "opponent_tier_info": "공격A(2.50)/방어D(1.50)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.09.18",
+                            "teams": "브렌트퍼드 vs 첼시",
+                            "ft_scores": [
+                                "3",
+                                "0"
+                            ],
+                            "opponent_tier_info": "공격A(2.90)/방어C(1.10)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.09.12",
+                            "teams": "첼시 vs 헐시티",
+                            "ft_scores": [
+                                "2",
+                                "2"
+                            ],
+                            "opponent_tier_info": "공격D(1.00)/방어B(0.60)"
+                        },
+                        {
+                            "league": "ENG LC",
+                            "match_time": "2026.09.09",
+                            "teams": "첼시 vs 리즈",
+                            "ft_scores": [
+                                "6",
+                                "3"
+                            ],
+                            "opponent_tier_info": "공격B(1.90)/방어B(0.80)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.09.06",
+                            "teams": "아스널 vs 첼시",
+                            "ft_scores": [
+                                "2",
+                                "1"
                             ],
                             "opponent_tier_info": "공격B(1.90)/방어C(1.00)"
                         },
                         {
-                            "league": "KOR D1",
-                            "match_time": "2026.09.09",
-                            "teams": "강원 vs 전북",
+                            "league": "ENG PR",
+                            "match_time": "2026.08.30",
+                            "teams": "첼시 vs 브라이튼",
                             "ft_scores": [
-                                "1",
-                                "1"
+                                "4",
+                                "3"
                             ],
-                            "opponent_tier_info": "공격D(1.00)/방어D(1.30)"
+                            "opponent_tier_info": "공격B(2.20)/방어C(0.90)"
                         },
                         {
-                            "league": "KOR D1",
-                            "match_time": "2026.09.05",
-                            "teams": "전북 vs 포항",
+                            "league": "ENG LC",
+                            "match_time": "2026.08.27",
+                            "teams": "첼시 vs 루턴",
                             "ft_scores": [
                                 "2",
                                 "0"
                             ],
-                            "opponent_tier_info": "공격D(0.90)/방어D(1.60)"
+                            "opponent_tier_info": "공격A(2.30)/방어D(1.40)"
                         },
                         {
-                            "league": "KOR D1",
-                            "match_time": "2026.08.30",
-                            "teams": "인천 vs 전북",
+                            "league": "ENG PR",
+                            "match_time": "2026.08.24",
+                            "teams": "풀럼 vs 첼시",
                             "ft_scores": [
-                                "1",
+                                "2",
+                                "3"
+                            ],
+                            "opponent_tier_info": "공격C(1.10)/방어C(1.10)"
+                        },
+                        {
+                            "league": "INT CF",
+                            "match_time": "2026.08.15",
+                            "teams": "첼시 vs 레알소시에다드",
+                            "ft_scores": [
+                                "3",
                                 "1"
                             ],
-                            "opponent_tier_info": "공격D(1.00)/방어C(1.10)"
+                            "opponent_tier_info": "공격C(1.60)/방어E(1.70)"
                         },
                         {
-                            "league": "KOR D1",
-                            "match_time": "2026.08.25",
-                            "teams": "김천 vs 전북",
+                            "league": "INT CF",
+                            "match_time": "2026.08.09",
+                            "teams": "조호르 DT vs 첼시",
+                            "ft_scores": [
+                                "3",
+                                "3"
+                            ],
+                            "opponent_tier_info": "공격A(3.40)/방어B(0.80)"
+                        },
+                        {
+                            "league": "INT CF",
+                            "match_time": "2026.08.08",
+                            "teams": "첼시 vs AC 밀란",
+                            "ft_scores": [
+                                "3",
+                                "0"
+                            ],
+                            "opponent_tier_info": "공격D(0.90)/방어D(1.50)"
+                        },
+                        {
+                            "league": "INT CF",
+                            "match_time": "2026.08.05",
+                            "teams": "첼시 vs 유벤투스",
                             "ft_scores": [
                                 "0",
-                                "0"
+                                "1"
                             ],
-                            "opponent_tier_info": "공격D(1.00)/방어C(1.00)"
+                            "opponent_tier_info": "공격D(1.00)/방어B(0.50)"
                         },
                         {
-                            "league": "KOR D1",
-                            "match_time": "2026.08.22",
-                            "teams": "전북 vs 울산",
+                            "league": "INT CF",
+                            "match_time": "2026.08.01",
+                            "teams": "첼시 vs 토트넘",
                             "ft_scores": [
                                 "1",
-                                "0"
-                            ],
-                            "opponent_tier_info": "공격C(1.50)/방어D(1.60)"
-                        },
-                        {
-                            "league": "KFAC",
-                            "match_time": "2026.08.19",
-                            "teams": "전북 vs 당진시민축구단",
-                            "ft_scores": [
-                                "2",
                                 "2"
                             ],
-                            "opponent_tier_info": "공격B(2.20)/방어B(0.80)"
+                            "opponent_tier_info": "공격C(1.20)/방어B(0.80)"
                         }
                     ],
-                    "away_team_name": "감바 오사카",
+                    "away_team_name": "크리스탈팰리스",
                     "away_matches": [
                         {
-                            "league": "JPN D1",
+                            "league": "ENG PR",
                             "match_time": "2026.11.29",
-                            "teams": "가와사키 vs 감바 오사카",
-                            "ft_scores": [
-                                "1",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격B(2.10)/방어E(1.80)"
-                        },
-                        {
-                            "league": "ACLE",
-                            "match_time": "2026.11.25",
-                            "teams": "감바 오사카 vs 포트 MTI FC",
+                            "teams": "크리스탈팰리스 vs 헐시티",
                             "ft_scores": [
                                 "2",
-                                "0"
+                                "3"
                             ],
-                            "opponent_tier_info": "공격A(2.30)/방어E(2.40)"
+                            "opponent_tier_info": "공격D(1.00)/방어C(1.20)"
                         },
                         {
-                            "league": "JPN D1",
+                            "league": "UEFA EL",
+                            "match_time": "2026.11.26",
+                            "teams": "크리스탈팰리스 vs 레알소시에다드",
+                            "ft_scores": [
+                                "2",
+                                "1"
+                            ],
+                            "opponent_tier_info": "공격B(2.20)/방어D(1.30)"
+                        },
+                        {
+                            "league": "ENG PR",
                             "match_time": "2026.11.21",
-                            "teams": "감바 오사카 vs 오카야마",
+                            "teams": "코번트리 vs 크리스탈팰리스",
                             "ft_scores": [
-                                "0",
-                                "1"
+                                "3",
+                                "2"
                             ],
-                            "opponent_tier_info": "공격C(1.20)/방어E(1.80)"
+                            "opponent_tier_info": "공격C(1.10)/방어E(1.90)"
                         },
                         {
-                            "league": "JPN D1",
+                            "league": "ENG PR",
                             "match_time": "2026.11.08",
-                            "teams": "감바 오사카 vs 세레소 오사카",
+                            "teams": "크리스탈팰리스 vs 리버풀",
                             "ft_scores": [
-                                "2",
+                                "1",
                                 "3"
                             ],
-                            "opponent_tier_info": "공격B(1.70)/방어D(1.60)"
+                            "opponent_tier_info": "공격B(2.10)/방어D(1.60)"
                         },
                         {
-                            "league": "ACLE",
-                            "match_time": "2026.11.04",
-                            "teams": "포항 vs 감바 오사카",
-                            "ft_scores": [
-                                "3",
-                                "3"
-                            ],
-                            "opponent_tier_info": "공격D(0.80)/방어E(1.70)"
-                        },
-                        {
-                            "league": "JPN D1",
-                            "match_time": "2026.11.01",
-                            "teams": "마치다 vs 감바 오사카",
-                            "ft_scores": [
-                                "0",
-                                "0"
-                            ],
-                            "opponent_tier_info": "공격B(1.70)/방어B(0.50)"
-                        },
-                        {
-                            "league": "ACLE",
-                            "match_time": "2026.10.28",
-                            "teams": "감바 오사카 vs 부리람",
+                            "league": "UEFA EL",
+                            "match_time": "2026.11.05",
+                            "teams": "크리스탈팰리스 vs 호펜하임",
                             "ft_scores": [
                                 "1",
                                 "1"
                             ],
-                            "opponent_tier_info": "공격B(2.00)/방어C(0.90)"
+                            "opponent_tier_info": "공격C(1.60)/방어D(1.60)"
                         },
                         {
-                            "league": "JPN D1",
-                            "match_time": "2026.10.24",
-                            "teams": "감바 오사카 vs 교토",
-                            "ft_scores": [
-                                "2",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격D(0.80)/방어D(1.30)"
-                        },
-                        {
-                            "league": "JPN D1",
-                            "match_time": "2026.10.21",
-                            "teams": "아비스파 후쿠오카 vs 감바 오사카",
-                            "ft_scores": [
-                                "1",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격D(0.80)/방어D(1.60)"
-                        },
-                        {
-                            "league": "JPN D1",
-                            "match_time": "2026.10.17",
-                            "teams": "시미즈 vs 감바 오사카",
-                            "ft_scores": [
-                                "2",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격C(1.20)/방어C(1.10)"
-                        },
-                        {
-                            "league": "ACLE",
-                            "match_time": "2026.10.13",
-                            "teams": "뉴캐슬 제츠 vs 감바 오사카",
-                            "ft_scores": [
-                                "1",
-                                "3"
-                            ],
-                            "opponent_tier_info": "공격B(1.70)/방어E(2.10)"
-                        },
-                        {
-                            "league": "JPN D1",
-                            "match_time": "2026.10.09",
-                            "teams": "가시마 vs 감바 오사카",
+                            "league": "ENG PR",
+                            "match_time": "2026.10.31",
+                            "teams": "토트넘 vs 크리스탈팰리스",
                             "ft_scores": [
                                 "2",
                                 "0"
                             ],
-                            "opponent_tier_info": "공격A(2.60)/방어D(1.50)"
+                            "opponent_tier_info": "공격C(1.40)/방어D(1.40)"
                         },
                         {
-                            "league": "JPN LC",
-                            "match_time": "2026.10.03",
-                            "teams": "가시와 vs 감바 오사카",
+                            "league": "ENG LC",
+                            "match_time": "2026.10.28",
+                            "teams": "풀럼 vs 크리스탈팰리스",
                             "ft_scores": [
-                                "3",
-                                "3"
+                                "0",
+                                "1"
+                            ],
+                            "opponent_tier_info": "공격C(1.40)/방어C(1.20)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.10.25",
+                            "teams": "크리스탈팰리스 vs 뉴캐슬 Utd",
+                            "ft_scores": [
+                                "0",
+                                "2"
+                            ],
+                            "opponent_tier_info": "공격C(1.50)/방어E(1.70)"
+                        },
+                        {
+                            "league": "UEFA EL",
+                            "match_time": "2026.10.22",
+                            "teams": "베식타스 vs 크리스탈팰리스",
+                            "ft_scores": [
+                                "2",
+                                "2"
                             ],
                             "opponent_tier_info": "공격B(2.20)/방어D(1.40)"
                         },
                         {
-                            "league": "JE Cup",
-                            "match_time": "2026.09.23",
-                            "teams": "감바 오사카 vs 도쿠시마",
+                            "league": "ENG PR",
+                            "match_time": "2026.10.18",
+                            "teams": "브라이튼 vs 크리스탈팰리스",
                             "ft_scores": [
                                 "5",
                                 "0"
                             ],
-                            "opponent_tier_info": "공격D(1.00)/방어B(0.80)"
+                            "opponent_tier_info": "공격A(2.90)/방어B(0.70)"
                         },
                         {
-                            "league": "JPN D1",
-                            "match_time": "2026.09.20",
-                            "teams": "감바 오사카 vs 고베",
+                            "league": "UEFA EL",
+                            "match_time": "2026.10.15",
+                            "teams": "리옹 vs 크리스탈팰리스",
                             "ft_scores": [
-                                "0",
+                                "3",
+                                "2"
+                            ],
+                            "opponent_tier_info": "공격B(1.80)/방어B(0.80)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.10.11",
+                            "teams": "크리스탈팰리스 vs 노팅엄",
+                            "ft_scores": [
+                                "3",
                                 "1"
                             ],
-                            "opponent_tier_info": "공격B(1.70)/방어B(0.80)"
+                            "opponent_tier_info": "공격D(0.80)/방어C(1.00)"
                         },
                         {
-                            "league": "ACLE",
-                            "match_time": "2026.09.15",
-                            "teams": "감바 오사카 vs 공안",
+                            "league": "INT CF",
+                            "match_time": "2026.10.03",
+                            "teams": "크리스탈팰리스 vs 브리스톨시티",
+                            "ft_scores": [
+                                "0",
+                                "2"
+                            ],
+                            "opponent_tier_info": "공격C(1.20)/방어D(1.40)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.09.20",
+                            "teams": "리즈 vs 크리스탈팰리스",
+                            "ft_scores": [
+                                "0",
+                                "0"
+                            ],
+                            "opponent_tier_info": "공격A(2.30)/방어C(1.20)"
+                        },
+                        {
+                            "league": "UEFA EL",
+                            "match_time": "2026.09.17",
+                            "teams": "크리스탈팰리스 vs 레흐 포즈난",
                             "ft_scores": [
                                 "4",
-                                "1"
+                                "0"
                             ],
-                            "opponent_tier_info": "공격B(2.00)/방어B(0.50)"
+                            "opponent_tier_info": "공격A(2.70)/방어B(0.80)"
                         },
                         {
-                            "league": "JPN D1",
+                            "league": "ENG PR",
                             "match_time": "2026.09.12",
-                            "teams": "감바 오사카 vs FC 도쿄",
+                            "teams": "크리스탈팰리스 vs 입스위치",
                             "ft_scores": [
-                                "0",
-                                "2"
+                                "2",
+                                "3"
                             ],
-                            "opponent_tier_info": "공격B(2.00)/방어D(1.30)"
+                            "opponent_tier_info": "공격B(1.80)/방어D(1.60)"
                         },
                         {
-                            "league": "JPN D1",
-                            "match_time": "2026.09.06",
-                            "teams": "지바 vs 감바 오사카",
+                            "league": "ENG LC",
+                            "match_time": "2026.09.08",
+                            "teams": "크리스탈팰리스 vs 미들스브로",
+                            "ft_scores": [
+                                "3",
+                                "0"
+                            ],
+                            "opponent_tier_info": "공격B(1.70)/방어D(1.30)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.09.05",
+                            "teams": "풀럼 vs 크리스탈팰리스",
+                            "ft_scores": [
+                                "2",
+                                "3"
+                            ],
+                            "opponent_tier_info": "공격C(1.50)/방어C(1.10)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.08.28",
+                            "teams": "크리스탈팰리스 vs 맨체스터 시티",
+                            "ft_scores": [
+                                "1",
+                                "4"
+                            ],
+                            "opponent_tier_info": "공격B(1.80)/방어C(1.00)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.08.22",
+                            "teams": "에버턴 vs 크리스탈팰리스",
                             "ft_scores": [
                                 "2",
                                 "0"
                             ],
-                            "opponent_tier_info": "공격D(0.80)/방어E(2.30)"
-                        },
-                        {
-                            "league": "JPN D1",
-                            "match_time": "2026.09.02",
-                            "teams": "V-바렌 나가사키 vs 감바 오사카",
-                            "ft_scores": [
-                                "2",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격C(1.20)/방어E(1.80)"
-                        },
-                        {
-                            "league": "JPN D1",
-                            "match_time": "2026.08.29",
-                            "teams": "감바 오사카 vs 산프레체 히로시마",
-                            "ft_scores": [
-                                "0",
-                                "0"
-                            ],
-                            "opponent_tier_info": "공격A(2.70)/방어C(1.20)"
+                            "opponent_tier_info": "공격C(1.40)/방어D(1.30)"
                         }
                     ]
                 },
                 "stadium_form": {
                     "form_title": "구장별 전적",
-                    "home_team_name": "전북",
+                    "home_team_name": "첼시",
                     "home_matches": [
                         {
-                            "league": "KOR D1",
+                            "league": "ENG PR",
                             "match_time": "2026.11.21",
-                            "teams": "전북 vs 서울",
+                            "teams": "첼시 vs 리즈",
                             "ft_scores": [
-                                "0",
-                                "1"
+                                "1",
+                                "4"
                             ],
-                            "opponent_tier_info": "공격C(1.50)/방어D(1.30)"
+                            "opponent_tier_info": "공격C(1.20)/방어D(1.40)"
                         },
                         {
-                            "league": "ACLE",
-                            "match_time": "2026.11.03",
-                            "teams": "전북 vs 조호르 DT",
+                            "league": "ENG PR",
+                            "match_time": "2026.10.31",
+                            "teams": "첼시 vs 맨체스터 유나이티드",
                             "ft_scores": [
                                 "2",
                                 "0"
                             ],
-                            "opponent_tier_info": "공격A(4.10)/방어A(0.40)"
+                            "opponent_tier_info": "공격C(1.20)/방어E(1.80)"
                         },
                         {
-                            "league": "KOR D1",
-                            "match_time": "2026.10.31",
-                            "teams": "전북 vs 대전",
+                            "league": "ENG PR",
+                            "match_time": "2026.10.24",
+                            "teams": "첼시 vs 토트넘",
                             "ft_scores": [
                                 "0",
-                                "0"
+                                "2"
                             ],
-                            "opponent_tier_info": "공격B(2.00)/방어C(1.10)"
+                            "opponent_tier_info": "공격C(1.40)/방어D(1.60)"
                         },
                         {
-                            "league": "KOR D1",
-                            "match_time": "2026.10.18",
-                            "teams": "전북 vs 제주",
+                            "league": "ENG PR",
+                            "match_time": "2026.10.10",
+                            "teams": "첼시 vs 본머스",
+                            "ft_scores": [
+                                "5",
+                                "1"
+                            ],
+                            "opponent_tier_info": "공격A(2.50)/방어D(1.50)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.09.12",
+                            "teams": "첼시 vs 헐시티",
+                            "ft_scores": [
+                                "2",
+                                "2"
+                            ],
+                            "opponent_tier_info": "공격D(1.00)/방어B(0.60)"
+                        },
+                        {
+                            "league": "ENG LC",
+                            "match_time": "2026.09.09",
+                            "teams": "첼시 vs 리즈",
+                            "ft_scores": [
+                                "6",
+                                "3"
+                            ],
+                            "opponent_tier_info": "공격B(1.90)/방어B(0.80)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.08.30",
+                            "teams": "첼시 vs 브라이튼",
+                            "ft_scores": [
+                                "4",
+                                "3"
+                            ],
+                            "opponent_tier_info": "공격B(2.20)/방어C(0.90)"
+                        },
+                        {
+                            "league": "ENG LC",
+                            "match_time": "2026.08.27",
+                            "teams": "첼시 vs 루턴",
+                            "ft_scores": [
+                                "2",
+                                "0"
+                            ],
+                            "opponent_tier_info": "공격A(2.30)/방어D(1.40)"
+                        },
+                        {
+                            "league": "INT CF",
+                            "match_time": "2026.08.15",
+                            "teams": "첼시 vs 레알소시에다드",
                             "ft_scores": [
                                 "3",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격C(1.20)/방어C(0.90)"
-                        },
-                        {
-                            "league": "KOR D1",
-                            "match_time": "2026.09.20",
-                            "teams": "전북 vs 광주",
-                            "ft_scores": [
-                                "2",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격D(0.90)/방어D(1.60)"
-                        },
-                        {
-                            "league": "ACLE",
-                            "match_time": "2026.09.16",
-                            "teams": "전북 vs 가시와",
-                            "ft_scores": [
-                                "2",
                                 "1"
                             ],
-                            "opponent_tier_info": "공격C(1.50)/방어C(1.20)"
+                            "opponent_tier_info": "공격C(1.60)/방어E(1.70)"
                         },
                         {
-                            "league": "KOR D1",
-                            "match_time": "2026.09.12",
-                            "teams": "전북 vs 서울",
+                            "league": "INT CF",
+                            "match_time": "2026.08.08",
+                            "teams": "첼시 vs AC 밀란",
+                            "ft_scores": [
+                                "3",
+                                "0"
+                            ],
+                            "opponent_tier_info": "공격D(0.90)/방어D(1.50)"
+                        },
+                        {
+                            "league": "INT CF",
+                            "match_time": "2026.08.05",
+                            "teams": "첼시 vs 유벤투스",
+                            "ft_scores": [
+                                "0",
+                                "1"
+                            ],
+                            "opponent_tier_info": "공격D(1.00)/방어B(0.50)"
+                        },
+                        {
+                            "league": "INT CF",
+                            "match_time": "2026.08.01",
+                            "teams": "첼시 vs 토트넘",
                             "ft_scores": [
                                 "1",
                                 "2"
                             ],
-                            "opponent_tier_info": "공격B(1.90)/방어C(1.00)"
-                        },
-                        {
-                            "league": "KOR D1",
-                            "match_time": "2026.09.05",
-                            "teams": "전북 vs 포항",
-                            "ft_scores": [
-                                "2",
-                                "0"
-                            ],
-                            "opponent_tier_info": "공격D(0.90)/방어D(1.60)"
-                        },
-                        {
-                            "league": "KOR D1",
-                            "match_time": "2026.08.22",
-                            "teams": "전북 vs 울산",
-                            "ft_scores": [
-                                "1",
-                                "0"
-                            ],
-                            "opponent_tier_info": "공격C(1.50)/방어D(1.60)"
-                        },
-                        {
-                            "league": "KFAC",
-                            "match_time": "2026.08.19",
-                            "teams": "전북 vs 당진시민축구단",
-                            "ft_scores": [
-                                "2",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격B(2.20)/방어B(0.80)"
+                            "opponent_tier_info": "공격C(1.20)/방어B(0.80)"
                         }
                     ],
-                    "away_team_name": "감바 오사카",
+                    "away_team_name": "크리스탈팰리스",
                     "away_matches": [
                         {
-                            "league": "JPN D1",
-                            "match_time": "2026.11.29",
-                            "teams": "가와사키 vs 감바 오사카",
-                            "ft_scores": [
-                                "1",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격B(2.10)/방어E(1.80)"
-                        },
-                        {
-                            "league": "ACLE",
-                            "match_time": "2026.11.04",
-                            "teams": "포항 vs 감바 오사카",
+                            "league": "ENG PR",
+                            "match_time": "2026.11.21",
+                            "teams": "코번트리 vs 크리스탈팰리스",
                             "ft_scores": [
                                 "3",
-                                "3"
+                                "2"
                             ],
-                            "opponent_tier_info": "공격D(0.80)/방어E(1.70)"
+                            "opponent_tier_info": "공격C(1.10)/방어E(1.90)"
                         },
                         {
-                            "league": "JPN D1",
-                            "match_time": "2026.11.01",
-                            "teams": "마치다 vs 감바 오사카",
+                            "league": "ENG PR",
+                            "match_time": "2026.10.31",
+                            "teams": "토트넘 vs 크리스탈팰리스",
+                            "ft_scores": [
+                                "2",
+                                "0"
+                            ],
+                            "opponent_tier_info": "공격C(1.40)/방어D(1.40)"
+                        },
+                        {
+                            "league": "ENG LC",
+                            "match_time": "2026.10.28",
+                            "teams": "풀럼 vs 크리스탈팰리스",
                             "ft_scores": [
                                 "0",
-                                "0"
+                                "1"
                             ],
-                            "opponent_tier_info": "공격B(1.70)/방어B(0.50)"
+                            "opponent_tier_info": "공격C(1.40)/방어C(1.20)"
                         },
                         {
-                            "league": "JPN D1",
-                            "match_time": "2026.10.21",
-                            "teams": "아비스파 후쿠오카 vs 감바 오사카",
-                            "ft_scores": [
-                                "1",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격D(0.80)/방어D(1.60)"
-                        },
-                        {
-                            "league": "JPN D1",
-                            "match_time": "2026.10.17",
-                            "teams": "시미즈 vs 감바 오사카",
+                            "league": "UEFA EL",
+                            "match_time": "2026.10.22",
+                            "teams": "베식타스 vs 크리스탈팰리스",
                             "ft_scores": [
                                 "2",
                                 "2"
-                            ],
-                            "opponent_tier_info": "공격C(1.20)/방어C(1.10)"
-                        },
-                        {
-                            "league": "ACLE",
-                            "match_time": "2026.10.13",
-                            "teams": "뉴캐슬 제츠 vs 감바 오사카",
-                            "ft_scores": [
-                                "1",
-                                "3"
-                            ],
-                            "opponent_tier_info": "공격B(1.70)/방어E(2.10)"
-                        },
-                        {
-                            "league": "JPN D1",
-                            "match_time": "2026.10.09",
-                            "teams": "가시마 vs 감바 오사카",
-                            "ft_scores": [
-                                "2",
-                                "0"
-                            ],
-                            "opponent_tier_info": "공격A(2.60)/방어D(1.50)"
-                        },
-                        {
-                            "league": "JPN LC",
-                            "match_time": "2026.10.03",
-                            "teams": "가시와 vs 감바 오사카",
-                            "ft_scores": [
-                                "3",
-                                "3"
                             ],
                             "opponent_tier_info": "공격B(2.20)/방어D(1.40)"
                         },
                         {
-                            "league": "JPN D1",
-                            "match_time": "2026.09.06",
-                            "teams": "지바 vs 감바 오사카",
+                            "league": "ENG PR",
+                            "match_time": "2026.10.18",
+                            "teams": "브라이튼 vs 크리스탈팰리스",
+                            "ft_scores": [
+                                "5",
+                                "0"
+                            ],
+                            "opponent_tier_info": "공격A(2.90)/방어B(0.70)"
+                        },
+                        {
+                            "league": "UEFA EL",
+                            "match_time": "2026.10.15",
+                            "teams": "리옹 vs 크리스탈팰리스",
+                            "ft_scores": [
+                                "3",
+                                "2"
+                            ],
+                            "opponent_tier_info": "공격B(1.80)/방어B(0.80)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.09.20",
+                            "teams": "리즈 vs 크리스탈팰리스",
+                            "ft_scores": [
+                                "0",
+                                "0"
+                            ],
+                            "opponent_tier_info": "공격A(2.30)/방어C(1.20)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.09.05",
+                            "teams": "풀럼 vs 크리스탈팰리스",
+                            "ft_scores": [
+                                "2",
+                                "3"
+                            ],
+                            "opponent_tier_info": "공격C(1.50)/방어C(1.10)"
+                        },
+                        {
+                            "league": "ENG PR",
+                            "match_time": "2026.08.22",
+                            "teams": "에버턴 vs 크리스탈팰리스",
                             "ft_scores": [
                                 "2",
                                 "0"
                             ],
-                            "opponent_tier_info": "공격D(0.80)/방어E(2.30)"
-                        },
-                        {
-                            "league": "JPN D1",
-                            "match_time": "2026.09.02",
-                            "teams": "V-바렌 나가사키 vs 감바 오사카",
-                            "ft_scores": [
-                                "2",
-                                "2"
-                            ],
-                            "opponent_tier_info": "공격C(1.20)/방어E(1.80)"
+                            "opponent_tier_info": "공격C(1.40)/방어D(1.30)"
                         }
                     ]
                 }
