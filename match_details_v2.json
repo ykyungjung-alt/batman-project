@@ -1,2869 +1,536 @@
 {
-    "last_updated": "2026-12-02 00:55:47",
+    "last_updated": "2026-12-03 00:04:44",
     "match_details": {
-        "3003972": {
-            "match_code": "3003972",
+        "3003978": {
+            "match_code": "3003978",
             "head_info": {
                 "league": "잉글랜드 프리미어리그",
                 "round": "잉글랜드 프리미어리그·  라운드 13",
-                "match_time_raw": "12/2/2026 7:30:00 PM",
-                "match_time_display": "2026-12-03 04:30",
-                "stadium": "Stamford Bridge stadium",
-                "home_stadium": "Stamford Bridge stadium",
+                "match_time_raw": "12/3/2026 8:00:00 PM",
+                "match_time_display": "2026-12-04 05:00",
+                "stadium": "Tottenham Hotspur Stadium",
+                "home_stadium": "Tottenham Hotspur Stadium",
                 "weather": ""
             },
-            "home": "첼시",
-            "away": "크리스탈팰리스",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "11",
-                        "team": "첼시",
-                        "played": "12",
-                        "win": "5",
-                        "draw": "1",
-                        "loss": "6",
-                        "goals_for": "22",
-                        "goals_against": "23",
-                        "goal_diff": "-1",
-                        "points": "16"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "20",
-                        "team": "크리스탈팰리스",
-                        "played": "12",
-                        "win": "2",
-                        "draw": "1",
-                        "loss": "9",
-                        "goals_for": "14",
-                        "goals_against": "30",
-                        "goal_diff": "-16",
-                        "points": "7"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "3승 2무 5패",
-                        "goals_per_game": "1.50",
-                        "conceded_per_game": "1.70"
-                    },
-                    "away_summary": {
-                        "recent_record": "2승 2무 6패",
-                        "goals_per_game": "1.10",
-                        "conceded_per_game": "2.20"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 7 (70%)",
-                        "무승부 3 (30%)",
-                        "승 0 (0%)",
-                        "1.60",
-                        "경기당 득점",
-                        "0.60"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ENG PR2026.01.25",
-                                "크리스탈팰리스",
-                                "1-3",
-                                "첼시"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.08.17",
-                                "첼시",
-                                "0-0",
-                                "크리스탈팰리스"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.01.04",
-                                "크리스탈팰리스",
-                                "1-1",
-                                "첼시"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2024.09.01",
-                                "첼시",
-                                "1-1",
-                                "크리스탈팰리스"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2024.02.12",
-                                "크리스탈팰리스",
-                                "1-3",
-                                "첼시"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2023.12.27",
-                                "첼시",
-                                "2-1",
-                                "크리스탈팰리스"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2023.01.15",
-                                "첼시",
-                                "1-0",
-                                "크리스탈팰리스"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2022.10.01",
-                                "크리스탈팰리스",
-                                "1-2",
-                                "첼시"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG FAC2022.04.17",
-                                "첼시",
-                                "2-0",
-                                "크리스탈팰리스"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2022.02.19",
-                                "크리스탈팰리스",
-                                "0-1",
-                                "첼시"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-05 12:30:00",
-                            "teams": "12.05 2026 vs 첼시 vs 리버풀 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-12 17:30:00",
-                            "teams": "12.12 2026 vs 맨체스터 시티 vs 첼시 vs 10 일",
-                            "interval": "10 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-21 20:00:00",
-                            "teams": "12.21 2026 vs 첼시 vs 아스톤 빌라 vs 19 일",
-                            "interval": "19 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-05 15:00:00",
-                            "teams": "12.05 2026 vs 아스톤 빌라 vs 크리스탈팰리스 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "유로파리그",
-                            "match_time": "2026-12-10 17:45:00",
-                            "teams": "12.10 2026 vs 야기엘로니아 vs 크리스탈팰리스 vs 8 일",
-                            "interval": "8 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-13 19:00:00",
-                            "teams": "12.13 2026 vs 크리스탈팰리스 vs 맨체스터 유나이티드 vs 11 일",
-                            "interval": "11 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3003974": {
-            "match_code": "3003974",
-            "head_info": {
-                "league": "잉글랜드 프리미어리그",
-                "round": "잉글랜드 프리미어리그·  라운드 13",
-                "match_time_raw": "12/2/2026 7:30:00 PM",
-                "match_time_display": "2026-12-03 04:30",
-                "stadium": "Kingston Communications Stadium",
-                "home_stadium": "Kingston Communications Stadium",
-                "weather": ""
-            },
-            "home": "헐시티",
-            "away": "노팅엄",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "9",
-                        "team": "헐시티",
-                        "played": "12",
-                        "win": "4",
-                        "draw": "5",
-                        "loss": "3",
-                        "goals_for": "16",
-                        "goals_against": "13",
-                        "goal_diff": "3",
-                        "points": "17"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "14",
-                        "team": "노팅엄",
-                        "played": "12",
-                        "win": "3",
-                        "draw": "3",
-                        "loss": "6",
-                        "goals_for": "12",
-                        "goals_against": "17",
-                        "goal_diff": "-5",
-                        "points": "12"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "2승 4무 4패",
-                        "goals_per_game": "1.30",
-                        "conceded_per_game": "1.40"
-                    },
-                    "away_summary": {
-                        "recent_record": "3승 2무 5패",
-                        "goals_per_game": "1.00",
-                        "conceded_per_game": "1.40"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 4 (40%)",
-                        "무승부 1 (10%)",
-                        "승 5 (50%)",
-                        "1.20",
-                        "경기당 득점",
-                        "1.60"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ENG LCH2022.05.07",
-                                "헐시티",
-                                "1-1",
-                                "노팅엄"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG LCH2021.12.18",
-                                "노팅엄",
-                                "2-1",
-                                "헐시티"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG LCH2019.12.26",
-                                "헐시티",
-                                "0-2",
-                                "노팅엄"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG LCH2019.10.23",
-                                "노팅엄",
-                                "1-2",
-                                "헐시티"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG LCH2019.03.09",
-                                "노팅엄",
-                                "3-0",
-                                "헐시티"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG LCH2018.11.24",
-                                "헐시티",
-                                "0-2",
-                                "노팅엄"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG LCH2018.02.10",
-                                "노팅엄",
-                                "0-2",
-                                "헐시티"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG FAC2018.01.27",
-                                "헐시티",
-                                "2-1",
-                                "노팅엄"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG LCH2017.10.28",
-                                "헐시티",
-                                "2-3",
-                                "노팅엄"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "INT CF2016.07.30",
-                                "노팅엄",
-                                "1-2",
-                                "헐시티"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-05 15:00:00",
-                            "teams": "12.05 2026 vs 본머스 vs 헐시티 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-14 20:00:00",
-                            "teams": "12.14 2026 vs 헐시티 vs 토트넘 vs 12 일",
-                            "interval": "12 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-19 15:00:00",
-                            "teams": "12.19 2026 vs 맨체스터 시티 vs 헐시티 vs 17 일",
-                            "interval": "17 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-05 17:30:00",
-                            "teams": "12.05 2026 vs 노팅엄 vs 브라이튼 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-13 14:00:00",
-                            "teams": "12.13 2026 vs 선덜랜드 vs 노팅엄 vs 11 일",
-                            "interval": "11 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-20 14:00:00",
-                            "teams": "12.20 2026 vs 노팅엄 vs 에버턴 vs 18 일",
-                            "interval": "18 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3003975": {
-            "match_code": "3003975",
-            "head_info": {
-                "league": "잉글랜드 프리미어리그",
-                "round": "잉글랜드 프리미어리그·  라운드 13",
-                "match_time_raw": "12/2/2026 7:30:00 PM",
-                "match_time_display": "2026-12-03 04:30",
-                "stadium": "Anfield",
-                "home_stadium": "Anfield",
-                "weather": ""
-            },
-            "home": "리버풀",
-            "away": "선덜랜드",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "4",
-                        "team": "리버풀",
-                        "played": "12",
-                        "win": "6",
-                        "draw": "4",
-                        "loss": "2",
-                        "goals_for": "19",
-                        "goals_against": "11",
-                        "goal_diff": "8",
-                        "points": "22"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "18",
-                        "team": "선덜랜드",
-                        "played": "12",
-                        "win": "2",
-                        "draw": "3",
-                        "loss": "7",
-                        "goals_for": "8",
-                        "goals_against": "19",
-                        "goal_diff": "-11",
-                        "points": "9"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "6승 2무 2패",
-                        "goals_per_game": "2.20",
-                        "conceded_per_game": "1.10"
-                    },
-                    "away_summary": {
-                        "recent_record": "2승 4무 4패",
-                        "goals_per_game": "0.70",
-                        "conceded_per_game": "1.30"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 6 (60%)",
-                        "무승부 4 (40%)",
-                        "승 0 (0%)",
-                        "1.60",
-                        "경기당 득점",
-                        "0.80"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "INT CF2026.07.25",
-                                "리버풀",
-                                "4-2",
-                                "선덜랜드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2026.02.11",
-                                "선덜랜드",
-                                "0-1",
-                                "리버풀"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.12.03",
-                                "리버풀",
-                                "1-1",
-                                "선덜랜드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2017.01.02",
-                                "선덜랜드",
-                                "2-2",
-                                "리버풀"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2016.11.26",
-                                "리버풀",
-                                "2-0",
-                                "선덜랜드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2016.02.06",
-                                "리버풀",
-                                "2-2",
-                                "선덜랜드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2015.12.30",
-                                "선덜랜드",
-                                "0-1",
-                                "리버풀"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2015.01.10",
-                                "선덜랜드",
-                                "0-1",
-                                "리버풀"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2014.12.06",
-                                "리버풀",
-                                "0-0",
-                                "선덜랜드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2014.03.26",
-                                "리버풀",
-                                "2-1",
-                                "선덜랜드"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-05 12:30:00",
-                            "teams": "12.05 2026 vs 첼시 vs 리버풀 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "챔피언스리그",
-                            "match_time": "2026-12-09 20:00:00",
-                            "teams": "12.09 2026 vs 리버풀 vs FC 포르투 vs 7 일",
-                            "interval": "7 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-12 15:00:00",
-                            "teams": "12.12 2026 vs 리버풀 vs 리즈 vs 10 일",
-                            "interval": "10 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-06 14:00:00",
-                            "teams": "12.06 2026 vs 뉴캐슬 Utd vs 선덜랜드 vs 4 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "유로파리그",
-                            "match_time": "2026-12-10 20:00:00",
-                            "teams": "12.10 2026 vs AC 밀란 vs 선덜랜드 vs 8 일",
-                            "interval": "8 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-13 14:00:00",
-                            "teams": "12.13 2026 vs 선덜랜드 vs 노팅엄 vs 11 일",
-                            "interval": "11 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3003976": {
-            "match_code": "3003976",
-            "head_info": {
-                "league": "잉글랜드 프리미어리그",
-                "round": "잉글랜드 프리미어리그·  라운드 13",
-                "match_time_raw": "12/2/2026 7:30:00 PM",
-                "match_time_display": "2026-12-03 04:30",
-                "stadium": "Etihad Stadium",
-                "home_stadium": "Etihad Stadium",
-                "weather": ""
-            },
-            "home": "맨체스터 시티",
-            "away": "리즈",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "2",
-                        "team": "맨체스터 시티",
-                        "played": "12",
-                        "win": "7",
-                        "draw": "2",
-                        "loss": "3",
-                        "goals_for": "24",
-                        "goals_against": "16",
-                        "goal_diff": "8",
-                        "points": "23"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "7",
-                        "team": "리즈",
-                        "played": "12",
-                        "win": "5",
-                        "draw": "5",
-                        "loss": "2",
-                        "goals_for": "17",
-                        "goals_against": "9",
-                        "goal_diff": "8",
-                        "points": "20"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "3승 4무 3패",
-                        "goals_per_game": "2.00",
-                        "conceded_per_game": "1.80"
-                    },
-                    "away_summary": {
-                        "recent_record": "4승 3무 3패",
-                        "goals_per_game": "1.70",
-                        "conceded_per_game": "1.30"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 7 (70%)",
-                        "무승부 1 (10%)",
-                        "승 2 (20%)",
-                        "2.70",
-                        "경기당 득점",
-                        "0.90"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ENG PR2026.02.28",
-                                "리즈",
-                                "0-1",
-                                "맨체스터 시티"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.11.29",
-                                "맨체스터 시티",
-                                "3-2",
-                                "리즈"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2023.05.06",
-                                "맨체스터 시티",
-                                "2-1",
-                                "리즈"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2022.12.28",
-                                "리즈",
-                                "1-3",
-                                "맨체스터 시티"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2022.04.30",
-                                "리즈",
-                                "0-4",
-                                "맨체스터 시티"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2021.12.14",
-                                "맨체스터 시티",
-                                "7-0",
-                                "리즈"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2021.04.10",
-                                "맨체스터 시티",
-                                "1-2",
-                                "리즈"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2020.10.03",
-                                "리즈",
-                                "1-1",
-                                "맨체스터 시티"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG FAC2013.02.17",
-                                "맨체스터 시티",
-                                "4-0",
-                                "리즈"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2004.03.22",
-                                "리즈",
-                                "2-1",
-                                "맨체스터 시티"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-05 20:00:00",
-                            "teams": "12.05 2026 vs 브렌트퍼드 vs 맨체스터 시티 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "챔피언스리그",
-                            "match_time": "2026-12-08 20:00:00",
-                            "teams": "12.08 2026 vs 바르셀로나 vs 맨체스터 시티 vs 6 일",
-                            "interval": "6 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-12 17:30:00",
-                            "teams": "12.12 2026 vs 맨체스터 시티 vs 첼시 vs 10 일",
-                            "interval": "10 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-05 15:00:00",
-                            "teams": "12.05 2026 vs 리즈 vs 입스위치 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-12 15:00:00",
-                            "teams": "12.12 2026 vs 리버풀 vs 리즈 vs 10 일",
-                            "interval": "10 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-19 15:00:00",
-                            "teams": "12.19 2026 vs 리즈 vs 풀럼 vs 17 일",
-                            "interval": "17 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3003969": {
-            "match_code": "3003969",
-            "head_info": {
-                "league": "잉글랜드 프리미어리그",
-                "round": "잉글랜드 프리미어리그·  라운드 13",
-                "match_time_raw": "12/2/2026 8:15:00 PM",
-                "match_time_display": "2026-12-03 05:15",
-                "stadium": "Vitality Stadium",
-                "home_stadium": "Vitality Stadium",
-                "weather": ""
-            },
-            "home": "본머스",
-            "away": "브라이튼",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "5",
-                        "team": "본머스",
-                        "played": "12",
-                        "win": "6",
-                        "draw": "3",
-                        "loss": "3",
-                        "goals_for": "20",
-                        "goals_against": "15",
-                        "goal_diff": "5",
-                        "points": "21"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "3",
-                        "team": "브라이튼",
-                        "played": "12",
-                        "win": "7",
-                        "draw": "1",
-                        "loss": "4",
-                        "goals_for": "26",
-                        "goals_against": "10",
-                        "goal_diff": "16",
-                        "points": "22"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "10승 0무 0패",
-                        "goals_per_game": "2.40",
-                        "conceded_per_game": "0.40"
-                    },
-                    "away_summary": {
-                        "recent_record": "5승 2무 3패",
-                        "goals_per_game": "1.50",
-                        "conceded_per_game": "0.70"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 3 (30%)",
-                        "무승부 1 (10%)",
-                        "승 6 (60%)",
-                        "1.20",
-                        "경기당 득점",
-                        "1.50"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ENG PR2026.01.19",
-                                "브라이튼",
-                                "1-1",
-                                "본머스"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.09.13",
-                                "본머스",
-                                "2-1",
-                                "브라이튼"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.02.25",
-                                "브라이튼",
-                                "2-1",
-                                "본머스"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2024.11.23",
-                                "본머스",
-                                "1-2",
-                                "브라이튼"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2024.04.28",
-                                "본머스",
-                                "3-0",
-                                "브라이튼"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2023.09.24",
-                                "브라이튼",
-                                "3-1",
-                                "본머스"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2023.04.04",
-                                "본머스",
-                                "0-2",
-                                "브라이튼"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2023.02.04",
-                                "브라이튼",
-                                "1-0",
-                                "본머스"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2020.01.21",
-                                "본머스",
-                                "3-1",
-                                "브라이튼"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2019.12.28",
-                                "브라이튼",
-                                "2-0",
-                                "본머스"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-05 15:00:00",
-                            "teams": "12.05 2026 vs 본머스 vs 헐시티 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "유로파리그",
-                            "match_time": "2026-12-10 20:00:00",
-                            "teams": "12.10 2026 vs 본머스 vs 플젠 vs 8 일",
-                            "interval": "8 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-13 14:00:00",
-                            "teams": "12.13 2026 vs 아스널 vs 본머스 vs 11 일",
-                            "interval": "11 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-05 17:30:00",
-                            "teams": "12.05 2026 vs 노팅엄 vs 브라이튼 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "유로파 컨퍼런스리그",
-                            "match_time": "2026-12-10 20:00:00",
-                            "teams": "12.10 2026 vs 브라이튼 vs 모나코 vs 8 일",
-                            "interval": "8 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-13 14:00:00",
-                            "teams": "12.13 2026 vs 브라이튼 vs 에버턴 vs 11 일",
-                            "interval": "11 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3003970": {
-            "match_code": "3003970",
-            "head_info": {
-                "league": "잉글랜드 프리미어리그",
-                "round": "잉글랜드 프리미어리그·  라운드 13",
-                "match_time_raw": "12/2/2026 8:15:00 PM",
-                "match_time_display": "2026-12-03 05:15",
-                "stadium": "Villa Park",
-                "home_stadium": "Villa Park",
-                "weather": ""
-            },
-            "home": "아스톤 빌라",
-            "away": "에버턴",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "13",
-                        "team": "아스톤 빌라",
-                        "played": "12",
-                        "win": "3",
-                        "draw": "6",
-                        "loss": "3",
-                        "goals_for": "16",
-                        "goals_against": "19",
-                        "goal_diff": "-3",
-                        "points": "15"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "10",
-                        "team": "에버턴",
-                        "played": "12",
-                        "win": "4",
-                        "draw": "5",
-                        "loss": "3",
-                        "goals_for": "13",
-                        "goals_against": "15",
-                        "goal_diff": "-2",
-                        "points": "17"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "3승 4무 3패",
-                        "goals_per_game": "1.30",
-                        "conceded_per_game": "1.60"
-                    },
-                    "away_summary": {
-                        "recent_record": "5승 2무 3패",
-                        "goals_per_game": "1.20",
-                        "conceded_per_game": "1.30"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 6 (60%)",
-                        "무승부 2 (20%)",
-                        "승 2 (20%)",
-                        "1.40",
-                        "경기당 득점",
-                        "0.60"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ENG PR2026.01.18",
-                                "아스톤 빌라",
-                                "0-1",
-                                "에버턴"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.09.13",
-                                "에버턴",
-                                "0-0",
-                                "아스톤 빌라"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.01.15",
-                                "에버턴",
-                                "0-1",
-                                "아스톤 빌라"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2024.09.14",
-                                "아스톤 빌라",
-                                "3-2",
-                                "에버턴"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2024.01.14",
-                                "에버턴",
-                                "0-0",
-                                "아스톤 빌라"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG LC2023.09.27",
-                                "아스톤 빌라",
-                                "1-2",
-                                "에버턴"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2023.08.20",
-                                "아스톤 빌라",
-                                "4-0",
-                                "에버턴"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2023.02.25",
-                                "에버턴",
-                                "0-2",
-                                "아스톤 빌라"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2022.08.13",
-                                "아스톤 빌라",
-                                "2-1",
-                                "에버턴"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2022.01.22",
-                                "에버턴",
-                                "0-1",
-                                "아스톤 빌라"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-05 15:00:00",
-                            "teams": "12.05 2026 vs 아스톤 빌라 vs 크리스탈팰리스 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "챔피언스리그",
-                            "match_time": "2026-12-08 20:00:00",
-                            "teams": "12.08 2026 vs 아스톤 빌라 vs 파리생제르망 vs 6 일",
-                            "interval": "6 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-13 16:30:00",
-                            "teams": "12.13 2026 vs 코번트리 vs 아스톤 빌라 vs 11 일",
-                            "interval": "11 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-06 14:00:00",
-                            "teams": "12.06 2026 vs 에버턴 vs 풀럼 vs 4 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-13 14:00:00",
-                            "teams": "12.13 2026 vs 브라이튼 vs 에버턴 vs 11 일",
-                            "interval": "11 일"
-                        },
-                        {
-                            "league": "카라바오 컵",
-                            "match_time": "2026-12-17 20:00:00",
-                            "teams": "12.17 2026 vs 플릿우드 vs 에버턴 vs 15 일",
-                            "interval": "15 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3003971": {
-            "match_code": "3003971",
-            "head_info": {
-                "league": "잉글랜드 프리미어리그",
-                "round": "잉글랜드 프리미어리그·  라운드 13",
-                "match_time_raw": "12/2/2026 8:15:00 PM",
-                "match_time_display": "2026-12-03 05:15",
-                "stadium": "Gtech Community Stadium",
-                "home_stadium": "Brentford Community Stadium",
-                "weather": ""
-            },
-            "home": "브렌트퍼드",
-            "away": "아스널",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "6",
-                        "team": "브렌트퍼드",
-                        "played": "12",
-                        "win": "5",
-                        "draw": "5",
-                        "loss": "2",
-                        "goals_for": "24",
-                        "goals_against": "11",
-                        "goal_diff": "13",
-                        "points": "20"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "1",
-                        "team": "아스널",
-                        "played": "12",
-                        "win": "9",
-                        "draw": "2",
-                        "loss": "1",
-                        "goals_for": "19",
-                        "goals_against": "9",
-                        "goal_diff": "10",
-                        "points": "29"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "5승 2무 3패",
-                        "goals_per_game": "2.10",
-                        "conceded_per_game": "1.10"
-                    },
-                    "away_summary": {
-                        "recent_record": "5승 5무 0패",
-                        "goals_per_game": "1.50",
-                        "conceded_per_game": "0.90"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 0 (0%)",
-                        "무승부 3 (30%)",
-                        "승 7 (70%)",
-                        "0.60",
-                        "경기당 득점",
-                        "1.70"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ENG PR2026.02.12",
-                                "브렌트퍼드",
-                                "1-1",
-                                "아스널"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.12.03",
-                                "아스널",
-                                "2-0",
-                                "브렌트퍼드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.04.12",
-                                "아스널",
-                                "1-1",
-                                "브렌트퍼드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.01.01",
-                                "브렌트퍼드",
-                                "1-3",
-                                "아스널"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2024.03.09",
-                                "아스널",
-                                "2-1",
-                                "브렌트퍼드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2023.11.25",
-                                "브렌트퍼드",
-                                "0-1",
-                                "아스널"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG LC2023.09.27",
-                                "브렌트퍼드",
-                                "0-1",
-                                "아스널"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2023.02.11",
-                                "아스널",
-                                "1-1",
-                                "브렌트퍼드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2022.09.18",
-                                "브렌트퍼드",
-                                "0-3",
-                                "아스널"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2022.02.19",
-                                "아스널",
-                                "2-1",
-                                "브렌트퍼드"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-05 20:00:00",
-                            "teams": "12.05 2026 vs 브렌트퍼드 vs 맨체스터 시티 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-12 15:00:00",
-                            "teams": "12.12 2026 vs 풀럼 vs 브렌트퍼드 vs 10 일",
-                            "interval": "10 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-19 12:30:00",
-                            "teams": "12.19 2026 vs 브렌트퍼드 vs 뉴캐슬 Utd vs 17 일",
-                            "interval": "17 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-06 16:30:00",
-                            "teams": "12.06 2026 vs 토트넘 vs 아스널 vs 4 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "챔피언스리그",
-                            "match_time": "2026-12-09 20:00:00",
-                            "teams": "12.09 2026 vs 아스널 vs 레알 마드리드 vs 7 일",
-                            "interval": "7 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-13 14:00:00",
-                            "teams": "12.13 2026 vs 아스널 vs 본머스 vs 11 일",
-                            "interval": "11 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3003977": {
-            "match_code": "3003977",
-            "head_info": {
-                "league": "잉글랜드 프리미어리그",
-                "round": "잉글랜드 프리미어리그·  라운드 13",
-                "match_time_raw": "12/2/2026 8:15:00 PM",
-                "match_time_display": "2026-12-03 05:15",
-                "stadium": "St James Park",
-                "home_stadium": "St James Park",
-                "weather": ""
-            },
-            "home": "뉴캐슬 Utd",
-            "away": "맨체스터 유나이티드",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "12",
-                        "team": "뉴캐슬 Utd",
-                        "played": "12",
-                        "win": "4",
-                        "draw": "4",
-                        "loss": "4",
-                        "goals_for": "16",
-                        "goals_against": "18",
-                        "goal_diff": "-2",
-                        "points": "16"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "19",
-                        "team": "맨체스터 유나이티드",
-                        "played": "12",
-                        "win": "1",
-                        "draw": "5",
-                        "loss": "6",
-                        "goals_for": "14",
-                        "goals_against": "27",
-                        "goal_diff": "-13",
-                        "points": "8"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "3승 2무 5패",
-                        "goals_per_game": "1.10",
-                        "conceded_per_game": "1.70"
-                    },
-                    "away_summary": {
-                        "recent_record": "1승 3무 6패",
-                        "goals_per_game": "1.10",
-                        "conceded_per_game": "2.80"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 6 (60%)",
-                        "무승부 1 (10%)",
-                        "승 3 (30%)",
-                        "1.60",
-                        "경기당 득점",
-                        "0.80"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ENG PR2026.03.04",
-                                "뉴캐슬 Utd",
-                                "2-1",
-                                "맨체스터 유나이티드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.12.26",
-                                "맨체스터 유나이티드",
-                                "1-0",
-                                "뉴캐슬 Utd"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2025.04.13",
-                                "뉴캐슬 Utd",
-                                "4-1",
-                                "맨체스터 유나이티드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2024.12.30",
-                                "맨체스터 유나이티드",
-                                "0-2",
-                                "뉴캐슬 Utd"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2024.05.15",
-                                "맨체스터 유나이티드",
-                                "3-2",
-                                "뉴캐슬 Utd"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2023.12.02",
-                                "뉴캐슬 Utd",
-                                "1-0",
-                                "맨체스터 유나이티드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG LC2023.11.01",
-                                "맨체스터 유나이티드",
-                                "0-3",
-                                "뉴캐슬 Utd"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2023.04.02",
-                                "뉴캐슬 Utd",
-                                "2-0",
-                                "맨체스터 유나이티드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG LC2023.02.26",
-                                "맨체스터 유나이티드",
-                                "2-0",
-                                "뉴캐슬 Utd"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG PR2022.10.16",
-                                "맨체스터 유나이티드",
-                                "0-0",
-                                "뉴캐슬 Utd"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-06 14:00:00",
-                            "teams": "12.06 2026 vs 뉴캐슬 Utd vs 선덜랜드 vs 4 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-12 15:00:00",
-                            "teams": "12.12 2026 vs 입스위치 vs 뉴캐슬 Utd vs 10 일",
-                            "interval": "10 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-19 12:30:00",
-                            "teams": "12.19 2026 vs 브렌트퍼드 vs 뉴캐슬 Utd vs 17 일",
-                            "interval": "17 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-05 15:00:00",
-                            "teams": "12.05 2026 vs 맨체스터 유나이티드 vs 코번트리 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "챔피언스리그",
-                            "match_time": "2026-12-08 20:00:00",
-                            "teams": "12.08 2026 vs 맨체스터 유나이티드 vs RB 라이프치히 vs 6 일",
-                            "interval": "6 일"
-                        },
-                        {
-                            "league": "잉글랜드 프리미어리그",
-                            "match_time": "2026-12-13 19:00:00",
-                            "teams": "12.13 2026 vs 크리스탈팰리스 vs 맨체스터 유나이티드 vs 11 일",
-                            "interval": "11 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3013870": {
-            "match_code": "3013870",
-            "head_info": {
-                "league": "라리가",
-                "round": "라리가·  라운드 23",
-                "match_time_raw": "12/2/2026 6:00:00 PM",
-                "match_time_display": "2026-12-03 03:00",
-                "stadium": "Anoeta",
-                "home_stadium": "Anoeta",
-                "weather": ""
-            },
-            "home": "레알소시에다드",
-            "away": "레알 마드리드",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "6",
-                        "team": "레알소시에다드",
-                        "played": "14",
-                        "win": "7",
-                        "draw": "1",
-                        "loss": "6",
-                        "goals_for": "25",
-                        "goals_against": "27",
-                        "goal_diff": "-2",
-                        "points": "22"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "3",
-                        "team": "레알 마드리드",
-                        "played": "14",
-                        "win": "11",
-                        "draw": "0",
-                        "loss": "3",
-                        "goals_for": "34",
-                        "goals_against": "13",
-                        "goal_diff": "21",
-                        "points": "33"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "4승 2무 4패",
-                        "goals_per_game": "2.20",
-                        "conceded_per_game": "1.60"
-                    },
-                    "away_summary": {
-                        "recent_record": "9승 0무 1패",
-                        "goals_per_game": "3.10",
-                        "conceded_per_game": "1.20"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 2 (20%)",
-                        "무승부 0 (0%)",
-                        "승 8 (80%)",
-                        "1.00",
-                        "경기당 득점",
-                        "2.10"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "SPA D12026.08.26",
-                                "레알 마드리드",
-                                "4-1",
-                                "레알소시에다드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA D12026.02.14",
-                                "레알 마드리드",
-                                "4-1",
-                                "레알소시에다드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA D12025.09.13",
-                                "레알소시에다드",
-                                "1-2",
-                                "레알 마드리드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA D12025.05.24",
-                                "레알 마드리드",
-                                "2-0",
-                                "레알소시에다드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA CUP2025.04.01",
-                                "레알 마드리드",
-                                "3-4",
-                                "레알소시에다드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA CUP2025.02.26",
-                                "레알소시에다드",
-                                "0-1",
-                                "레알 마드리드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA D12024.09.14",
-                                "레알소시에다드",
-                                "0-2",
-                                "레알 마드리드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA D12024.04.26",
-                                "레알소시에다드",
-                                "0-1",
-                                "레알 마드리드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA D12023.09.17",
-                                "레알 마드리드",
-                                "2-1",
-                                "레알소시에다드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA D12023.05.02",
-                                "레알소시에다드",
-                                "2-0",
-                                "레알 마드리드"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "라리가",
-                            "match_time": "2026-12-05 17:30:00",
-                            "teams": "12.05 2026 vs 비야레알 vs 레알소시에다드 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "유로파리그",
-                            "match_time": "2026-12-10 20:00:00",
-                            "teams": "12.10 2026 vs 레알소시에다드 vs 토렌세 vs 8 일",
-                            "interval": "8 일"
-                        },
-                        {
-                            "league": "라리가",
-                            "match_time": "2026-12-13 17:30:00",
-                            "teams": "12.13 2026 vs 레알소시에다드 vs 헤타페 vs 11 일",
-                            "interval": "11 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "라리가",
-                            "match_time": "2026-12-06 15:15:00",
-                            "teams": "12.06 2026 vs 아틀레틱 빌바오 vs 레알 마드리드 vs 4 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "챔피언스리그",
-                            "match_time": "2026-12-09 20:00:00",
-                            "teams": "12.09 2026 vs 아스널 vs 레알 마드리드 vs 7 일",
-                            "interval": "7 일"
-                        },
-                        {
-                            "league": "라리가",
-                            "match_time": "2026-12-13 20:00:00",
-                            "teams": "12.13 2026 vs 레알 마드리드 vs 오사수나 vs 11 일",
-                            "interval": "11 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3013868": {
-            "match_code": "3013868",
-            "head_info": {
-                "league": "라리가",
-                "round": "라리가·  라운드 23",
-                "match_time_raw": "12/2/2026 8:30:00 PM",
-                "match_time_display": "2026-12-03 05:30",
-                "stadium": "Spotify Camp Nou",
-                "home_stadium": "Spotify Camp Nou",
-                "weather": ""
-            },
-            "home": "바르셀로나",
-            "away": "AT 마드리드",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "1",
-                        "team": "바르셀로나",
-                        "played": "14",
-                        "win": "13",
-                        "draw": "0",
-                        "loss": "1",
-                        "goals_for": "56",
-                        "goals_against": "16",
-                        "goal_diff": "40",
-                        "points": "39"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "2",
-                        "team": "AT 마드리드",
-                        "played": "14",
-                        "win": "11",
-                        "draw": "1",
-                        "loss": "2",
-                        "goals_for": "29",
-                        "goals_against": "12",
-                        "goal_diff": "17",
-                        "points": "34"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "8승 0무 2패",
-                        "goals_per_game": "3.50",
-                        "conceded_per_game": "1.50"
-                    },
-                    "away_summary": {
-                        "recent_record": "7승 1무 2패",
-                        "goals_per_game": "1.60",
-                        "conceded_per_game": "0.70"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 7 (70%)",
-                        "무승부 1 (10%)",
-                        "승 2 (20%)",
-                        "2.10",
-                        "경기당 득점",
-                        "1.60"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "SPA D12026.11.08",
-                                "AT 마드리드",
-                                "1-2",
-                                "바르셀로나"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "UEFA CL2026.04.14",
-                                "AT 마드리드",
-                                "1-2",
-                                "바르셀로나"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "UEFA CL2026.04.08",
-                                "바르셀로나",
-                                "0-2",
-                                "AT 마드리드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA D12026.04.04",
-                                "AT 마드리드",
-                                "1-2",
-                                "바르셀로나"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA CUP2026.03.03",
-                                "바르셀로나",
-                                "3-0",
-                                "AT 마드리드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA CUP2026.02.12",
-                                "AT 마드리드",
-                                "4-0",
-                                "바르셀로나"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA D12025.12.02",
-                                "바르셀로나",
-                                "3-1",
-                                "AT 마드리드"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA CUP2025.04.02",
-                                "AT 마드리드",
-                                "0-1",
-                                "바르셀로나"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA D12025.03.16",
-                                "AT 마드리드",
-                                "2-4",
-                                "바르셀로나"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "SPA CUP2025.02.25",
-                                "바르셀로나",
-                                "4-4",
-                                "AT 마드리드"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "라리가",
-                            "match_time": "2026-12-05 20:00:00",
-                            "teams": "12.05 2026 vs 바르셀로나 vs 셀타비고 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "챔피언스리그",
-                            "match_time": "2026-12-08 20:00:00",
-                            "teams": "12.08 2026 vs 바르셀로나 vs 맨체스터 시티 vs 6 일",
-                            "interval": "6 일"
-                        },
-                        {
-                            "league": "라리가",
-                            "match_time": "2026-12-12 17:30:00",
-                            "teams": "12.12 2026 vs 말라가 vs 바르셀로나 vs 10 일",
-                            "interval": "10 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "라리가",
-                            "match_time": "2026-12-06 20:00:00",
-                            "teams": "12.06 2026 vs AT 마드리드 vs 베티스 vs 4 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "챔피언스리그",
-                            "match_time": "2026-12-09 20:00:00",
-                            "teams": "12.09 2026 vs PSV 에인트호번 vs AT 마드리드 vs 7 일",
-                            "interval": "7 일"
-                        },
-                        {
-                            "league": "라리가",
-                            "match_time": "2026-12-13 13:00:00",
-                            "teams": "12.13 2026 vs AT 마드리드 vs 발렌시아 vs 11 일",
-                            "interval": "11 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3069056": {
-            "match_code": "3069056",
-            "head_info": {
-                "league": "AFC 챔피언스리그 2",
-                "round": "",
-                "match_time_raw": "12/3/2026 10:00:00 AM",
-                "match_time_display": "2026-12-03 19:00",
-                "stadium": "Coopers Stadium",
-                "home_stadium": "Coopers Stadium",
-                "weather": ""
-            },
-            "home": "애들레이드 유나이티드",
-            "away": "빠툼 유나이티드",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "AUS D1-12",
-                        "team": "애들레이드 유나이티드",
-                        "played": "4",
-                        "win": "0",
-                        "draw": "1",
-                        "loss": "3",
-                        "goals_for": "5",
-                        "goals_against": "12",
-                        "goal_diff": "-7",
-                        "points": "1"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "THA PR-10",
-                        "team": "빠툼 유나이티드",
-                        "played": "8",
-                        "win": "3",
-                        "draw": "3",
-                        "loss": "2",
-                        "goals_for": "12",
-                        "goals_against": "8",
-                        "goal_diff": "4",
-                        "points": "12"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "4승 1무 5패",
-                        "goals_per_game": "2.20",
-                        "conceded_per_game": "2.40"
-                    },
-                    "away_summary": {
-                        "recent_record": "4승 2무 4패",
-                        "goals_per_game": "1.50",
-                        "conceded_per_game": "1.00"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 1 (100%)",
-                        "무승부 0 (0%)",
-                        "승 0 (0%)",
-                        "2.00",
-                        "경기당 득점",
-                        "1.00"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ACL22026.10.15",
-                                "빠툼 유나이티드",
-                                "1-2",
-                                "애들레이드 유나이티드"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "호주 A리그",
-                            "match_time": "2026-12-06 02:00:00",
-                            "teams": "12.06 2026 vs 웰링턴 피닉스 vs 애들레이드 유나이티드 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "호주 A리그",
-                            "match_time": "2026-12-11 08:40:00",
-                            "teams": "12.11 2026 vs 애들레이드 유나이티드 vs 맥아서 FC vs 8 일",
-                            "interval": "8 일"
-                        },
-                        {
-                            "league": "호주 A리그",
-                            "match_time": "2026-12-15 08:30:00",
-                            "teams": "12.15 2026 vs 애들레이드 유나이티드 vs 브리즈번 로어 vs 12 일",
-                            "interval": "12 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "타이리그 1",
-                            "match_time": "2026-12-07 12:00:00",
-                            "teams": "12.07 2026 vs 쁘라쭈압 vs 빠툼 유나이티드 vs 4 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "타이리그 1",
-                            "match_time": "2026-12-13 11:30:00",
-                            "teams": "12.13 2026 vs 우타이타니 vs 빠툼 유나이티드 vs 10 일",
-                            "interval": "10 일"
-                        },
-                        {
-                            "league": "타이리그 1",
-                            "match_time": "2026-12-20 12:00:00",
-                            "teams": "12.20 2026 vs 빠툼 유나이티드 vs 포트 MTI FC vs 17 일",
-                            "interval": "17 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3069057": {
-            "match_code": "3069057",
-            "head_info": {
-                "league": "AFC 챔피언스리그 2",
-                "round": "",
-                "match_time_raw": "12/3/2026 10:00:00 AM",
-                "match_time_display": "2026-12-03 19:00",
-                "stadium": "Clementi Stadium",
-                "home_stadium": "Clementi Stadium",
-                "weather": ""
-            },
-            "home": "라이언 시티",
-            "away": "다푸",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "SIN D1-1",
-                        "team": "라이언 시티",
-                        "played": "8",
-                        "win": "7",
-                        "draw": "1",
-                        "loss": "0",
-                        "goals_for": "29",
-                        "goals_against": "4",
-                        "goal_diff": "25",
-                        "points": "22"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "HK PR-4",
-                        "team": "다푸",
-                        "played": "8",
-                        "win": "4",
-                        "draw": "1",
-                        "loss": "3",
-                        "goals_for": "17",
-                        "goals_against": "13",
-                        "goal_diff": "4",
-                        "points": "13"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "10승 0무 0패",
-                        "goals_per_game": "3.60",
-                        "conceded_per_game": "0.20"
-                    },
-                    "away_summary": {
-                        "recent_record": "3승 1무 6패",
-                        "goals_per_game": "1.60",
-                        "conceded_per_game": "2.50"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 1 (100%)",
-                        "무승부 0 (0%)",
-                        "승 0 (0%)",
-                        "1.00",
-                        "경기당 득점",
-                        "0.00"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ACL22026.10.15",
-                                "다푸",
-                                "0-1",
-                                "라이언 시티"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "ASEAN 클럽선수권",
-                            "match_time": "2026-12-10 11:00:00",
-                            "teams": "12.10 2026 vs 라이언 시티 vs 페르시브 반둥 vs 7 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "ASEAN 클럽선수권",
-                            "match_time": "2026-12-17 11:00:00",
-                            "teams": "12.17 2026 vs 스바이 리엥 vs 라이언 시티 vs 14 일",
-                            "interval": "14 일"
-                        },
-                        {
-                            "league": "싱가포르 프리미어리그",
-                            "match_time": "2027-02-14 12:30:00",
-                            "teams": "02.14 2027 vs 라이언 시티 vs 알비렉스 니가타 vs 73 일",
-                            "interval": "73 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "홍콩 프리미어리그",
-                            "match_time": "2026-12-12 07:00:00",
-                            "teams": "12.12 2026 vs 다푸 vs 리만 워리어즈 vs 9 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "홍콩 프리미어리그",
-                            "match_time": "2026-12-20 07:00:00",
-                            "teams": "12.20 2026 vs 홍콩 레인저스 vs 다푸 vs 17 일",
-                            "interval": "17 일"
-                        },
-                        {
-                            "league": "홍콩 프리미어리그",
-                            "match_time": "2027-01-10 07:00:00",
-                            "teams": "01.10 2027 vs 샤틴 SA vs 다푸 vs 38 일",
-                            "interval": "38 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3069068": {
-            "match_code": "3069068",
-            "head_info": {
-                "league": "AFC 챔피언스리그 2",
-                "round": "",
-                "match_time_raw": "12/3/2026 10:00:00 AM",
-                "match_time_display": "2026-12-03 19:00",
-                "stadium": "Machida Athletic Stadium",
-                "home_stadium": "Machida Athletic Stadium",
-                "weather": ""
-            },
-            "home": "마치다",
-            "away": "탐파인스",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "JPN D1-3",
-                        "team": "마치다",
-                        "played": "16",
-                        "win": "9",
-                        "draw": "6",
-                        "loss": "1",
-                        "goals_for": "34",
-                        "goals_against": "11",
-                        "goal_diff": "23",
-                        "points": "33"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "SIN D1-2",
-                        "team": "탐파인스",
-                        "played": "8",
-                        "win": "6",
-                        "draw": "1",
-                        "loss": "1",
-                        "goals_for": "19",
-                        "goals_against": "5",
-                        "goal_diff": "14",
-                        "points": "19"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "4승 5무 1패",
-                        "goals_per_game": "0.90",
-                        "conceded_per_game": "0.50"
-                    },
-                    "away_summary": {
-                        "recent_record": "5승 1무 4패",
-                        "goals_per_game": "1.80",
-                        "conceded_per_game": "2.00"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 1 (100%)",
-                        "무승부 0 (0%)",
-                        "승 0 (0%)",
-                        "1.00",
-                        "경기당 득점",
-                        "0.00"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ACL22026.10.15",
-                                "탐파인스",
-                                "0-1",
-                                "마치다"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "J1 리그",
-                            "match_time": "2026-12-06 07:00:00",
-                            "teams": "12.06 2026 vs 마치다 vs 오카야마 vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "천황배",
-                            "match_time": "2026-12-09 11:00:00",
-                            "teams": "12.09 2026 vs 마치다 vs 베르디 vs 6 일",
-                            "interval": "6 일"
-                        },
-                        {
-                            "league": "J1 리그",
-                            "match_time": "2026-12-12 05:00:00",
-                            "teams": "12.12 2026 vs 세레소 오사카 vs 마치다 vs 9 일",
-                            "interval": "9 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "ASEAN 클럽선수권",
-                            "match_time": "2026-12-09 11:00:00",
-                            "teams": "12.09 2026 vs 탐파인스 vs 호치민 vs 6 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "싱가포르 프리미어리그",
-                            "match_time": "2027-02-14 12:30:00",
-                            "teams": "02.14 2027 vs 탐파인스 vs 영 라이온스 vs 73 일",
-                            "interval": "73 일"
-                        },
-                        {
-                            "league": "싱가포르 프리미어리그",
-                            "match_time": "2027-02-21 12:30:00",
-                            "teams": "02.21 2027 vs 게일랑 vs 탐파인스 vs 80 일",
-                            "interval": "80 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3069069": {
-            "match_code": "3069069",
-            "head_info": {
-                "league": "AFC 챔피언스리그 2",
-                "round": "",
-                "match_time_raw": "12/3/2026 10:00:00 AM",
-                "match_time_display": "2026-12-03 19:00",
-                "stadium": "Shanghai Stadium",
-                "home_stadium": "Shanghai Stadium",
-                "weather": ""
-            },
-            "home": "상하이 선화",
-            "away": "스바이 리엥",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "CHA CSL-7",
-                        "team": "상하이 선화",
-                        "played": "30",
-                        "win": "15",
-                        "draw": "5",
-                        "loss": "10",
-                        "goals_for": "67",
-                        "goals_against": "50",
-                        "goal_diff": "17",
-                        "points": "50"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "CPL-1",
-                        "team": "스바이 리엥",
-                        "played": "7",
-                        "win": "5",
-                        "draw": "2",
-                        "loss": "0",
-                        "goals_for": "22",
-                        "goals_against": "5",
-                        "goal_diff": "17",
-                        "points": "17"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "5승 2무 3패",
-                        "goals_per_game": "2.50",
-                        "conceded_per_game": "0.90"
-                    },
-                    "away_summary": {
-                        "recent_record": "7승 2무 1패",
-                        "goals_per_game": "2.70",
-                        "conceded_per_game": "1.20"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 0 (0%)",
-                        "무승부 1 (100%)",
-                        "0.00",
-                        "경기당 득점"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ACL22026.10.15",
-                                "스바이 리엥",
-                                "0-0",
-                                "상하이 선화"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [],
-                    "away": [
-                        {
-                            "league": "CPL",
-                            "match_time": "2026-12-05 12:00:00",
-                            "teams": "12.05 2026 vs Life FC vs 스바이 리엥 vs 2 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "ASEAN 클럽선수권",
-                            "match_time": "2026-12-10 11:00:00",
-                            "teams": "12.10 2026 vs 공안 vs 스바이 리엥 vs 7 일",
-                            "interval": "7 일"
-                        },
-                        {
-                            "league": "CPL",
-                            "match_time": "2026-12-13 12:00:00",
-                            "teams": "12.13 2026 vs Moi Kompong Dewa vs 스바이 리엥 vs 10 일",
-                            "interval": "10 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3069080": {
-            "match_code": "3069080",
-            "head_info": {
-                "league": "AFC 챔피언스리그 2",
-                "round": "",
-                "match_time_raw": "12/3/2026 12:15:00 PM",
-                "match_time_display": "2026-12-03 21:15",
-                "stadium": "Mong Kok Stadium",
-                "home_stadium": "Mong Kok Stadium",
-                "weather": ""
-            },
-            "home": "킷지",
-            "away": "쿠칭 시티 FC",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "HK PR-3",
-                        "team": "킷지",
-                        "played": "7",
-                        "win": "6",
-                        "draw": "1",
-                        "loss": "0",
-                        "goals_for": "21",
-                        "goals_against": "6",
-                        "goal_diff": "15",
-                        "points": "19"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "MAS SL-4",
-                        "team": "쿠칭 시티 FC",
-                        "played": "7",
-                        "win": "5",
-                        "draw": "0",
-                        "loss": "2",
-                        "goals_for": "19",
-                        "goals_against": "7",
-                        "goal_diff": "12",
-                        "points": "15"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "5승 1무 4패",
-                        "goals_per_game": "2.40",
-                        "conceded_per_game": "1.70"
-                    },
-                    "away_summary": {
-                        "recent_record": "5승 2무 3패",
-                        "goals_per_game": "1.80",
-                        "conceded_per_game": "1.00"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 0 (0%)",
-                        "무승부 1 (100%)",
-                        "1.00",
-                        "경기당 득점"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ACL22026.10.15",
-                                "쿠칭 시티 FC",
-                                "1-1",
-                                "킷지"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "홍콩 프리미어리그",
-                            "match_time": "2026-12-13 10:00:00",
-                            "teams": "12.13 2026 vs 이스턴 AA vs 킷지 vs 10 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "홍콩 프리미어리그",
-                            "match_time": "2026-12-20 08:30:00",
-                            "teams": "12.20 2026 vs 홍콩 FC vs 킷지 vs 17 일",
-                            "interval": "17 일"
-                        },
-                        {
-                            "league": "홍콩 프리미어리그",
-                            "match_time": "2027-01-10 10:00:00",
-                            "teams": "01.10 2027 vs 킷지 vs 홍콩 레인저스 vs 38 일",
-                            "interval": "38 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "ASEAN 클럽선수권",
-                            "match_time": "2026-12-09 11:00:00",
-                            "teams": "12.09 2026 vs 쿠칭 시티 FC vs 보르네오 vs 6 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "말레이시아 슈퍼리그",
-                            "match_time": "2026-12-12 12:15:00",
-                            "teams": "12.12 2026 vs 쿠칭 시티 FC vs Star City vs 9 일",
-                            "interval": "9 일"
-                        },
-                        {
-                            "league": "ASEAN 클럽선수권",
-                            "match_time": "2026-12-16 11:00:00",
-                            "teams": "12.16 2026 vs 호치민 vs 쿠칭 시티 FC vs 13 일",
-                            "interval": "13 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3069081": {
-            "match_code": "3069081",
-            "head_info": {
-                "league": "AFC 챔피언스리그 2",
-                "round": "",
-                "match_time_raw": "12/3/2026 12:15:00 PM",
-                "match_time_display": "2026-12-03 21:15",
-                "stadium": "",
-                "home_stadium": "-",
-                "weather": ""
-            },
-            "home": "프놈펜 크라운",
-            "away": "강원",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "CPL-8",
-                        "team": "프놈펜 크라운",
-                        "played": "7",
-                        "win": "1",
-                        "draw": "4",
-                        "loss": "2",
-                        "goals_for": "9",
-                        "goals_against": "10",
-                        "goal_diff": "-1",
-                        "points": "7"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "KOR D1-5",
-                        "team": "강원",
-                        "played": "33",
-                        "win": "11",
-                        "draw": "15",
-                        "loss": "7",
-                        "goals_for": "40",
-                        "goals_against": "30",
-                        "goal_diff": "10",
-                        "points": "48"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "4승 2무 4패",
-                        "goals_per_game": "1.20",
-                        "conceded_per_game": "1.30"
-                    },
-                    "away_summary": {
-                        "recent_record": "4승 2무 4패",
-                        "goals_per_game": "1.60",
-                        "conceded_per_game": "1.60"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 1 (100%)",
-                        "무승부 0 (0%)",
-                        "승 0 (0%)",
-                        "2.00",
-                        "경기당 득점",
-                        "1.00"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ACL22026.10.15",
-                                "강원",
-                                "1-2",
-                                "프놈펜 크라운"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "CPL",
-                            "match_time": "2026-12-06 11:00:00",
-                            "teams": "12.06 2026 vs 프놈펜 크라운 vs Dangkor vs 3 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "CPL",
-                            "match_time": "2026-12-12 12:00:00",
-                            "teams": "12.12 2026 vs 프놈펜 크라운 vs 비사카 vs 9 일",
-                            "interval": "9 일"
-                        },
-                        {
-                            "league": "CPL",
-                            "match_time": "2026-12-19 12:00:00",
-                            "teams": "12.19 2026 vs NagaWorld vs 프놈펜 크라운 vs 16 일",
-                            "interval": "16 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "K리그 1",
-                            "match_time": "2026-12-06 05:00:00",
-                            "teams": "12.06 2026 vs 강원 vs 서울 vs 3 일",
-                            "interval": "시작전"
-                        }
-                    ]
-                }
-            }
-        },
-        "3118144": {
-            "match_code": "3118144",
-            "head_info": {
-                "league": "요르단 프리미어리그",
-                "round": "요르단 프리미어리그·  라운드 10",
-                "match_time_raw": "12/2/2026 3:00:00 PM",
-                "match_time_display": "2026-12-03 00:00",
-                "stadium": "",
-                "home_stadium": "-",
-                "weather": ""
-            },
-            "home": "Doqarah(N)",
-            "away": "알 부카",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "10",
-                        "team": "Doqarah",
-                        "played": "9",
-                        "win": "1",
-                        "draw": "2",
-                        "loss": "6",
-                        "goals_for": "6",
-                        "goals_against": "15",
-                        "goal_diff": "-9",
-                        "points": "5"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "6",
-                        "team": "알 부카",
-                        "played": "9",
-                        "win": "3",
-                        "draw": "2",
-                        "loss": "4",
-                        "goals_for": "7",
-                        "goals_against": "9",
-                        "goal_diff": "-2",
-                        "points": "11"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "1승 3무 6패",
-                        "goals_per_game": "0.80",
-                        "conceded_per_game": "1.70"
-                    },
-                    "away_summary": {
-                        "recent_record": "3승 3무 4패",
-                        "goals_per_game": "0.80",
-                        "conceded_per_game": "1.00"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 0 (0%)",
-                        "무승부 0 (0%)",
-                        "승 2 (100%)",
-                        "0.00",
-                        "경기당 득점",
-                        "1.00"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "JOR D12026.09.03",
-                                "알 부카",
-                                "1-0",
-                                "Doqarah"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "JOR D22025.01.29",
-                                "Doqarah",
-                                "0-1",
-                                "알 부카"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "요르단 프리미어리그",
-                            "match_time": "2026-12-13 15:00:00",
-                            "teams": "12.13 2026 vs Doqarah vs 알 파이살리 암만 vs 11 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "요르단 프리미어리그",
-                            "match_time": "2026-12-23 13:00:00",
-                            "teams": "12.23 2026 vs 알살트 vs Doqarah vs 21 일",
-                            "interval": "21 일"
-                        },
-                        {
-                            "league": "요르단 프리미어리그",
-                            "match_time": "2026-12-31 13:00:00",
-                            "teams": "12.31 2026 vs Doqarah vs 알 람타 vs 29 일",
-                            "interval": "29 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "요르단 프리미어리그",
-                            "match_time": "2026-12-11 13:00:00",
-                            "teams": "12.11 2026 vs 알 부카 vs 알 후세인 vs 9 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "요르단 프리미어리그",
-                            "match_time": "2026-12-26 15:00:00",
-                            "teams": "12.26 2026 vs 알 파이살리 암만 vs 알 부카 vs 24 일",
-                            "interval": "24 일"
-                        },
-                        {
-                            "league": "요르단 프리미어리그",
-                            "match_time": "2026-12-30 13:00:00",
-                            "teams": "12.30 2026 vs 알 부카 vs 샤밥 알 오르돈 vs 28 일",
-                            "interval": "28 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3118145": {
-            "match_code": "3118145",
-            "head_info": {
-                "league": "요르단 프리미어리그",
-                "round": "요르단 프리미어리그·  라운드 10",
-                "match_time_raw": "12/3/2026 1:00:00 PM",
-                "match_time_display": "2026-12-03 22:00",
-                "stadium": "",
-                "home_stadium": "-",
-                "weather": ""
-            },
-            "home": "알살트",
-            "away": "알 아라비 어비드",
+            "home": "토트넘",
+            "away": "풀럼",
             "meta_details": {
                 "rankings": [
                     {
                         "team_type": "홈팀 리그전적",
                         "sub_category": "최근전적",
                         "rank": "8",
-                        "team": "알살트",
-                        "played": "9",
-                        "win": "1",
-                        "draw": "6",
-                        "loss": "2",
-                        "goals_for": "6",
-                        "goals_against": "7",
-                        "goal_diff": "-1",
-                        "points": "9"
+                        "team": "토트넘",
+                        "played": "12",
+                        "win": "5",
+                        "draw": "3",
+                        "loss": "4",
+                        "goals_for": "14",
+                        "goals_against": "11",
+                        "goal_diff": "3",
+                        "points": "18"
                     },
                     {
                         "team_type": "원정팀 리그전적",
                         "sub_category": "최근전적",
-                        "rank": "7",
-                        "team": "알 아라비 어비드",
-                        "played": "9",
-                        "win": "3",
-                        "draw": "2",
-                        "loss": "4",
-                        "goals_for": "8",
-                        "goals_against": "12",
-                        "goal_diff": "-4",
+                        "rank": "17",
+                        "team": "풀럼",
+                        "played": "12",
+                        "win": "2",
+                        "draw": "5",
+                        "loss": "5",
+                        "goals_for": "12",
+                        "goals_against": "15",
+                        "goal_diff": "-3",
                         "points": "11"
                     }
                 ],
                 "recent_form": {
                     "home_summary": {
-                        "recent_record": "2승 6무 2패",
-                        "goals_per_game": "1.10",
-                        "conceded_per_game": "0.70"
+                        "recent_record": "5승 2무 3패",
+                        "goals_per_game": "1.50",
+                        "conceded_per_game": "0.90"
                     },
                     "away_summary": {
-                        "recent_record": "3승 2무 5패",
-                        "goals_per_game": "0.80",
-                        "conceded_per_game": "1.30"
+                        "recent_record": "3승 4무 3패",
+                        "goals_per_game": "1.10",
+                        "conceded_per_game": "1.10"
                     },
                     "matches": []
                 },
                 "h2h": {
                     "summary": [
-                        "승 3 (50%)",
-                        "무승부 1 (16.7%)",
-                        "승 2 (33.3%)",
-                        "1.67",
+                        "승 4 (40%)",
+                        "무승부 2 (20%)",
+                        "1.00",
                         "경기당 득점",
-                        "1.17"
+                        "1.20"
+                    ],
+                    "matches": [
+                        {
+                            "row_data": [
+                                "ENG PR2026.03.01",
+                                "풀럼",
+                                "2-1",
+                                "토트넘"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "ENG PR2025.11.29",
+                                "토트넘",
+                                "1-2",
+                                "풀럼"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "ENG PR2025.03.16",
+                                "풀럼",
+                                "2-0",
+                                "토트넘"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "ENG PR2024.12.01",
+                                "토트넘",
+                                "1-1",
+                                "풀럼"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "ENG PR2024.03.16",
+                                "풀럼",
+                                "3-0",
+                                "토트넘"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "ENG PR2023.10.23",
+                                "토트넘",
+                                "2-0",
+                                "풀럼"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "ENG LC2023.08.29",
+                                "풀럼",
+                                "1-1",
+                                "토트넘"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "ENG PR2023.01.23",
+                                "풀럼",
+                                "0-1",
+                                "토트넘"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "ENG PR2022.09.03",
+                                "토트넘",
+                                "2-1",
+                                "풀럼"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "ENG PR2021.03.04",
+                                "풀럼",
+                                "0-1",
+                                "토트넘"
+                            ]
+                        }
+                    ]
+                },
+                "fixtures": {
+                    "home": [
+                        {
+                            "league": "잉글랜드 프리미어리그",
+                            "match_time": "2026-12-06 16:30:00",
+                            "teams": "12.06 2026 vs 토트넘 vs 아스널 vs 3 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "잉글랜드 프리미어리그",
+                            "match_time": "2026-12-14 20:00:00",
+                            "teams": "12.14 2026 vs 헐시티 vs 토트넘 vs 11 일",
+                            "interval": "11 일"
+                        },
+                        {
+                            "league": "잉글랜드 프리미어리그",
+                            "match_time": "2026-12-19 17:30:00",
+                            "teams": "12.19 2026 vs 리버풀 vs 토트넘 vs 16 일",
+                            "interval": "16 일"
+                        }
+                    ],
+                    "away": [
+                        {
+                            "league": "잉글랜드 프리미어리그",
+                            "match_time": "2026-12-06 14:00:00",
+                            "teams": "12.06 2026 vs 에버턴 vs 풀럼 vs 3 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "잉글랜드 프리미어리그",
+                            "match_time": "2026-12-12 15:00:00",
+                            "teams": "12.12 2026 vs 풀럼 vs 브렌트퍼드 vs 9 일",
+                            "interval": "9 일"
+                        },
+                        {
+                            "league": "잉글랜드 프리미어리그",
+                            "match_time": "2026-12-19 15:00:00",
+                            "teams": "12.19 2026 vs 리즈 vs 풀럼 vs 16 일",
+                            "interval": "16 일"
+                        }
+                    ]
+                }
+            }
+        },
+        "3000563": {
+            "match_code": "3000563",
+            "head_info": {
+                "league": "J1 리그",
+                "round": "J1 리그·  라운드 18",
+                "match_time_raw": "12/4/2026 9:30:00 AM",
+                "match_time_display": "2026-12-04 18:30",
+                "stadium": "Ajinomoto Stadium",
+                "home_stadium": "Ajinomoto Stadium",
+                "weather": ""
+            },
+            "home": "FC 도쿄",
+            "away": "가와사키",
+            "meta_details": {
+                "rankings": [
+                    {
+                        "team_type": "홈팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "1",
+                        "team": "FC 도쿄",
+                        "played": "17",
+                        "win": "11",
+                        "draw": "5",
+                        "loss": "1",
+                        "goals_for": "39",
+                        "goals_against": "11",
+                        "goal_diff": "28",
+                        "points": "38"
+                    },
+                    {
+                        "team_type": "원정팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "6",
+                        "team": "가와사키",
+                        "played": "17",
+                        "win": "8",
+                        "draw": "4",
+                        "loss": "5",
+                        "goals_for": "32",
+                        "goals_against": "27",
+                        "goal_diff": "5",
+                        "points": "28"
+                    }
+                ],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "6승 3무 1패",
+                        "goals_per_game": "2.50",
+                        "conceded_per_game": "0.40"
+                    },
+                    "away_summary": {
+                        "recent_record": "5승 0무 5패",
+                        "goals_per_game": "1.80",
+                        "conceded_per_game": "1.80"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [
+                        "승 4 (40%)",
+                        "무승부 0 (0%)",
+                        "승 6 (60%)",
+                        "0.90",
+                        "경기당 득점",
+                        "1.60"
+                    ],
+                    "matches": [
+                        {
+                            "row_data": [
+                                "JPN D12026.05.02",
+                                "FC 도쿄",
+                                "2-0",
+                                "가와사키"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JPN D12026.02.21",
+                                "가와사키",
+                                "1-2",
+                                "FC 도쿄"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JPN D12025.09.20",
+                                "가와사키",
+                                "0-1",
+                                "FC 도쿄"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JPN D12025.03.29",
+                                "FC 도쿄",
+                                "0-3",
+                                "가와사키"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JPN D12024.08.11",
+                                "FC 도쿄",
+                                "0-3",
+                                "가와사키"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JPN D12024.03.30",
+                                "가와사키",
+                                "3-0",
+                                "FC 도쿄"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JPN D12023.09.15",
+                                "가와사키",
+                                "1-0",
+                                "FC 도쿄"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JPN D12023.05.12",
+                                "FC 도쿄",
+                                "2-1",
+                                "가와사키"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JPN D12022.11.05",
+                                "FC 도쿄",
+                                "2-3",
+                                "가와사키"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JPN D12022.02.18",
+                                "가와사키",
+                                "1-0",
+                                "FC 도쿄"
+                            ]
+                        }
+                    ]
+                },
+                "fixtures": {
+                    "home": [
+                        {
+                            "league": "천황배",
+                            "match_time": "2026-12-09 11:00:00",
+                            "teams": "12.09 2026 vs 요코하마 FC vs FC 도쿄 vs 5 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "J1 리그",
+                            "match_time": "2026-12-13 06:00:00",
+                            "teams": "12.13 2026 vs 아비스파 후쿠오카 vs FC 도쿄 vs 9 일",
+                            "interval": "9 일"
+                        },
+                        {
+                            "league": "J1 리그",
+                            "match_time": "2026-12-19 05:00:00",
+                            "teams": "12.19 2026 vs 미토 vs FC 도쿄 vs 15 일",
+                            "interval": "15 일"
+                        }
+                    ],
+                    "away": [
+                        {
+                            "league": "천황배",
+                            "match_time": "2026-12-09 11:00:00",
+                            "teams": "12.09 2026 vs 가와사키 vs 요코하마 M. vs 5 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "J1 리그",
+                            "match_time": "2026-12-13 06:00:00",
+                            "teams": "12.13 2026 vs 우라와 vs 가와사키 vs 9 일",
+                            "interval": "9 일"
+                        },
+                        {
+                            "league": "J1 리그",
+                            "match_time": "2026-12-19 07:00:00",
+                            "teams": "12.19 2026 vs 가와사키 vs 가시와 vs 15 일",
+                            "interval": "15 일"
+                        }
+                    ]
+                }
+            }
+        },
+        "3118146": {
+            "match_code": "3118146",
+            "head_info": {
+                "league": "요르단 프리미어리그",
+                "round": "요르단 프리미어리그·  라운드 10",
+                "match_time_raw": "12/3/2026 4:00:00 PM",
+                "match_time_display": "2026-12-04 01:00",
+                "stadium": "",
+                "home_stadium": "-",
+                "weather": ""
+            },
+            "home": "알 자지라 암만",
+            "away": "알 후세인",
+            "meta_details": {
+                "rankings": [
+                    {
+                        "team_type": "홈팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "5",
+                        "team": "알 자지라 암만",
+                        "played": "9",
+                        "win": "3",
+                        "draw": "4",
+                        "loss": "2",
+                        "goals_for": "16",
+                        "goals_against": "7",
+                        "goal_diff": "9",
+                        "points": "13"
+                    },
+                    {
+                        "team_type": "원정팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "3",
+                        "team": "알 후세인",
+                        "played": "9",
+                        "win": "4",
+                        "draw": "3",
+                        "loss": "2",
+                        "goals_for": "14",
+                        "goals_against": "13",
+                        "goal_diff": "1",
+                        "points": "15"
+                    }
+                ],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "3승 4무 3패",
+                        "goals_per_game": "1.60",
+                        "conceded_per_game": "0.80"
+                    },
+                    "away_summary": {
+                        "recent_record": "5승 2무 3패",
+                        "goals_per_game": "1.50",
+                        "conceded_per_game": "1.00"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [
+                        "승 1 (10%)",
+                        "무승부 1 (10%)",
+                        "승 8 (80%)",
+                        "1.00",
+                        "경기당 득점",
+                        "2.40"
                     ],
                     "matches": [
                         {
                             "row_data": [
                                 "JOR D12026.09.05",
-                                "알 아라비 어비드",
-                                "1-3",
-                                "알살트"
+                                "알 후세인",
+                                "0-5",
+                                "알 자지라 암만"
                             ]
                         },
                         {
                             "row_data": [
-                                "JORC2023.09.28",
-                                "알살트",
-                                "2-1",
-                                "알 아라비 어비드"
+                                "JORC2026.04.30",
+                                "알 후세인",
+                                "3-1",
+                                "알 자지라 암만"
                             ]
                         },
                         {
                             "row_data": [
-                                "JOR D22018.05.15",
-                                "알 아라비 어비드",
-                                "0-2",
-                                "알살트"
+                                "JOR D12026.03.18",
+                                "알 자지라 암만",
+                                "0-6",
+                                "알 후세인"
                             ]
                         },
                         {
                             "row_data": [
-                                "JOR D22017.04.03",
-                                "알 아라비 어비드",
+                                "JOR D12026.01.23",
+                                "알 후세인",
+                                "4-0",
+                                "알 자지라 암만"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JOR ShC2025.11.20",
+                                "알 자지라 암만",
+                                "1-2",
+                                "알 후세인"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JOR D12025.08.09",
+                                "알 자지라 암만",
+                                "1-2",
+                                "알 후세인"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JOR D12025.04.08",
+                                "알 자지라 암만",
                                 "1-1",
-                                "알살트"
+                                "알 후세인"
                             ]
                         },
                         {
                             "row_data": [
-                                "JOR D22015.11.07",
-                                "알 아라비 어비드",
-                                "2-1",
-                                "알살트"
+                                "JOR ShC2024.11.11",
+                                "알 자지라 암만",
+                                "0-2",
+                                "알 후세인"
                             ]
                         },
                         {
                             "row_data": [
-                                "JOR D22014.11.18",
-                                "알 아라비 어비드",
-                                "2-1",
-                                "알살트"
+                                "JOR D12024.08.09",
+                                "알 후세인",
+                                "2-0",
+                                "알 자지라 암만"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JOR D12022.10.21",
+                                "알 자지라 암만",
+                                "1-2",
+                                "알 후세인"
                             ]
                         }
                     ]
@@ -2872,28 +539,8 @@
                     "home": [
                         {
                             "league": "요르단 프리미어리그",
-                            "match_time": "2026-12-11 16:00:00",
-                            "teams": "12.11 2026 vs 알 웨다트 vs 알살트 vs 8 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "요르단 프리미어리그",
-                            "match_time": "2026-12-23 13:00:00",
-                            "teams": "12.23 2026 vs 알살트 vs Doqarah vs 20 일",
-                            "interval": "20 일"
-                        },
-                        {
-                            "league": "요르단 프리미어리그",
-                            "match_time": "2026-12-30 16:00:00",
-                            "teams": "12.30 2026 vs 알 파이살리 암만 vs 알살트 vs 27 일",
-                            "interval": "27 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "요르단 프리미어리그",
-                            "match_time": "2026-12-12 13:00:00",
-                            "teams": "12.12 2026 vs 알 아라비 어비드 vs 알 람타 vs 9 일",
+                            "match_time": "2026-12-12 16:00:00",
+                            "teams": "12.12 2026 vs 샤밥 알 오르돈 vs 알 자지라 암만 vs 9 일",
                             "interval": "시작전"
                         },
                         {
@@ -2904,622 +551,984 @@
                         },
                         {
                             "league": "요르단 프리미어리그",
-                            "match_time": "2026-12-31 16:00:00",
-                            "teams": "12.31 2026 vs 알 아라비 어비드 vs 알 후세인 vs 28 일",
-                            "interval": "28 일"
+                            "match_time": "2026-12-29 15:00:00",
+                            "teams": "12.29 2026 vs 알 웨다트 vs 알 자지라 암만 vs 26 일",
+                            "interval": "26 일"
+                        }
+                    ],
+                    "away": [
+                        {
+                            "league": "AFC 챔피언스리그 2",
+                            "match_time": "2026-12-08 16:00:00",
+                            "teams": "12.08 2026 vs 알 후세인 vs 알 세브 vs 5 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "요르단 프리미어리그",
+                            "match_time": "2026-12-11 13:00:00",
+                            "teams": "12.11 2026 vs 알 부카 vs 알 후세인 vs 8 일",
+                            "interval": "8 일"
+                        },
+                        {
+                            "league": "요르단 프리미어리그",
+                            "match_time": "2026-12-23 16:00:00",
+                            "teams": "12.23 2026 vs 알 후세인 vs 샤밥 알 오르돈 vs 20 일",
+                            "interval": "20 일"
                         }
                     ]
                 }
             }
         },
-        "3118271": {
-            "match_code": "3118271",
+        "3118147": {
+            "match_code": "3118147",
             "head_info": {
-                "league": "TT 프리미어리그",
-                "round": "TT 프리미어리그·  라운드 1",
-                "match_time_raw": "12/2/2026 9:00:00 PM",
-                "match_time_display": "2026-12-03 06:00",
+                "league": "요르단 프리미어리그",
+                "round": "요르단 프리미어리그·  라운드 10",
+                "match_time_raw": "12/4/2026 1:00:00 PM",
+                "match_time_display": "2026-12-04 22:00",
                 "stadium": "",
                 "home_stadium": "-",
                 "weather": ""
             },
-            "home": "방위군",
-            "away": "QPCC",
+            "home": "알 람타",
+            "away": "샤밥 알 오르돈",
             "meta_details": {
                 "rankings": [
                     {
                         "team_type": "홈팀 리그전적",
                         "sub_category": "최근전적",
-                        "rank": "7",
-                        "team": "방위군",
-                        "played": "0",
-                        "win": "0",
-                        "draw": "0",
-                        "loss": "0",
-                        "goals_for": "0",
-                        "goals_against": "0",
-                        "goal_diff": "0",
-                        "points": "0"
+                        "rank": "4",
+                        "team": "알 람타",
+                        "played": "9",
+                        "win": "4",
+                        "draw": "3",
+                        "loss": "2",
+                        "goals_for": "8",
+                        "goals_against": "9",
+                        "goal_diff": "-1",
+                        "points": "15"
                     },
                     {
                         "team_type": "원정팀 리그전적",
                         "sub_category": "최근전적",
                         "rank": "9",
-                        "team": "QPCC",
-                        "played": "0",
-                        "win": "0",
-                        "draw": "0",
-                        "loss": "0",
-                        "goals_for": "0",
-                        "goals_against": "0",
-                        "goal_diff": "0",
-                        "points": "0"
+                        "team": "샤밥 알 오르돈",
+                        "played": "9",
+                        "win": "1",
+                        "draw": "5",
+                        "loss": "3",
+                        "goals_for": "7",
+                        "goals_against": "11",
+                        "goal_diff": "-4",
+                        "points": "8"
                     }
                 ],
                 "recent_form": {
                     "home_summary": {
-                        "recent_record": "4승 1무 5패",
-                        "goals_per_game": "1.80",
-                        "conceded_per_game": "1.50"
+                        "recent_record": "5승 3무 2패",
+                        "goals_per_game": "1.20",
+                        "conceded_per_game": "0.90"
                     },
                     "away_summary": {
-                        "recent_record": "2승 3무 5패",
-                        "goals_per_game": "1.70",
-                        "conceded_per_game": "2.20"
+                        "recent_record": "1승 6무 3패",
+                        "goals_per_game": "0.90",
+                        "conceded_per_game": "1.30"
                     },
                     "matches": []
                 },
                 "h2h": {
                     "summary": [
-                        "승 1 (100%)",
-                        "무승부 0 (0%)",
-                        "승 0 (0%)",
-                        "5.00",
+                        "승 6 (60%)",
+                        "무승부 3 (30%)",
+                        "승 1 (10%)",
+                        "1.30",
                         "경기당 득점",
-                        "1.00"
+                        "0.40"
                     ],
                     "matches": [
                         {
                             "row_data": [
-                                "INT CF2019.08.04",
-                                "QPCC",
-                                "1-5",
-                                "방위군"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [],
-                    "away": []
-                }
-            }
-        },
-        "3118272": {
-            "match_code": "3118272",
-            "head_info": {
-                "league": "TT 프리미어리그",
-                "round": "TT 프리미어리그·  라운드 1",
-                "match_time_raw": "12/2/2026 9:00:00 PM",
-                "match_time_display": "2026-12-03 06:00",
-                "stadium": "",
-                "home_stadium": "-",
-                "weather": ""
-            },
-            "home": "이글스 FC",
-            "away": "산 후안 하블로테",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "8",
-                        "team": "이글스 FC",
-                        "played": "0",
-                        "win": "0",
-                        "draw": "0",
-                        "loss": "0",
-                        "goals_for": "0",
-                        "goals_against": "0",
-                        "goal_diff": "0",
-                        "points": "0"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "1",
-                        "team": "산 후안 하블로테",
-                        "played": "0",
-                        "win": "0",
-                        "draw": "0",
-                        "loss": "0",
-                        "goals_for": "0",
-                        "goals_against": "0",
-                        "goal_diff": "0",
-                        "points": "0"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "2승 1무 7패",
-                        "goals_per_game": "1.30",
-                        "conceded_per_game": "2.80"
-                    },
-                    "away_summary": {
-                        "recent_record": "7승 1무 2패",
-                        "goals_per_game": "2.70",
-                        "conceded_per_game": "1.20"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 2 (25%)",
-                        "무승부 2 (25%)",
-                        "승 4 (50%)",
-                        "1.25",
-                        "경기당 득점",
-                        "2.38"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "TRI PL2026.01.16",
-                                "이글스 FC",
-                                "2-4",
-                                "산 후안 하블로테"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "TRI PL2025.12.26",
-                                "이글스 FC",
-                                "2-1",
-                                "산 후안 하블로테"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "TRI PL2025.05.09",
-                                "산 후안 하블로테",
-                                "3-0",
-                                "이글스 FC"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "TRI PL2025.01.25",
-                                "이글스 FC",
-                                "0-5",
-                                "산 후안 하블로테"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "TRI PL2023.06.14",
-                                "산 후안 하블로테",
-                                "3-1",
-                                "이글스 FC"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "TRI PL2023.03.17",
-                                "이글스 FC",
-                                "2-0",
-                                "산 후안 하블로테"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "TRI PL2020.01.29",
-                                "산 후안 하블로테",
+                                "JOR D12026.09.04",
+                                "샤밥 알 오르돈",
                                 "1-1",
-                                "이글스 FC"
+                                "알 람타"
                             ]
                         },
                         {
                             "row_data": [
-                                "TRI PL2019.11.03",
-                                "산 후안 하블로테",
-                                "2-2",
-                                "이글스 FC"
+                                "JOR D12026.04.07",
+                                "샤밥 알 오르돈",
+                                "0-1",
+                                "알 람타"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JOR D12026.01.24",
+                                "알 람타",
+                                "2-1",
+                                "샤밥 알 오르돈"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JOR ShC2025.11.29",
+                                "샤밥 알 오르돈",
+                                "1-0",
+                                "알 람타"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JOR D12025.08.08",
+                                "샤밥 알 오르돈",
+                                "0-2",
+                                "알 람타"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JOR D12025.02.27",
+                                "알 람타",
+                                "1-0",
+                                "샤밥 알 오르돈"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JOR D12024.09.13",
+                                "샤밥 알 오르돈",
+                                "0-0",
+                                "알 람타"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JOR D12024.03.30",
+                                "샤밥 알 오르돈",
+                                "0-2",
+                                "알 람타"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JOR D12023.08.24",
+                                "알 람타",
+                                "3-0",
+                                "샤밥 알 오르돈"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JOR ShC2023.05.17",
+                                "알 람타",
+                                "1-1",
+                                "샤밥 알 오르돈"
                             ]
                         }
                     ]
                 },
                 "fixtures": {
-                    "home": [],
-                    "away": []
-                }
-            }
-        },
-        "3065019": {
-            "match_code": "3065019",
-            "head_info": {
-                "league": "프리미어리그 인터내셔널컵",
-                "round": "",
-                "match_time_raw": "12/2/2026 7:00:00 PM",
-                "match_time_display": "2026-12-03 04:00",
-                "stadium": "",
-                "home_stadium": "-",
-                "weather": ""
-            },
-            "home": "맨체스터 유나이티드 U21",
-            "away": "유벤투스 U21",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "ENG U21-6",
-                        "team": "맨체스터 유나이티드 U21",
-                        "played": "6",
-                        "win": "4",
-                        "draw": "1",
-                        "loss": "1",
-                        "goals_for": "19",
-                        "goals_against": "7",
-                        "goal_diff": "12",
-                        "points": "13"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "6승 1무 3패",
-                        "goals_per_game": "2.70",
-                        "conceded_per_game": "1.40"
-                    },
-                    "away_summary": {
-                        "recent_record": "1승 1무 5패",
-                        "goals_per_game": "1.00",
-                        "conceded_per_game": "2.29"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [],
-                    "matches": []
-                },
-                "fixtures": {
                     "home": [
                         {
-                            "league": "U21 프리미어 리그",
-                            "match_time": "2026-12-12 15:00:00",
-                            "teams": "12.12 2026 vs 아스톤 빌라 U21 vs 맨체스터 유나이티드 U21 vs 10 일",
+                            "league": "요르단 프리미어리그",
+                            "match_time": "2026-12-12 13:00:00",
+                            "teams": "12.12 2026 vs 알 아라비 어비드 vs 알 람타 vs 8 일",
                             "interval": "시작전"
                         },
                         {
-                            "league": "U21 프리미어 리그",
-                            "match_time": "2026-12-18 19:00:00",
-                            "teams": "12.18 2026 vs 사우샘프턴 U21 vs 맨체스터 유나이티드 U21 vs 16 일",
-                            "interval": "16 일"
+                            "league": "요르단 프리미어리그",
+                            "match_time": "2026-12-24 16:00:00",
+                            "teams": "12.24 2026 vs 알 람타 vs 알 웨다트 vs 20 일",
+                            "interval": "20 일"
                         },
                         {
-                            "league": "U21 프리미어 리그",
-                            "match_time": "2027-01-10 13:00:00",
-                            "teams": "01.10 2027 vs 맨체스터 유나이티드 U21 vs 스토크시티 U21 vs 39 일",
-                            "interval": "39 일"
-                        }
-                    ],
-                    "away": []
-                }
-            }
-        },
-        "3065035": {
-            "match_code": "3065035",
-            "head_info": {
-                "league": "프리미어리그 인터내셔널컵",
-                "round": "",
-                "match_time_raw": "12/2/2026 7:00:00 PM",
-                "match_time_display": "2026-12-03 04:00",
-                "stadium": "",
-                "home_stadium": "-",
-                "weather": ""
-            },
-            "home": "토튼햄 U21",
-            "away": "묀헨글라트바흐 II",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "ENG U21-3",
-                        "team": "토튼햄 U21",
-                        "played": "8",
-                        "win": "5",
-                        "draw": "1",
-                        "loss": "2",
-                        "goals_for": "19",
-                        "goals_against": "14",
-                        "goal_diff": "5",
-                        "points": "16"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "GER RegW-3",
-                        "team": "묀헨글라트바흐 II",
-                        "played": "16",
-                        "win": "10",
-                        "draw": "2",
-                        "loss": "4",
-                        "goals_for": "41",
-                        "goals_against": "18",
-                        "goal_diff": "23",
-                        "points": "32"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "5승 1무 4패",
-                        "goals_per_game": "1.90",
-                        "conceded_per_game": "1.70"
-                    },
-                    "away_summary": {
-                        "recent_record": "6승 1무 3패",
-                        "goals_per_game": "2.70",
-                        "conceded_per_game": "1.20"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [],
-                    "matches": []
-                },
-                "fixtures": {
-                    "home": [
-                        {
-                            "league": "프리미어리그 인터내셔널컵",
-                            "match_time": "2026-12-16 19:00:00",
-                            "teams": "12.16 2026 vs 토튼햄 U21 vs AC 밀란 U23 vs 14 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "U21 프리미어 리그",
-                            "match_time": "2026-12-21 19:00:00",
-                            "teams": "12.21 2026 vs 토튼햄 U21 vs 브라이튼 U21 vs 19 일",
-                            "interval": "19 일"
-                        },
-                        {
-                            "league": "U21 프리미어 리그",
-                            "match_time": "2027-01-08 12:30:00",
-                            "teams": "01.08 2027 vs 리즈 U21 vs 토튼햄 U21 vs 37 일",
-                            "interval": "37 일"
+                            "league": "요르단 프리미어리그",
+                            "match_time": "2026-12-31 13:00:00",
+                            "teams": "12.31 2026 vs Doqarah vs 알 람타 vs 27 일",
+                            "interval": "27 일"
                         }
                     ],
                     "away": [
                         {
-                            "league": "남서부 레기오날리가",
-                            "match_time": "2026-12-05 13:00:00",
-                            "teams": "12.05 2026 vs 묀헨글라트바흐 II vs 파더보른 II vs 3 일",
+                            "league": "요르단 프리미어리그",
+                            "match_time": "2026-12-12 16:00:00",
+                            "teams": "12.12 2026 vs 샤밥 알 오르돈 vs 알 자지라 암만 vs 8 일",
                             "interval": "시작전"
                         },
                         {
-                            "league": "남서부 레기오날리가",
-                            "match_time": "2026-12-12 13:00:00",
-                            "teams": "12.12 2026 vs 보홀트 vs 묀헨글라트바흐 II vs 10 일",
-                            "interval": "10 일"
+                            "league": "요르단 프리미어리그",
+                            "match_time": "2026-12-23 16:00:00",
+                            "teams": "12.23 2026 vs 알 후세인 vs 샤밥 알 오르돈 vs 19 일",
+                            "interval": "19 일"
                         },
                         {
-                            "league": "프리미어리그 인터내셔널컵",
-                            "match_time": "2027-01-27 19:00:00",
-                            "teams": "01.27 2027 vs 맨체스터 시티 U21 vs 묀헨글라트바흐 II vs 56 일",
-                            "interval": "56 일"
+                            "league": "요르단 프리미어리그",
+                            "match_time": "2026-12-30 13:00:00",
+                            "teams": "12.30 2026 vs 알 부카 vs 샤밥 알 오르돈 vs 26 일",
+                            "interval": "26 일"
                         }
                     ]
                 }
             }
         },
-        "3065063": {
-            "match_code": "3065063",
+        "3118164": {
+            "match_code": "3118164",
             "head_info": {
-                "league": "프리미어리그 인터내셔널컵",
-                "round": "",
-                "match_time_raw": "12/2/2026 7:00:00 PM",
-                "match_time_display": "2026-12-03 04:00",
+                "league": "바레인 프리미어리그",
+                "round": "바레인 프리미어리그·  라운드 9",
+                "match_time_raw": "12/3/2026 4:00:00 PM",
+                "match_time_display": "2026-12-04 01:00",
                 "stadium": "",
                 "home_stadium": "-",
                 "weather": ""
             },
-            "home": "선덜랜드 U21",
-            "away": "안더레흐트 2",
+            "home": "알-아흘리 마나마",
+            "away": "알-나즈마",
             "meta_details": {
                 "rankings": [
                     {
                         "team_type": "홈팀 리그전적",
                         "sub_category": "최근전적",
-                        "rank": "ENG U21-12",
-                        "team": "선덜랜드 U21",
-                        "played": "7",
+                        "rank": "6",
+                        "team": "알-아흘리 마나마",
+                        "played": "8",
+                        "win": "2",
+                        "draw": "3",
+                        "loss": "3",
+                        "goals_for": "8",
+                        "goals_against": "10",
+                        "goal_diff": "-2",
+                        "points": "9"
+                    },
+                    {
+                        "team_type": "원정팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "9",
+                        "team": "알-나즈마",
+                        "played": "8",
+                        "win": "2",
+                        "draw": "2",
+                        "loss": "4",
+                        "goals_for": "13",
+                        "goals_against": "19",
+                        "goal_diff": "-6",
+                        "points": "8"
+                    }
+                ],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "2승 4무 4패",
+                        "goals_per_game": "1.00",
+                        "conceded_per_game": "1.30"
+                    },
+                    "away_summary": {
+                        "recent_record": "4승 2무 4패",
+                        "goals_per_game": "1.90",
+                        "conceded_per_game": "2.10"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [
+                        "승 7 (70%)",
+                        "무승부 2 (20%)",
+                        "승 1 (10%)",
+                        "1.80",
+                        "경기당 득점",
+                        "0.90"
+                    ],
+                    "matches": [
+                        {
+                            "row_data": [
+                                "BHR D12026.02.20",
+                                "알-아흘리 마나마",
+                                "1-0",
+                                "알-나즈마"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D12025.10.03",
+                                "알-나즈마",
+                                "2-4",
+                                "알-아흘리 마나마"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D12025.04.04",
+                                "알-아흘리 마나마",
+                                "1-0",
+                                "알-나즈마"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D12024.09.27",
+                                "알-나즈마",
+                                "2-3",
+                                "알-아흘리 마나마"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D12024.04.28",
+                                "알-나즈마",
+                                "2-1",
+                                "알-아흘리 마나마"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D12023.11.25",
+                                "알-아흘리 마나마",
+                                "2-0",
+                                "알-나즈마"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR Cup2023.02.03",
+                                "알-아흘리 마나마",
+                                "1-1",
+                                "알-나즈마"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR FAC2022.11.04",
+                                "알-아흘리 마나마",
+                                "2-0",
+                                "알-나즈마"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR FAC2022.03.26",
+                                "알-아흘리 마나마",
+                                "1-1",
+                                "알-나즈마"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D12022.01.20",
+                                "알-아흘리 마나마",
+                                "2-1",
+                                "알-나즈마"
+                            ]
+                        }
+                    ]
+                },
+                "fixtures": {
+                    "home": [
+                        {
+                            "league": "바레인 프리미어리그",
+                            "match_time": "2026-12-11 15:00:00",
+                            "teams": "12.11 2026 vs 아알리 클럽 vs 알-아흘리 마나마 vs 8 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "킹스컵",
+                            "match_time": "2026-12-21 16:00:00",
+                            "teams": "12.21 2026 vs 알 무하라크 vs 알-아흘리 마나마 vs 18 일",
+                            "interval": "18 일"
+                        },
+                        {
+                            "league": "바레인 프리미어리그",
+                            "match_time": "2026-12-26 15:00:00",
+                            "teams": "12.26 2026 vs 알-아흘리 마나마 vs 알 리파 vs 23 일",
+                            "interval": "23 일"
+                        }
+                    ],
+                    "away": [
+                        {
+                            "league": "바레인 프리미어리그",
+                            "match_time": "2026-12-11 15:00:00",
+                            "teams": "12.11 2026 vs 알-나즈마 vs 알-이티파크 vs 8 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "킹스컵",
+                            "match_time": "2026-12-20 16:00:00",
+                            "teams": "12.20 2026 vs 이스트 리파 vs 알-나즈마 vs 17 일",
+                            "interval": "17 일"
+                        },
+                        {
+                            "league": "바레인 프리미어리그",
+                            "match_time": "2026-12-25 15:00:00",
+                            "teams": "12.25 2026 vs 마나마 클럽 vs 알-나즈마 vs 22 일",
+                            "interval": "22 일"
+                        }
+                    ]
+                }
+            }
+        },
+        "3118165": {
+            "match_code": "3118165",
+            "head_info": {
+                "league": "바레인 프리미어리그",
+                "round": "바레인 프리미어리그·  라운드 9",
+                "match_time_raw": "12/3/2026 4:00:00 PM",
+                "match_time_display": "2026-12-04 01:00",
+                "stadium": "",
+                "home_stadium": "-",
+                "weather": ""
+            },
+            "home": "알-이티파크",
+            "away": "시트라",
+            "meta_details": {
+                "rankings": [
+                    {
+                        "team_type": "홈팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "3",
+                        "team": "알-이티파크",
+                        "played": "8",
+                        "win": "5",
+                        "draw": "2",
+                        "loss": "1",
+                        "goals_for": "13",
+                        "goals_against": "6",
+                        "goal_diff": "7",
+                        "points": "17"
+                    },
+                    {
+                        "team_type": "원정팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "5",
+                        "team": "시트라",
+                        "played": "8",
+                        "win": "3",
+                        "draw": "2",
+                        "loss": "3",
+                        "goals_for": "10",
+                        "goals_against": "10",
+                        "goal_diff": "0",
+                        "points": "11"
+                    }
+                ],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "7승 2무 1패",
+                        "goals_per_game": "1.90",
+                        "conceded_per_game": "0.80"
+                    },
+                    "away_summary": {
+                        "recent_record": "5승 2무 3패",
+                        "goals_per_game": "1.40",
+                        "conceded_per_game": "1.10"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [
+                        "승 5 (50%)",
+                        "무승부 2 (20%)",
+                        "승 3 (30%)",
+                        "1.40",
+                        "경기당 득점"
+                    ],
+                    "matches": [
+                        {
+                            "row_data": [
+                                "BHR Cup2026.02.03",
+                                "알-이티파크",
+                                "2-0",
+                                "시트라"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D2022.04.25",
+                                "알-이티파크",
+                                "2-0",
+                                "시트라"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D2022.01.17",
+                                "시트라",
+                                "2-4",
+                                "알-이티파크"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR FAC2021.08.30",
+                                "알-이티파크",
+                                "1-1",
+                                "시트라"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D2021.04.12",
+                                "시트라",
+                                "1-0",
+                                "알-이티파크"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D2021.02.03",
+                                "알-이티파크",
+                                "1-0",
+                                "시트라"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR Cup2020.11.25",
+                                "시트라",
+                                "0-1",
+                                "알-이티파크"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D2020.08.16",
+                                "알-이티파크",
+                                "2-3",
+                                "시트라"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D2019.09.23",
+                                "시트라",
+                                "0-0",
+                                "알-이티파크"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "BHR D2019.04.22",
+                                "시트라",
+                                "7-1",
+                                "알-이티파크"
+                            ]
+                        }
+                    ]
+                },
+                "fixtures": {
+                    "home": [
+                        {
+                            "league": "바레인 프리미어리그",
+                            "match_time": "2026-12-11 15:00:00",
+                            "teams": "12.11 2026 vs 알-나즈마 vs 알-이티파크 vs 8 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "킹스컵",
+                            "match_time": "2026-12-21 16:00:00",
+                            "teams": "12.21 2026 vs 알-이티파크 vs 알 칼리디야 vs 18 일",
+                            "interval": "18 일"
+                        },
+                        {
+                            "league": "바레인 프리미어리그",
+                            "match_time": "2026-12-25 15:00:00",
+                            "teams": "12.25 2026 vs 알-이티파크 vs 아알리 클럽 vs 22 일",
+                            "interval": "22 일"
+                        }
+                    ],
+                    "away": [
+                        {
+                            "league": "바레인 프리미어리그",
+                            "match_time": "2026-12-12 15:00:00",
+                            "teams": "12.12 2026 vs 시트라 vs 마나마 클럽 vs 9 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "킹스컵",
+                            "match_time": "2026-12-18 15:00:00",
+                            "teams": "12.18 2026 vs 시트라 vs 바레인 SC vs 15 일",
+                            "interval": "15 일"
+                        },
+                        {
+                            "league": "바레인 프리미어리그",
+                            "match_time": "2026-12-27 16:00:00",
+                            "teams": "12.27 2026 vs 알 칼리디야 vs 시트라 vs 24 일",
+                            "interval": "24 일"
+                        }
+                    ]
+                }
+            }
+        },
+        "3119153": {
+            "match_code": "3119153",
+            "head_info": {
+                "league": "수단 프리미어리그",
+                "round": "수단 프리미어리그·  라운드 3",
+                "match_time_raw": "12/4/2026 1:00:00 PM",
+                "match_time_display": "2026-12-04 22:00",
+                "stadium": "",
+                "home_stadium": "-",
+                "weather": ""
+            },
+            "home": "Shabab Al Managil",
+            "away": "라비타 코스티",
+            "meta_details": {
+                "rankings": [
+                    {
+                        "team_type": "홈팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "9",
+                        "team": "Shabab Al Managil",
+                        "played": "1",
+                        "win": "0",
+                        "draw": "0",
+                        "loss": "1",
+                        "goals_for": "2",
+                        "goals_against": "3",
+                        "goal_diff": "-1",
+                        "points": "0"
+                    },
+                    {
+                        "team_type": "원정팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "19",
+                        "team": "라비타 코스티",
+                        "played": "10",
                         "win": "3",
                         "draw": "1",
-                        "loss": "3",
-                        "goals_for": "18",
-                        "goals_against": "16",
-                        "goal_diff": "2",
+                        "loss": "6",
+                        "goals_for": "7",
+                        "goals_against": "14",
+                        "goal_diff": "-7",
                         "points": "10"
                     }
                 ],
                 "recent_form": {
                     "home_summary": {
-                        "recent_record": "3승 2무 5패",
-                        "goals_per_game": "2.20",
-                        "conceded_per_game": "2.50"
+                        "recent_record": "0승 1무 1패",
+                        "goals_per_game": "1.00",
+                        "conceded_per_game": "1.50"
+                    },
+                    "away_summary": {
+                        "recent_record": "2승 1무 7패",
+                        "goals_per_game": "0.60",
+                        "conceded_per_game": "1.60"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [],
+                    "matches": []
+                },
+                "fixtures": {
+                    "home": [
+                        {
+                            "league": "수단 프리미어리그",
+                            "match_time": "2026-12-10 14:00:00",
+                            "teams": "12.10 2026 vs Shabab Al Managil vs 메리크 코스티 vs 6 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "수단 프리미어리그",
+                            "match_time": "2026-12-14 14:00:00",
+                            "teams": "12.14 2026 vs 마다니 vs Shabab Al Managil vs 10 일",
+                            "interval": "10 일"
+                        },
+                        {
+                            "league": "수단 프리미어리그",
+                            "match_time": "2026-12-20 14:00:00",
+                            "teams": "12.20 2026 vs Zamala Ruwaba vs Shabab Al Managil vs 16 일",
+                            "interval": "16 일"
+                        }
+                    ],
+                    "away": [
+                        {
+                            "league": "수단 프리미어리그",
+                            "match_time": "2026-12-09 14:00:00",
+                            "teams": "12.09 2026 vs Al Hilal Manaqil vs 라비타 코스티 vs 5 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "수단 프리미어리그",
+                            "match_time": "2026-12-14 14:00:00",
+                            "teams": "12.14 2026 vs 라비타 코스티 vs Umm Mughad vs 10 일",
+                            "interval": "10 일"
+                        },
+                        {
+                            "league": "수단 프리미어리그",
+                            "match_time": "2026-12-20 14:00:00",
+                            "teams": "12.20 2026 vs 라비타 코스티 vs Al-Merreikh Obeid vs 16 일",
+                            "interval": "16 일"
+                        }
+                    ]
+                }
+            }
+        },
+        "3119154": {
+            "match_code": "3119154",
+            "head_info": {
+                "league": "수단 프리미어리그",
+                "round": "수단 프리미어리그·  라운드 3",
+                "match_time_raw": "12/4/2026 1:00:00 PM",
+                "match_time_display": "2026-12-04 22:00",
+                "stadium": "",
+                "home_stadium": "-",
+                "weather": ""
+            },
+            "home": "Zamala Ruwaba",
+            "away": "Umm Mughad",
+            "meta_details": {
+                "rankings": [
+                    {
+                        "team_type": "홈팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "15",
+                        "team": "Zamala Ruwaba",
+                        "played": "10",
+                        "win": "3",
+                        "draw": "2",
+                        "loss": "5",
+                        "goals_for": "11",
+                        "goals_against": "13",
+                        "goal_diff": "-2",
+                        "points": "11"
+                    },
+                    {
+                        "team_type": "원정팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "4",
+                        "team": "Umm Mughad",
+                        "played": "10",
+                        "win": "6",
+                        "draw": "2",
+                        "loss": "2",
+                        "goals_for": "18",
+                        "goals_against": "7",
+                        "goal_diff": "11",
+                        "points": "20"
+                    }
+                ],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "4승 2무 4패",
+                        "goals_per_game": "1.10",
+                        "conceded_per_game": "0.80"
                     },
                     "away_summary": {
                         "recent_record": "4승 1무 5패",
-                        "goals_per_game": "1.60",
+                        "goals_per_game": "1.20",
                         "conceded_per_game": "1.70"
                     },
                     "matches": []
                 },
                 "h2h": {
-                    "summary": [
-                        "승 0 (0%)",
-                        "무승부 1 (100%)",
-                        "2.00",
-                        "경기당 득점"
-                    ],
-                    "matches": [
+                    "summary": [],
+                    "matches": []
+                },
+                "fixtures": {
+                    "home": [
                         {
-                            "row_data": [
-                                "PLI CUP2025.10.29",
-                                "선덜랜드 U21",
-                                "2-2",
-                                "안더레흐트 2"
-                            ]
+                            "league": "수단 프리미어리그",
+                            "match_time": "2026-12-10 14:00:00",
+                            "teams": "12.10 2026 vs Zamala Ruwaba vs Al-Merreikh Obeid vs 6 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "수단 프리미어리그",
+                            "match_time": "2026-12-15 14:00:00",
+                            "teams": "12.15 2026 vs Zamala Ruwaba vs Al Hilal Manaqil vs 11 일",
+                            "interval": "11 일"
+                        },
+                        {
+                            "league": "수단 프리미어리그",
+                            "match_time": "2026-12-20 14:00:00",
+                            "teams": "12.20 2026 vs Zamala Ruwaba vs Shabab Al Managil vs 16 일",
+                            "interval": "16 일"
+                        }
+                    ],
+                    "away": [
+                        {
+                            "league": "수단 프리미어리그",
+                            "match_time": "2026-12-09 14:00:00",
+                            "teams": "12.09 2026 vs 마다니 vs Umm Mughad vs 5 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "수단 프리미어리그",
+                            "match_time": "2026-12-14 14:00:00",
+                            "teams": "12.14 2026 vs 라비타 코스티 vs Umm Mughad vs 10 일",
+                            "interval": "10 일"
+                        },
+                        {
+                            "league": "수단 프리미어리그",
+                            "match_time": "2026-12-19 14:00:00",
+                            "teams": "12.19 2026 vs 메리크 코스티 vs Umm Mughad vs 15 일",
+                            "interval": "15 일"
                         }
                     ]
+                }
+            }
+        },
+        "3065022": {
+            "match_code": "3065022",
+            "head_info": {
+                "league": "프리미어리그 인터내셔널컵",
+                "round": "",
+                "match_time_raw": "12/3/2026 7:00:00 PM",
+                "match_time_display": "2026-12-04 04:00",
+                "stadium": "",
+                "home_stadium": "-",
+                "weather": ""
+            },
+            "home": "미들스브로 U21",
+            "away": "모나코 II",
+            "meta_details": {
+                "rankings": [
+                    {
+                        "team_type": "홈팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "ENG U21-29",
+                        "team": "미들스브로 U21",
+                        "played": "8",
+                        "win": "0",
+                        "draw": "3",
+                        "loss": "5",
+                        "goals_for": "11",
+                        "goals_against": "17",
+                        "goal_diff": "-6",
+                        "points": "3"
+                    }
+                ],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "2승 4무 4패",
+                        "goals_per_game": "1.60",
+                        "conceded_per_game": "2.30"
+                    },
+                    "away_summary": {
+                        "recent_record": "6승 0무 4패",
+                        "goals_per_game": "2.40",
+                        "conceded_per_game": "1.50"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [],
+                    "matches": []
                 },
                 "fixtures": {
                     "home": [
                         {
                             "league": "U21 프리미어 리그",
-                            "match_time": "2026-12-14 19:00:00",
-                            "teams": "12.14 2026 vs 본머스 U21 vs 선덜랜드 U21 vs 12 일",
+                            "match_time": "2026-12-11 19:00:00",
+                            "teams": "12.11 2026 vs 미들스브로 U21 vs 레스터 U21 vs 8 일",
                             "interval": "시작전"
                         },
                         {
                             "league": "U21 프리미어 리그",
-                            "match_time": "2026-12-21 19:00:00",
-                            "teams": "12.21 2026 vs 선덜랜드 U21 vs 풀럼 U21 vs 19 일",
-                            "interval": "19 일"
+                            "match_time": "2026-12-18 19:00:00",
+                            "teams": "12.18 2026 vs 번리 U21 vs 미들스브로 U21 vs 15 일",
+                            "interval": "15 일"
                         },
                         {
                             "league": "U21 프리미어 리그",
                             "match_time": "2027-01-08 19:00:00",
-                            "teams": "01.08 2027 vs 첼시 U21 vs 선덜랜드 U21 vs 37 일",
-                            "interval": "37 일"
+                            "teams": "01.08 2027 vs 웨스트햄 U21 vs 미들스브로 U21 vs 36 일",
+                            "interval": "36 일"
                         }
                     ],
                     "away": [
                         {
                             "league": "프리미어리그 인터내셔널컵",
-                            "match_time": "2027-01-12 19:30:00",
-                            "teams": "01.12 2027 vs 브라이튼 U21 vs 안더레흐트 2 vs 41 일",
+                            "match_time": "2027-01-27 19:00:00",
+                            "teams": "01.27 2027 vs 사우샘프턴 U21 vs 모나코 II vs 55 일",
                             "interval": "시작전"
                         }
                     ]
                 }
             }
         },
-        "3065065": {
-            "match_code": "3065065",
+        "3118106": {
+            "match_code": "3118106",
             "head_info": {
-                "league": "프리미어리그 인터내셔널컵",
+                "league": "리그 1",
                 "round": "",
-                "match_time_raw": "12/2/2026 7:30:00 PM",
-                "match_time_display": "2026-12-03 04:30",
+                "match_time_raw": "12/3/2026 4:00:00 PM",
+                "match_time_display": "2026-12-04 01:00",
                 "stadium": "",
                 "home_stadium": "-",
-                "weather": ""
+                "weather": "구름 조금,  32°C"
             },
-            "home": "브라이튼 U21",
-            "away": "용 PSV",
+            "home": "겐드림",
+            "away": "폼피어",
             "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "홈팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "ENG U21-10",
-                        "team": "브라이튼 U21",
-                        "played": "7",
-                        "win": "3",
-                        "draw": "2",
-                        "loss": "2",
-                        "goals_for": "16",
-                        "goals_against": "15",
-                        "goal_diff": "1",
-                        "points": "11"
-                    },
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "HOL D2-15",
-                        "team": "용 PSV",
-                        "played": "17",
-                        "win": "5",
-                        "draw": "5",
-                        "loss": "7",
-                        "goals_for": "24",
-                        "goals_against": "29",
-                        "goal_diff": "-5",
-                        "points": "20"
-                    }
-                ],
+                "rankings": [],
                 "recent_form": {
                     "home_summary": {
-                        "recent_record": "6승 1무 3패",
-                        "goals_per_game": "2.20",
-                        "conceded_per_game": "2.50"
+                        "recent_record": "5승 4무 1패",
+                        "goals_per_game": "1.40",
+                        "conceded_per_game": "1.00"
                     },
                     "away_summary": {
-                        "recent_record": "3승 2무 5패",
-                        "goals_per_game": "1.80",
-                        "conceded_per_game": "1.60"
+                        "recent_record": "4승 3무 3패",
+                        "goals_per_game": "1.30",
+                        "conceded_per_game": "0.90"
                     },
                     "matches": []
                 },
                 "h2h": {
                     "summary": [
                         "승 0 (0%)",
-                        "무승부 1 (100%)",
-                        "2.00",
-                        "경기당 득점"
+                        "무승부 4 (80%)",
+                        "승 1 (20%)",
+                        "0.40",
+                        "경기당 득점",
+                        "0.80"
                     ],
                     "matches": [
                         {
                             "row_data": [
-                                "PLI CUP2022.12.05",
-                                "브라이튼 U21",
-                                "2-2",
-                                "용 PSV"
+                                "MAU D12026.02.11",
+                                "폼피어",
+                                "0-0",
+                                "겐드림"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "MAU D12025.10.26",
+                                "겐드림",
+                                "0-0",
+                                "폼피어"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "MAU D12025.03.03",
+                                "폼피어",
+                                "3-1",
+                                "겐드림"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "MAU D12024.10.25",
+                                "겐드림",
+                                "0-0",
+                                "폼피어"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "MAU D12023.11.25",
+                                "폼피어",
+                                "1-1",
+                                "겐드림"
                             ]
                         }
                     ]
                 },
                 "fixtures": {
-                    "home": [
-                        {
-                            "league": "프리미어리그 컵",
-                            "match_time": "2026-12-07 19:00:00",
-                            "teams": "12.07 2026 vs 셰필드U U21 vs 브라이튼 U21 vs 5 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "U21 프리미어 리그",
-                            "match_time": "2026-12-14 19:00:00",
-                            "teams": "12.14 2026 vs 웨스트브롬 U21 vs 브라이튼 U21 vs 12 일",
-                            "interval": "12 일"
-                        },
-                        {
-                            "league": "U21 프리미어 리그",
-                            "match_time": "2026-12-21 19:00:00",
-                            "teams": "12.21 2026 vs 토튼햄 U21 vs 브라이튼 U21 vs 19 일",
-                            "interval": "19 일"
-                        }
-                    ],
-                    "away": [
-                        {
-                            "league": "에이르스터 디비시",
-                            "match_time": "2026-12-07 19:00:00",
-                            "teams": "12.07 2026 vs 용 PSV vs 흐라프스합 vs 5 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "에이르스터 디비시",
-                            "match_time": "2026-12-11 19:00:00",
-                            "teams": "12.11 2026 vs FC 엠멘 vs 용 PSV vs 9 일",
-                            "interval": "9 일"
-                        },
-                        {
-                            "league": "에이르스터 디비시",
-                            "match_time": "2026-12-21 19:00:00",
-                            "teams": "12.21 2026 vs 용 PSV vs 아인트호벤 FC vs 19 일",
-                            "interval": "19 일"
-                        }
-                    ]
+                    "home": [],
+                    "away": []
                 }
             }
         }
