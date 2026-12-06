@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-06 11:18:40",
+    "last_updated": "2026-12-06 20:46:22",
     "match_details": {
         "3018889": {
             "match_code": "3018889",
@@ -10,7 +10,7 @@
                 "match_time_display": "2026-12-07 01:30",
                 "stadium": "",
                 "home_stadium": "Waldstadion an der Kaiserlinde",
-                "weather": "맑음,  -1°C"
+                "weather": "맑음,  2℃～3℃"
             },
             "home": "엘버스베르크",
             "away": "VfB 슈투트가르트",
@@ -115,7 +115,7 @@
                 "match_time_display": "2026-12-07 22:45",
                 "stadium": "Berktago Stadium",
                 "home_stadium": "Berktago Stadium",
-                "weather": ""
+                "weather": "구름 조금,  3°C"
             },
             "home": "파크타코르",
             "away": "트락토르",
@@ -224,21 +224,21 @@
                     "away": [
                         {
                             "league": "페르시안 걸프 프로리그",
+                            "match_time": "2026-12-12 13:00:00",
+                            "teams": "12.12 2026 vs 파지르 세파시 vs 트락토르 vs 5 일",
+                            "interval": "시작전"
+                        },
+                        {
+                            "league": "페르시안 걸프 프로리그",
                             "match_time": "2026-12-17 11:30:00",
                             "teams": "12.17 2026 vs 트락토르 vs 나사지 마잔다란 vs 10 일",
-                            "interval": "시작전"
+                            "interval": "10 일"
                         },
                         {
                             "league": "페르시안 걸프 프로리그",
                             "match_time": "2026-12-23 13:00:00",
                             "teams": "12.23 2026 vs 알루미늄 아라크 vs 트락토르 vs 16 일",
                             "interval": "16 일"
-                        },
-                        {
-                            "league": "AFC 챔피언스리그",
-                            "match_time": "2027-02-08 16:00:00",
-                            "teams": "02.08 2027 vs 트락토르 vs 알 사드 vs 63 일",
-                            "interval": "63 일"
                         }
                     ]
                 }
@@ -253,7 +253,7 @@
                 "match_time_display": "2026-12-07 01:30",
                 "stadium": "Tottenham Hotspur Stadium",
                 "home_stadium": "Tottenham Hotspur Stadium",
-                "weather": "흐림,  8°C"
+                "weather": "맑음,  8℃～9℃"
             },
             "home": "토트넘",
             "away": "아스널",
@@ -446,7 +446,7 @@
                 "match_time_display": "2026-12-07 00:15",
                 "stadium": "San Mames",
                 "home_stadium": "San Mames",
-                "weather": "흐림,  13°C"
+                "weather": "흐림,  12℃～13℃"
             },
             "home": "아틀레틱 빌바오",
             "away": "레알 마드리드",
@@ -639,7 +639,7 @@
                 "match_time_display": "2026-12-07 02:30",
                 "stadium": "Coliseum Alfonso Perez",
                 "home_stadium": "Coliseum Alfonso Perez",
-                "weather": "맑음,  8°C"
+                "weather": "맑음,  9℃～10℃"
             },
             "home": "헤타페",
             "away": "발렌시아",
@@ -832,7 +832,7 @@
                 "match_time_display": "2026-12-07 05:00",
                 "stadium": "Riyadh Air Metropolitano",
                 "home_stadium": "Civitas Metropolitano",
-                "weather": "구름 조금,  7°C"
+                "weather": "맑음,  6℃～7℃"
             },
             "home": "AT 마드리드",
             "away": "베티스",
@@ -1025,7 +1025,7 @@
                 "match_time_display": "2026-12-07 02:00",
                 "stadium": "Allianz Stadium(Turin)",
                 "home_stadium": "Allianz Stadium(Turin)",
-                "weather": "맑음,  3°C"
+                "weather": "맑음,  2℃～3℃"
             },
             "home": "유벤투스",
             "away": "우디네세",
@@ -1218,7 +1218,7 @@
                 "match_time_display": "2026-12-07 04:45",
                 "stadium": "San Siro",
                 "home_stadium": "San Siro",
-                "weather": "구름 조금,  0°C"
+                "weather": "맑음,  4℃～5℃"
             },
             "home": "AC 밀란",
             "away": "파르마",
@@ -1411,7 +1411,7 @@
                 "match_time_display": "2026-12-07 01:15",
                 "stadium": "de la Route de Lorient Stade",
                 "home_stadium": "de la Route de Lorient Stade",
-                "weather": "흐림,  6°C"
+                "weather": "흐림,  9℃～10℃"
             },
             "home": "렌",
             "away": "브레스트",
@@ -1604,7 +1604,7 @@
                 "match_time_display": "2026-12-07 04:45",
                 "stadium": "Velodrome Stade",
                 "home_stadium": "Velodrome Stade",
-                "weather": "맑음,  8°C"
+                "weather": "맑음,  11℃～12℃"
             },
             "home": "마르세유",
             "away": "니스",
@@ -1613,7 +1613,7 @@
                     {
                         "team_type": "홈팀 리그전적",
                         "sub_category": "최근전적",
-                        "rank": "3",
+                        "rank": "5",
                         "team": "마르세유",
                         "played": "12",
                         "win": "7",
@@ -1627,7 +1627,7 @@
                     {
                         "team_type": "원정팀 리그전적",
                         "sub_category": "최근전적",
-                        "rank": "7",
+                        "rank": "8",
                         "team": "니스",
                         "played": "12",
                         "win": "6",
@@ -1779,7 +1779,7 @@
                         },
                         {
                             "league": "프랑스 리그 1",
-                            "match_time": "2027-01-02 16:00:00",
+                            "match_time": "2027-01-02 20:00:00",
                             "teams": "01.02 2027 vs 모나코 vs 니스 vs 27 일",
                             "interval": "27 일"
                         }
@@ -1796,7 +1796,7 @@
                 "match_time_display": "2026-12-07 00:15",
                 "stadium": "Nou Castalia",
                 "home_stadium": "Nou Castalia",
-                "weather": "흐림,  13°C"
+                "weather": "흐림,  9℃～10℃"
             },
             "home": "카스테욘",
             "away": "알메리아",
@@ -1989,7 +1989,7 @@
                 "match_time_display": "2026-12-07 02:30",
                 "stadium": "",
                 "home_stadium": "-",
-                "weather": "이슬비,  16°C"
+                "weather": "맑음,  14℃～15℃"
             },
             "home": "세우타",
             "away": "알바세테",
@@ -2126,7 +2126,7 @@
                 "match_time_display": "2026-12-07 02:30",
                 "stadium": "El Molinon",
                 "home_stadium": "El Molinon",
-                "weather": "맑음,  11°C"
+                "weather": "흐림,  11℃～12℃"
             },
             "home": "히혼",
             "away": "그라나다",
@@ -2319,7 +2319,7 @@
                 "match_time_display": "2026-12-07 05:00",
                 "stadium": "Municipal de Montilivi",
                 "home_stadium": "Municipal de Montilivi",
-                "weather": "맑음,  7°C"
+                "weather": "맑음,  10℃～11℃"
             },
             "home": "지로나",
             "away": "바야돌리드",
@@ -2512,7 +2512,7 @@
                 "match_time_display": "2026-12-07 00:45",
                 "stadium": "ADO Den Haag Stadion",
                 "home_stadium": "ADO Den Haag Stadion",
-                "weather": "흐림,  7°C"
+                "weather": "맑음,  7℃～8℃"
             },
             "home": "덴 하그",
             "away": "엑셀시오르",
@@ -2705,7 +2705,7 @@
                 "match_time_display": "2026-12-07 00:15",
                 "stadium": "Alexandra Stadium",
                 "home_stadium": "Alexandra Stadium",
-                "weather": "흐림,  10°C"
+                "weather": "흐림,  8℃～9℃"
             },
             "home": "크루",
             "away": "플리머스",
@@ -2898,7 +2898,7 @@
                 "match_time_display": "2026-12-07 02:30",
                 "stadium": "",
                 "home_stadium": "-",
-                "weather": "흐림,  9°C"
+                "weather": "흐림,  8℃～9℃"
             },
             "home": "플리머스 파크웨이",
             "away": "바넷",
@@ -2989,22 +2989,22 @@
                     ],
                     "away": [
                         {
-                            "league": "EFL 트로피",
-                            "match_time": "2026-12-08 14:00:00",
-                            "teams": "12.08 2026 vs 바넷 vs 레스터 vs 2 일",
-                            "interval": "시작전"
-                        },
-                        {
                             "league": "리그 2",
                             "match_time": "2026-12-12 15:00:00",
                             "teams": "12.12 2026 vs 바넷 vs 노스햄턴 vs 6 일",
-                            "interval": "6 일"
+                            "interval": "시작전"
                         },
                         {
                             "league": "리그 2",
                             "match_time": "2026-12-19 15:00:00",
                             "teams": "12.19 2026 vs 그림즈비 타운 vs 바넷 vs 13 일",
                             "interval": "13 일"
+                        },
+                        {
+                            "league": "EFL 트로피",
+                            "match_time": "2026-12-22 19:00:00",
+                            "teams": "12.22 2026 vs 바넷 vs 레스터 vs 16 일",
+                            "interval": "16 일"
                         }
                     ]
                 }
@@ -3019,7 +3019,7 @@
                 "match_time_display": "2026-12-07 01:30",
                 "stadium": "Charles Abela Memorial Stadium",
                 "home_stadium": "Charles Abela Memorial Stadium",
-                "weather": "맑음,  14°C"
+                "weather": "맑음,  14℃～15℃"
             },
             "home": "모스타",
             "away": "자바르",
@@ -3277,84 +3277,6 @@
                 }
             }
         },
-        "3119805": {
-            "match_code": "3119805",
-            "head_info": {
-                "league": "리그 1",
-                "round": "",
-                "match_time_raw": "12/6/2026 3:30:00 PM",
-                "match_time_display": "2026-12-07 00:30",
-                "stadium": "",
-                "home_stadium": "-",
-                "weather": "구름 조금,  29°C"
-            },
-            "home": "ISCA",
-            "away": "산 페드로",
-            "meta_details": {
-                "rankings": [],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "3승 3무 4패",
-                        "goals_per_game": "0.80",
-                        "conceded_per_game": "0.90"
-                    },
-                    "away_summary": {
-                        "recent_record": "4승 1무 5패",
-                        "goals_per_game": "1.00",
-                        "conceded_per_game": "1.00"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 0 (0%)",
-                        "무승부 2 (50%)",
-                        "승 2 (50%)",
-                        "0.50",
-                        "경기당 득점",
-                        "1.25"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ICPD D12026.05.23",
-                                "ISCA",
-                                "1-1",
-                                "산 페드로"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ICPD D12025.12.14",
-                                "산 페드로",
-                                "2-1",
-                                "ISCA"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ICPD D12025.03.08",
-                                "ISCA",
-                                "0-2",
-                                "산 페드로"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ICPD D12024.11.02",
-                                "산 페드로",
-                                "0-0",
-                                "ISCA"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [],
-                    "away": []
-                }
-            }
-        },
         "3119772": {
             "match_code": "3119772",
             "head_info": {
@@ -3583,6 +3505,538 @@
                             "interval": "16 일"
                         }
                     ]
+                }
+            }
+        },
+        "3119801": {
+            "match_code": "3119801",
+            "head_info": {
+                "league": "리그 1",
+                "round": "리그 1·  라운드 8",
+                "match_time_raw": "12/6/2026 4:30:00 PM",
+                "match_time_display": "2026-12-07 01:30",
+                "stadium": "",
+                "home_stadium": "-",
+                "weather": "맑음,  34°C"
+            },
+            "home": "음부르",
+            "away": "Essamaye FC",
+            "meta_details": {
+                "rankings": [
+                    {
+                        "team_type": "홈팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "15",
+                        "team": "음부르",
+                        "played": "7",
+                        "win": "0",
+                        "draw": "4",
+                        "loss": "3",
+                        "goals_for": "3",
+                        "goals_against": "8",
+                        "goal_diff": "-5",
+                        "points": "4"
+                    },
+                    {
+                        "team_type": "원정팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "11",
+                        "team": "Essamaye FC",
+                        "played": "7",
+                        "win": "2",
+                        "draw": "2",
+                        "loss": "3",
+                        "goals_for": "3",
+                        "goals_against": "4",
+                        "goal_diff": "-1",
+                        "points": "8"
+                    }
+                ],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "0승 5무 5패",
+                        "goals_per_game": "0.30",
+                        "conceded_per_game": "1.20"
+                    },
+                    "away_summary": {
+                        "recent_record": "2승 5무 3패",
+                        "goals_per_game": "0.30",
+                        "conceded_per_game": "0.40"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [],
+                    "matches": []
+                },
+                "fixtures": {
+                    "home": [],
+                    "away": []
+                }
+            }
+        },
+        "3119802": {
+            "match_code": "3119802",
+            "head_info": {
+                "league": "리그 1",
+                "round": "리그 1·  라운드 8",
+                "match_time_raw": "12/6/2026 4:30:00 PM",
+                "match_time_display": "2026-12-07 01:30",
+                "stadium": "",
+                "home_stadium": "-",
+                "weather": "맑음,  29°C"
+            },
+            "home": "퉁게스",
+            "away": "지네라숑 F.",
+            "meta_details": {
+                "rankings": [
+                    {
+                        "team_type": "홈팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "13",
+                        "team": "퉁게스",
+                        "played": "7",
+                        "win": "1",
+                        "draw": "4",
+                        "loss": "2",
+                        "goals_for": "5",
+                        "goals_against": "6",
+                        "goal_diff": "-1",
+                        "points": "7"
+                    },
+                    {
+                        "team_type": "원정팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "10",
+                        "team": "지네라숑 F.",
+                        "played": "7",
+                        "win": "2",
+                        "draw": "3",
+                        "loss": "2",
+                        "goals_for": "8",
+                        "goals_against": "5",
+                        "goal_diff": "3",
+                        "points": "9"
+                    }
+                ],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "2승 4무 4패",
+                        "goals_per_game": "0.60",
+                        "conceded_per_game": "0.90"
+                    },
+                    "away_summary": {
+                        "recent_record": "4승 3무 3패",
+                        "goals_per_game": "1.20",
+                        "conceded_per_game": "0.80"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [
+                        "승 6 (60%)",
+                        "무승부 1 (10%)",
+                        "승 3 (30%)",
+                        "1.20",
+                        "경기당 득점",
+                        "0.60"
+                    ],
+                    "matches": [
+                        {
+                            "row_data": [
+                                "SEN D12026.03.07",
+                                "지네라숑 F.",
+                                "1-0",
+                                "퉁게스"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12025.11.16",
+                                "퉁게스",
+                                "1-0",
+                                "지네라숑 F."
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12025.03.08",
+                                "퉁게스",
+                                "1-2",
+                                "지네라숑 F."
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12024.10.27",
+                                "지네라숑 F.",
+                                "0-0",
+                                "퉁게스"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12024.05.26",
+                                "지네라숑 F.",
+                                "0-1",
+                                "퉁게스"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12024.01.13",
+                                "퉁게스",
+                                "4-0",
+                                "지네라숑 F."
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "INT CF2023.10.21",
+                                "지네라숑 F.",
+                                "1-2",
+                                "퉁게스"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12023.04.02",
+                                "지네라숑 F.",
+                                "2-1",
+                                "퉁게스"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12022.10.30",
+                                "퉁게스",
+                                "1-0",
+                                "지네라숑 F."
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12022.05.22",
+                                "퉁게스",
+                                "1-0",
+                                "지네라숑 F."
+                            ]
+                        }
+                    ]
+                },
+                "fixtures": {
+                    "home": [],
+                    "away": []
+                }
+            }
+        },
+        "3119803": {
+            "match_code": "3119803",
+            "head_info": {
+                "league": "리그 1",
+                "round": "리그 1·  라운드 8",
+                "match_time_raw": "12/6/2026 4:30:00 PM",
+                "match_time_display": "2026-12-07 01:30",
+                "stadium": "",
+                "home_stadium": "-",
+                "weather": "맑음,  27°C"
+            },
+            "home": "우아캄",
+            "away": "디암바르",
+            "meta_details": {
+                "rankings": [
+                    {
+                        "team_type": "홈팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "14",
+                        "team": "우아캄",
+                        "played": "7",
+                        "win": "2",
+                        "draw": "0",
+                        "loss": "5",
+                        "goals_for": "7",
+                        "goals_against": "11",
+                        "goal_diff": "-4",
+                        "points": "6"
+                    },
+                    {
+                        "team_type": "원정팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "7",
+                        "team": "디암바르",
+                        "played": "7",
+                        "win": "2",
+                        "draw": "4",
+                        "loss": "1",
+                        "goals_for": "6",
+                        "goals_against": "3",
+                        "goal_diff": "3",
+                        "points": "10"
+                    }
+                ],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "3승 1무 6패",
+                        "goals_per_game": "1.20",
+                        "conceded_per_game": "1.60"
+                    },
+                    "away_summary": {
+                        "recent_record": "3승 5무 2패",
+                        "goals_per_game": "0.80",
+                        "conceded_per_game": "0.60"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [
+                        "승 4 (40%)",
+                        "무승부 3 (30%)",
+                        "승 3 (30%)",
+                        "1.20",
+                        "경기당 득점",
+                        "1.30"
+                    ],
+                    "matches": [
+                        {
+                            "row_data": [
+                                "SEN D12024.05.04",
+                                "디암바르",
+                                "0-0",
+                                "우아캄"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12023.12.27",
+                                "우아캄",
+                                "2-1",
+                                "디암바르"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D22019.01.05",
+                                "우아캄",
+                                "3-2",
+                                "디암바르"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12018.05.13",
+                                "우아캄",
+                                "1-4",
+                                "디암바르"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12017.04.03",
+                                "우아캄",
+                                "2-1",
+                                "디암바르"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12017.04.01",
+                                "우아캄",
+                                "2-1",
+                                "디암바르"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12016.11.22",
+                                "디암바르",
+                                "2-1",
+                                "우아캄"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12016.03.12",
+                                "디암바르",
+                                "0-0",
+                                "우아캄"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12015.11.09",
+                                "우아캄",
+                                "0-0",
+                                "디암바르"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12015.04.18",
+                                "디암바르",
+                                "2-1",
+                                "우아캄"
+                            ]
+                        }
+                    ]
+                },
+                "fixtures": {
+                    "home": [],
+                    "away": []
+                }
+            }
+        },
+        "3119804": {
+            "match_code": "3119804",
+            "head_info": {
+                "league": "리그 1",
+                "round": "리그 1·  라운드 8",
+                "match_time_raw": "12/6/2026 5:00:00 PM",
+                "match_time_display": "2026-12-07 02:00",
+                "stadium": "",
+                "home_stadium": "-",
+                "weather": "맑음,  27°C"
+            },
+            "home": "자라프",
+            "away": "US 고레",
+            "meta_details": {
+                "rankings": [
+                    {
+                        "team_type": "홈팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "4",
+                        "team": "자라프",
+                        "played": "7",
+                        "win": "3",
+                        "draw": "3",
+                        "loss": "1",
+                        "goals_for": "6",
+                        "goals_against": "3",
+                        "goal_diff": "3",
+                        "points": "12"
+                    },
+                    {
+                        "team_type": "원정팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "1",
+                        "team": "US 고레",
+                        "played": "7",
+                        "win": "4",
+                        "draw": "3",
+                        "loss": "0",
+                        "goals_for": "7",
+                        "goals_against": "1",
+                        "goal_diff": "6",
+                        "points": "15"
+                    }
+                ],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "5승 4무 1패",
+                        "goals_per_game": "1.10",
+                        "conceded_per_game": "0.30"
+                    },
+                    "away_summary": {
+                        "recent_record": "5승 5무 0패",
+                        "goals_per_game": "1.00",
+                        "conceded_per_game": "0.30"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [
+                        "승 5 (50%)",
+                        "무승부 3 (30%)",
+                        "승 2 (20%)",
+                        "0.90",
+                        "경기당 득점",
+                        "0.30"
+                    ],
+                    "matches": [
+                        {
+                            "row_data": [
+                                "SEN D12026.04.18",
+                                "US 고레",
+                                "0-0",
+                                "자라프"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12025.12.21",
+                                "자라프",
+                                "2-0",
+                                "US 고레"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12025.05.21",
+                                "자라프",
+                                "0-1",
+                                "US 고레"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12024.12.23",
+                                "US 고레",
+                                "2-0",
+                                "자라프"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12024.03.17",
+                                "자라프",
+                                "2-0",
+                                "US 고레"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12023.11.19",
+                                "US 고레",
+                                "0-1",
+                                "자라프"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12023.04.15",
+                                "US 고레",
+                                "0-0",
+                                "자라프"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12022.11.12",
+                                "자라프",
+                                "0-0",
+                                "US 고레"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12022.04.30",
+                                "자라프",
+                                "3-0",
+                                "US 고레"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "SEN D12022.01.02",
+                                "US 고레",
+                                "0-1",
+                                "자라프"
+                            ]
+                        }
+                    ]
+                },
+                "fixtures": {
+                    "home": [],
+                    "away": []
                 }
             }
         },
@@ -3939,7 +4393,7 @@
                 "match_time_display": "2026-12-07 02:00",
                 "stadium": "",
                 "home_stadium": "-",
-                "weather": "구름 조금,  31°C"
+                "weather": "흐림,  31°C"
             },
             "home": "아산테 코토코",
             "away": "하트 오브 오크",
