@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-07 11:31:50",
+    "last_updated": "2026-12-07 22:09:34",
     "lineup_details": {
         "3059479": {
             "match_code": "3059479",
@@ -188015,17 +188015,17 @@
                     "status": "결장",
                     "stats": {
                         "player_id": "163238",
-                        "matches_played": 0,
-                        "total_play_time": 0,
-                        "avg_play_time": 0.0,
+                        "matches_played": 5,
+                        "total_play_time": 66,
+                        "avg_play_time": 13.2,
                         "grade": "D",
                         "important_stats": {
-                            "경기": "-",
-                            "출전시간": "-",
-                            "경기당 평점": "-",
-                            "득점(PK)": "-",
-                            "도움": "-",
-                            "카드": "-"
+                            "경기": "5",
+                            "출전시간": "66",
+                            "경기당 평점": "5.08",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/1"
                         }
                     }
                 },
@@ -188182,27 +188182,6 @@
                             "득점(PK)": "0(0)",
                             "도움": "0",
                             "카드": "0/1"
-                        }
-                    }
-                },
-                {
-                    "number": "4",
-                    "name": "바르톨 프라니치",
-                    "player_id": "201205",
-                    "status": "결장",
-                    "stats": {
-                        "player_id": "201205",
-                        "matches_played": 2,
-                        "total_play_time": 135,
-                        "avg_play_time": 67.5,
-                        "grade": "B",
-                        "important_stats": {
-                            "경기": "2",
-                            "출전시간": "135",
-                            "경기당 평점": "6.74",
-                            "득점(PK)": "0(0)",
-                            "도움": "0",
-                            "카드": "0/0"
                         }
                     }
                 }
@@ -188424,6 +188403,900 @@
                             "득점(PK)": "0(0)",
                             "도움": "0",
                             "카드": "0/0"
+                        }
+                    }
+                }
+            ]
+        },
+        "3068964": {
+            "match_code": "3068964",
+            "home": "파크타코르",
+            "away": "트락토르",
+            "home_absentees": [
+                {
+                    "number": "27",
+                    "name": "Sardor Sobirkhuzhaev",
+                    "player_id": "121198",
+                    "status": "출전의심/기타",
+                    "stats": {
+                        "player_id": "121198",
+                        "matches_played": 25,
+                        "total_play_time": 2057,
+                        "avg_play_time": 82.3,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "25",
+                            "출전시간": "2057",
+                            "경기당 평점": "0",
+                            "득점(PK)": "2(0)",
+                            "도움": "0",
+                            "카드": "0/0"
+                        }
+                    }
+                },
+                {
+                    "number": "5",
+                    "name": "모르테자 푸랄리간지",
+                    "player_id": "127600",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "127600",
+                        "matches_played": 4,
+                        "total_play_time": 115,
+                        "avg_play_time": 28.8,
+                        "grade": "D",
+                        "important_stats": {
+                            "경기": "4",
+                            "출전시간": "115",
+                            "경기당 평점": "0",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/0"
+                        }
+                    }
+                }
+            ],
+            "away_absentees": [
+                {
+                    "number": "9",
+                    "name": "메흐디 토라비",
+                    "player_id": "136442",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "136442",
+                        "matches_played": 1,
+                        "total_play_time": 24,
+                        "avg_play_time": 24.0,
+                        "grade": "D",
+                        "important_stats": {
+                            "경기": "1",
+                            "출전시간": "24",
+                            "경기당 평점": "6.27",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/0"
+                        }
+                    }
+                },
+                {
+                    "number": "8",
+                    "name": "Igor Postonjski",
+                    "player_id": "153246",
+                    "status": "출전의심/기타",
+                    "stats": {
+                        "player_id": "153246",
+                        "matches_played": 2,
+                        "total_play_time": 180,
+                        "avg_play_time": 90.0,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "2",
+                            "출전시간": "180",
+                            "경기당 평점": "7.15",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/0"
+                        }
+                    }
+                },
+                {
+                    "number": "58",
+                    "name": "Mohammad Daneshgar",
+                    "player_id": "168343",
+                    "status": "출전의심/기타",
+                    "stats": {
+                        "player_id": "168343",
+                        "matches_played": 4,
+                        "total_play_time": 238,
+                        "avg_play_time": 59.5,
+                        "grade": "B",
+                        "important_stats": {
+                            "경기": "4",
+                            "출전시간": "238",
+                            "경기당 평점": "5.20",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "1/0"
+                        }
+                    }
+                },
+                {
+                    "number": "22",
+                    "name": "Mohammad Naderi",
+                    "player_id": "181819",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "181819",
+                        "matches_played": 24,
+                        "total_play_time": 1630,
+                        "avg_play_time": 67.9,
+                        "grade": "B",
+                        "important_stats": {
+                            "경기": "24",
+                            "출전시간": "1630",
+                            "경기당 평점": "6.52",
+                            "득점(PK)": "1(0)",
+                            "도움": "1",
+                            "카드": "1/4"
+                        }
+                    }
+                },
+                {
+                    "number": "33",
+                    "name": "Farshad 파라지",
+                    "player_id": "183798",
+                    "status": "출전의심/기타",
+                    "stats": {
+                        "player_id": "183798",
+                        "matches_played": 3,
+                        "total_play_time": 241,
+                        "avg_play_time": 80.3,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "3",
+                            "출전시간": "241",
+                            "경기당 평점": "5.87",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "1/0"
+                        }
+                    }
+                }
+            ]
+        },
+        "3068965": {
+            "match_code": "3068965",
+            "home": "알 와슬",
+            "away": "알 이티하드 FC",
+            "home_absentees": [],
+            "away_absentees": [
+                {
+                    "number": "34",
+                    "name": "스테벤 베르그빈",
+                    "player_id": "126824",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "126824",
+                        "matches_played": 0,
+                        "total_play_time": 0,
+                        "avg_play_time": 0.0,
+                        "grade": "D",
+                        "important_stats": {
+                            "경기": "-",
+                            "출전시간": "-",
+                            "경기당 평점": "-",
+                            "득점(PK)": "-",
+                            "도움": "-",
+                            "카드": "-"
+                        }
+                    }
+                },
+                {
+                    "number": "20",
+                    "name": "Ahmed 샤라힐리",
+                    "player_id": "142584",
+                    "status": "출전의심/기타",
+                    "stats": {
+                        "player_id": "142584",
+                        "matches_played": 17,
+                        "total_play_time": 1004,
+                        "avg_play_time": 59.1,
+                        "grade": "B",
+                        "important_stats": {
+                            "경기": "17",
+                            "출전시간": "1004",
+                            "경기당 평점": "6.05",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/3"
+                        }
+                    }
+                },
+                {
+                    "number": "15",
+                    "name": "하산 카디쉬",
+                    "player_id": "148499",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "148499",
+                        "matches_played": 7,
+                        "total_play_time": 522,
+                        "avg_play_time": 74.6,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "7",
+                            "출전시간": "522",
+                            "경기당 평점": "7.01",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/3"
+                        }
+                    }
+                },
+                {
+                    "number": "80",
+                    "name": "하메드 알 감디",
+                    "player_id": "176159",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "176159",
+                        "matches_played": 8,
+                        "total_play_time": 134,
+                        "avg_play_time": 16.8,
+                        "grade": "D",
+                        "important_stats": {
+                            "경기": "8",
+                            "출전시간": "134",
+                            "경기당 평점": "5.79",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/0"
+                        }
+                    }
+                },
+                {
+                    "number": "7",
+                    "name": "호제르",
+                    "player_id": "217276",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "217276",
+                        "matches_played": 15,
+                        "total_play_time": 1165,
+                        "avg_play_time": 77.7,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "15",
+                            "출전시간": "1165",
+                            "경기당 평점": "6.64",
+                            "득점(PK)": "2(0)",
+                            "도움": "2",
+                            "카드": "0/2"
+                        }
+                    }
+                },
+                {
+                    "number": "6",
+                    "name": "사드 Al Mousa",
+                    "player_id": "233691",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "233691",
+                        "matches_played": 4,
+                        "total_play_time": 290,
+                        "avg_play_time": 72.5,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "4",
+                            "출전시간": "290",
+                            "경기당 평점": "7.15",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/1"
+                        }
+                    }
+                },
+                {
+                    "number": "17",
+                    "name": "Mahamadou 둠비아",
+                    "player_id": "256929",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "256929",
+                        "matches_played": 14,
+                        "total_play_time": 1117,
+                        "avg_play_time": 79.8,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "14",
+                            "출전시간": "1117",
+                            "경기당 평점": "6.81",
+                            "득점(PK)": "1(0)",
+                            "도움": "2",
+                            "카드": "0/3"
+                        }
+                    }
+                }
+            ]
+        },
+        "3068966": {
+            "match_code": "3068966",
+            "home": "알 카디시야",
+            "away": "샤말",
+            "home_absentees": [
+                {
+                    "number": "8",
+                    "name": "나이탄 난데스",
+                    "player_id": "137266",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "137266",
+                        "matches_played": 4,
+                        "total_play_time": 283,
+                        "avg_play_time": 70.8,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "4",
+                            "출전시간": "283",
+                            "경기당 평점": "6.57",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/0"
+                        }
+                    }
+                },
+                {
+                    "number": "17",
+                    "name": "가스톤 알바레즈",
+                    "player_id": "160523",
+                    "status": "출전의심/기타",
+                    "stats": {
+                        "player_id": "160523",
+                        "matches_played": 14,
+                        "total_play_time": 1260,
+                        "avg_play_time": 90.0,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "14",
+                            "출전시간": "1260",
+                            "경기당 평점": "6.95",
+                            "득점(PK)": "0(0)",
+                            "도움": "1",
+                            "카드": "0/1"
+                        }
+                    }
+                },
+                {
+                    "number": "32",
+                    "name": "마테오 레테기",
+                    "player_id": "161684",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "161684",
+                        "matches_played": 11,
+                        "total_play_time": 829,
+                        "avg_play_time": 75.4,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "11",
+                            "출전시간": "829",
+                            "경기당 평점": "7.15",
+                            "득점(PK)": "7(1)",
+                            "도움": "2",
+                            "카드": "0/1"
+                        }
+                    }
+                },
+                {
+                    "number": "11",
+                    "name": "Ali Abdullah Hazazi",
+                    "player_id": "203721",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "203721",
+                        "matches_played": 26,
+                        "total_play_time": 692,
+                        "avg_play_time": 26.6,
+                        "grade": "D",
+                        "important_stats": {
+                            "경기": "26",
+                            "출전시간": "692",
+                            "경기당 평점": "6.38",
+                            "득점(PK)": "1(0)",
+                            "도움": "0",
+                            "카드": "0/2"
+                        }
+                    }
+                },
+                {
+                    "number": "23",
+                    "name": "왈리드 알 아마드",
+                    "player_id": "223378",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "223378",
+                        "matches_played": 21,
+                        "total_play_time": 1679,
+                        "avg_play_time": 80.0,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "21",
+                            "출전시간": "1679",
+                            "경기당 평점": "6.97",
+                            "득점(PK)": "5(0)",
+                            "도움": "1",
+                            "카드": "0/9"
+                        }
+                    }
+                },
+                {
+                    "number": "22",
+                    "name": "크리스토퍼 본수 바",
+                    "player_id": "235686",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "235686",
+                        "matches_played": 12,
+                        "total_play_time": 1017,
+                        "avg_play_time": 84.8,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "12",
+                            "출전시간": "1017",
+                            "경기당 평점": "7.30",
+                            "득점(PK)": "1(0)",
+                            "도움": "3",
+                            "카드": "0/0"
+                        }
+                    }
+                },
+                {
+                    "number": "",
+                    "name": "Ali Diabaté",
+                    "player_id": "358413",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "358413",
+                        "matches_played": 2,
+                        "total_play_time": 180,
+                        "avg_play_time": 90.0,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "2",
+                            "출전시간": "180",
+                            "경기당 평점": "6.75",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/0"
+                        }
+                    }
+                }
+            ],
+            "away_absentees": [
+                {
+                    "number": "34",
+                    "name": "Mohamed Hrimat",
+                    "player_id": "212684",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "212684",
+                        "matches_played": 2,
+                        "total_play_time": 114,
+                        "avg_play_time": 57.0,
+                        "grade": "B",
+                        "important_stats": {
+                            "경기": "2",
+                            "출전시간": "114",
+                            "경기당 평점": "6.85",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/1"
+                        }
+                    }
+                }
+            ]
+        },
+        "3068967": {
+            "match_code": "3068967",
+            "home": "에스테갈 F.C.",
+            "away": "네프치 파르고나",
+            "home_absentees": [
+                {
+                    "number": "2",
+                    "name": "살레 하르다니",
+                    "player_id": "218815",
+                    "status": "출전의심/기타",
+                    "stats": {
+                        "player_id": "218815",
+                        "matches_played": 2,
+                        "total_play_time": 90,
+                        "avg_play_time": 45.0,
+                        "grade": "C",
+                        "important_stats": {
+                            "경기": "2",
+                            "출전시간": "90",
+                            "경기당 평점": "6.95",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/0"
+                        }
+                    }
+                },
+                {
+                    "number": "20",
+                    "name": "알리레자 쿠시키",
+                    "player_id": "221235",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "221235",
+                        "matches_played": 3,
+                        "total_play_time": 98,
+                        "avg_play_time": 32.7,
+                        "grade": "C",
+                        "important_stats": {
+                            "경기": "3",
+                            "출전시간": "98",
+                            "경기당 평점": "4.00",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/1"
+                        }
+                    }
+                },
+                {
+                    "number": "27",
+                    "name": "Hossein Goudarzi",
+                    "player_id": "242784",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "242784",
+                        "matches_played": 5,
+                        "total_play_time": 450,
+                        "avg_play_time": 90.0,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "5",
+                            "출전시간": "450",
+                            "경기당 평점": "6.80",
+                            "득점(PK)": "1(0)",
+                            "도움": "0",
+                            "카드": "0/2"
+                        }
+                    }
+                },
+                {
+                    "number": "30",
+                    "name": "Abolfazl Norouzi",
+                    "player_id": "387988",
+                    "status": "출전의심/기타",
+                    "stats": {
+                        "player_id": "387988",
+                        "matches_played": 0,
+                        "total_play_time": 0,
+                        "avg_play_time": 0.0,
+                        "grade": "D",
+                        "important_stats": {
+                            "경기": "-",
+                            "출전시간": "-",
+                            "경기당 평점": "-",
+                            "득점(PK)": "-",
+                            "도움": "-",
+                            "카드": "-"
+                        }
+                    }
+                }
+            ],
+            "away_absentees": []
+        },
+        "3068968": {
+            "match_code": "3068968",
+            "home": "알 힐랄",
+            "away": "알 아인",
+            "home_absentees": [
+                {
+                    "number": "38",
+                    "name": "크리센시오 섬머빌",
+                    "player_id": "172269",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "172269",
+                        "matches_played": 12,
+                        "total_play_time": 1046,
+                        "avg_play_time": 87.2,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "12",
+                            "출전시간": "1046",
+                            "경기당 평점": "7.63",
+                            "득점(PK)": "3(0)",
+                            "도움": "3",
+                            "카드": "0/2"
+                        }
+                    }
+                },
+                {
+                    "number": "77",
+                    "name": "Nawaf Al Habashi",
+                    "player_id": "239660",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "239660",
+                        "matches_played": 3,
+                        "total_play_time": 18,
+                        "avg_play_time": 6.0,
+                        "grade": "D",
+                        "important_stats": {
+                            "경기": "3",
+                            "출전시간": "18",
+                            "경기당 평점": "4.43",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/0"
+                        }
+                    }
+                },
+                {
+                    "number": "70",
+                    "name": "사이몬 부아브레",
+                    "player_id": "251130",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "251130",
+                        "matches_played": 1,
+                        "total_play_time": 67,
+                        "avg_play_time": 67.0,
+                        "grade": "B",
+                        "important_stats": {
+                            "경기": "1",
+                            "출전시간": "67",
+                            "경기당 평점": "6.60",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/0"
+                        }
+                    }
+                }
+            ],
+            "away_absentees": []
+        },
+        "3068969": {
+            "match_code": "3068969",
+            "home": "알 사드",
+            "away": "알 쿠와 알 자위야",
+            "home_absentees": [
+                {
+                    "number": "33",
+                    "name": "클라우디뉴",
+                    "player_id": "142999",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "142999",
+                        "matches_played": 8,
+                        "total_play_time": 683,
+                        "avg_play_time": 85.4,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "8",
+                            "출전시간": "683",
+                            "경기당 평점": "8.46",
+                            "득점(PK)": "3(0)",
+                            "도움": "4",
+                            "카드": "0/0"
+                        }
+                    }
+                },
+                {
+                    "number": "2",
+                    "name": "페드로 미겔",
+                    "player_id": "147308",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "147308",
+                        "matches_played": 9,
+                        "total_play_time": 725,
+                        "avg_play_time": 80.6,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "9",
+                            "출전시간": "725",
+                            "경기당 평점": "7.03",
+                            "득점(PK)": "1(0)",
+                            "도움": "3",
+                            "카드": "0/1"
+                        }
+                    }
+                },
+                {
+                    "number": "19",
+                    "name": "라파 무히카",
+                    "player_id": "157015",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "157015",
+                        "matches_played": 2,
+                        "total_play_time": 161,
+                        "avg_play_time": 80.5,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "2",
+                            "출전시간": "161",
+                            "경기당 평점": "5.95",
+                            "득점(PK)": "0(0)",
+                            "도움": "0",
+                            "카드": "0/1"
+                        }
+                    }
+                },
+                {
+                    "number": "11",
+                    "name": "지오바니",
+                    "player_id": "208711",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "208711",
+                        "matches_played": 8,
+                        "total_play_time": 561,
+                        "avg_play_time": 70.1,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "8",
+                            "출전시간": "561",
+                            "경기당 평점": "7.30",
+                            "득점(PK)": "3(0)",
+                            "도움": "4",
+                            "카드": "0/0"
+                        }
+                    }
+                }
+            ],
+            "away_absentees": []
+        },
+        "3014198": {
+            "match_code": "3014198",
+            "home": "부르고스 CF",
+            "away": "카디스",
+            "home_absentees": [
+                {
+                    "number": "3",
+                    "name": "Ignasi Vilarrasa",
+                    "player_id": "202038",
+                    "status": "출전의심/기타",
+                    "stats": {
+                        "player_id": "202038",
+                        "matches_played": 13,
+                        "total_play_time": 784,
+                        "avg_play_time": 60.3,
+                        "grade": "B",
+                        "important_stats": {
+                            "경기": "13",
+                            "출전시간": "784",
+                            "경기당 평점": "5.92",
+                            "득점(PK)": "0(0)",
+                            "도움": "1",
+                            "카드": "1/0"
+                        }
+                    }
+                }
+            ],
+            "away_absentees": [
+                {
+                    "number": "7",
+                    "name": "유리 Tabatadze",
+                    "player_id": "182777",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "182777",
+                        "matches_played": 18,
+                        "total_play_time": 793,
+                        "avg_play_time": 44.1,
+                        "grade": "C",
+                        "important_stats": {
+                            "경기": "18",
+                            "출전시간": "793",
+                            "경기당 평점": "0",
+                            "득점(PK)": "6(0)",
+                            "도움": "0",
+                            "카드": "0/0"
+                        }
+                    }
+                }
+            ]
+        },
+        "3014202": {
+            "match_code": "3014202",
+            "home": "코르도바",
+            "away": "라스팔마스",
+            "home_absentees": [
+                {
+                    "number": "3",
+                    "name": "다니 Tasende",
+                    "player_id": "228345",
+                    "status": "출전의심/기타",
+                    "stats": {
+                        "player_id": "228345",
+                        "matches_played": 15,
+                        "total_play_time": 1216,
+                        "avg_play_time": 81.1,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "15",
+                            "출전시간": "1216",
+                            "경기당 평점": "6.84",
+                            "득점(PK)": "0(0)",
+                            "도움": "1",
+                            "카드": "0/5"
+                        }
+                    }
+                },
+                {
+                    "number": "29",
+                    "name": "Rubio Jacobo",
+                    "player_id": "309873",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "309873",
+                        "matches_played": 0,
+                        "total_play_time": 0,
+                        "avg_play_time": 0.0,
+                        "grade": "D",
+                        "important_stats": {
+                            "경기": "-",
+                            "출전시간": "-",
+                            "경기당 평점": "-",
+                            "득점(PK)": "-",
+                            "도움": "-",
+                            "카드": "-"
+                        }
+                    }
+                }
+            ],
+            "away_absentees": []
+        },
+        "3112245": {
+            "match_code": "3112245",
+            "home": "기즐리",
+            "away": "노츠카운티",
+            "home_absentees": [],
+            "away_absentees": [
+                {
+                    "number": "28",
+                    "name": "루이스 Macari",
+                    "player_id": "210966",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "210966",
+                        "matches_played": 36,
+                        "total_play_time": 2989,
+                        "avg_play_time": 83.0,
+                        "grade": "A",
+                        "important_stats": {
+                            "경기": "36",
+                            "출전시간": "2989",
+                            "경기당 평점": "6.81",
+                            "득점(PK)": "0(0)",
+                            "도움": "2",
+                            "카드": "0/4"
+                        }
+                    }
+                },
+                {
+                    "number": "14",
+                    "name": "Darius Lipsiuc",
+                    "player_id": "246814",
+                    "status": "결장",
+                    "stats": {
+                        "player_id": "246814",
+                        "matches_played": 10,
+                        "total_play_time": 561,
+                        "avg_play_time": 56.1,
+                        "grade": "B",
+                        "important_stats": {
+                            "경기": "10",
+                            "출전시간": "561",
+                            "경기당 평점": "6.59",
+                            "득점(PK)": "1(0)",
+                            "도움": "0",
+                            "카드": "0/2"
                         }
                     }
                 }
