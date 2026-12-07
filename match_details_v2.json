@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-07 11:32:31",
+    "last_updated": "2026-12-07 22:12:16",
     "match_details": {
         "3068965": {
             "match_code": "3068965",
@@ -932,46 +932,14 @@
                 },
                 "h2h": {
                     "summary": [
-                        "승 2 (33.3%)",
-                        "무승부 1 (16.7%)",
-                        "승 3 (50%)",
+                        "승 1 (50%)",
+                        "무승부 1 (50%)",
+                        "승 0 (0%)",
                         "1.00",
                         "경기당 득점",
-                        "1.33"
+                        "0.00"
                     ],
                     "matches": [
-                        {
-                            "row_data": [
-                                "ITA D12022.03.06",
-                                "베네치아",
-                                "1-4",
-                                "사수올로"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ITA D12021.10.23",
-                                "사수올로",
-                                "3-1",
-                                "베네치아"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ITA SC2008.02.03",
-                                "사수올로",
-                                "1-0",
-                                "베네치아"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ITA SC2007.09.23",
-                                "베네치아",
-                                "2-0",
-                                "사수올로"
-                            ]
-                        },
                         {
                             "row_data": [
                                 "ITA SC2007.04.29",
@@ -1676,6 +1644,283 @@
                 }
             }
         },
+        "3117521": {
+            "match_code": "3117521",
+            "head_info": {
+                "league": "자메이카 프리미어리그",
+                "round": "자메이카 프리미어리그·  라운드 13",
+                "match_time_raw": "12/7/2026 10:05:00 PM",
+                "match_time_display": "2026-12-08 07:05",
+                "stadium": "",
+                "home_stadium": "-",
+                "weather": "구름 조금,  28°C"
+            },
+            "home": "몰린스",
+            "away": "험블 라이온즈",
+            "meta_details": {
+                "rankings": [
+                    {
+                        "team_type": "홈팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "12",
+                        "team": "몰린스",
+                        "played": "11",
+                        "win": "2",
+                        "draw": "2",
+                        "loss": "7",
+                        "goals_for": "11",
+                        "goals_against": "25",
+                        "goal_diff": "-14",
+                        "points": "8"
+                    },
+                    {
+                        "team_type": "원정팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "14",
+                        "team": "험블 라이온즈",
+                        "played": "10",
+                        "win": "0",
+                        "draw": "2",
+                        "loss": "8",
+                        "goals_for": "4",
+                        "goals_against": "30",
+                        "goal_diff": "-26",
+                        "points": "2"
+                    }
+                ],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "1승 2무 7패",
+                        "goals_per_game": "0.80",
+                        "conceded_per_game": "2.30"
+                    },
+                    "away_summary": {
+                        "recent_record": "0승 2무 8패",
+                        "goals_per_game": "0.40",
+                        "conceded_per_game": "3.00"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [
+                        "승 5 (50%)",
+                        "무승부 2 (20%)",
+                        "승 3 (30%)",
+                        "1.40",
+                        "경기당 득점"
+                    ],
+                    "matches": [
+                        {
+                            "row_data": [
+                                "JAM D12025.03.30",
+                                "몰린스",
+                                "1-1",
+                                "험블 라이온즈"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12025.01.28",
+                                "험블 라이온즈",
+                                "1-2",
+                                "몰린스"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12024.10.27",
+                                "몰린스",
+                                "0-1",
+                                "험블 라이온즈"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12024.01.28",
+                                "몰린스",
+                                "3-2",
+                                "험블 라이온즈"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12023.11.05",
+                                "험블 라이온즈",
+                                "1-1",
+                                "몰린스"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12023.02.19",
+                                "험블 라이온즈",
+                                "2-1",
+                                "몰린스"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12022.10.30",
+                                "몰린스",
+                                "3-2",
+                                "험블 라이온즈"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12022.06.12",
+                                "몰린스",
+                                "0-3",
+                                "험블 라이온즈"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12022.03.28",
+                                "험블 라이온즈",
+                                "1-2",
+                                "몰린스"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12021.08.07",
+                                "험블 라이온즈",
+                                "0-1",
+                                "몰린스"
+                            ]
+                        }
+                    ]
+                },
+                "fixtures": {
+                    "home": [],
+                    "away": []
+                }
+            }
+        },
+        "3117525": {
+            "match_code": "3117525",
+            "head_info": {
+                "league": "자메이카 프리미어리그",
+                "round": "자메이카 프리미어리그·  라운드 13",
+                "match_time_raw": "12/8/2026 1:00:00 AM",
+                "match_time_display": "2026-12-08 10:00",
+                "stadium": "",
+                "home_stadium": "-",
+                "weather": "맑음,  27°C"
+            },
+            "home": "라싱 유나이티드",
+            "away": "카발리어",
+            "meta_details": {
+                "rankings": [
+                    {
+                        "team_type": "홈팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "5",
+                        "team": "라싱 유나이티드",
+                        "played": "11",
+                        "win": "5",
+                        "draw": "3",
+                        "loss": "3",
+                        "goals_for": "21",
+                        "goals_against": "15",
+                        "goal_diff": "6",
+                        "points": "18"
+                    },
+                    {
+                        "team_type": "원정팀 리그전적",
+                        "sub_category": "최근전적",
+                        "rank": "9",
+                        "team": "카발리어",
+                        "played": "9",
+                        "win": "4",
+                        "draw": "1",
+                        "loss": "4",
+                        "goals_for": "13",
+                        "goals_against": "14",
+                        "goal_diff": "-1",
+                        "points": "13"
+                    }
+                ],
+                "recent_form": {
+                    "home_summary": {
+                        "recent_record": "4승 3무 3패",
+                        "goals_per_game": "1.80",
+                        "conceded_per_game": "1.30"
+                    },
+                    "away_summary": {
+                        "recent_record": "4승 1무 5패",
+                        "goals_per_game": "1.30",
+                        "conceded_per_game": "1.50"
+                    },
+                    "matches": []
+                },
+                "h2h": {
+                    "summary": [
+                        "승 2 (33.3%)",
+                        "무승부 1 (16.7%)",
+                        "승 3 (50%)",
+                        "1.00",
+                        "경기당 득점",
+                        "1.33"
+                    ],
+                    "matches": [
+                        {
+                            "row_data": [
+                                "JAM D12026.04.26",
+                                "카발리어",
+                                "2-0",
+                                "라싱 유나이티드"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12026.03.01",
+                                "라싱 유나이티드",
+                                "0-1",
+                                "카발리어"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12025.12.14",
+                                "카발리어",
+                                "1-4",
+                                "라싱 유나이티드"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12025.04.17",
+                                "라싱 유나이티드",
+                                "0-3",
+                                "카발리어"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12025.01.21",
+                                "카발리어",
+                                "1-1",
+                                "라싱 유나이티드"
+                            ]
+                        },
+                        {
+                            "row_data": [
+                                "JAM D12024.11.20",
+                                "라싱 유나이티드",
+                                "1-0",
+                                "카발리어"
+                            ]
+                        }
+                    ]
+                },
+                "fixtures": {
+                    "home": [],
+                    "away": []
+                }
+            }
+        },
         "3062653": {
             "match_code": "3062653",
             "head_info": {
@@ -1685,7 +1930,7 @@
                 "match_time_display": "2026-12-08 04:00",
                 "stadium": "",
                 "home_stadium": "-",
-                "weather": "흐림,  7°C"
+                "weather": "흐림,  8°C"
             },
             "home": "Plymouth Argyle U21",
             "away": "본머스 U21",
@@ -1966,110 +2211,6 @@
                             "match_time": "2027-01-04 19:30:00",
                             "teams": "01.04 2027 vs 브라이튼 U21 vs Porto U21 vs 28 일",
                             "interval": "28 일"
-                        }
-                    ]
-                }
-            }
-        },
-        "3062712": {
-            "match_code": "3062712",
-            "head_info": {
-                "league": "잉글랜드 프리미어리그 컵",
-                "round": "",
-                "match_time_raw": "12/7/2026 7:00:00 PM",
-                "match_time_display": "2026-12-08 04:00",
-                "stadium": "",
-                "home_stadium": "-",
-                "weather": ""
-            },
-            "home": "엑세터 U21",
-            "away": "브리스톨시티 U21",
-            "meta_details": {
-                "rankings": [
-                    {
-                        "team_type": "원정팀 리그전적",
-                        "sub_category": "최근전적",
-                        "rank": "ENG U21D2-6",
-                        "team": "브리스톨시티 U21",
-                        "played": "10",
-                        "win": "4",
-                        "draw": "3",
-                        "loss": "3",
-                        "goals_for": "24",
-                        "goals_against": "20",
-                        "goal_diff": "4",
-                        "points": "15"
-                    }
-                ],
-                "recent_form": {
-                    "home_summary": {
-                        "recent_record": "3승 1무 6패",
-                        "goals_per_game": "1.30",
-                        "conceded_per_game": "2.00"
-                    },
-                    "away_summary": {
-                        "recent_record": "3승 2무 5패",
-                        "goals_per_game": "2.40",
-                        "conceded_per_game": "2.50"
-                    },
-                    "matches": []
-                },
-                "h2h": {
-                    "summary": [
-                        "승 2 (66.7%)",
-                        "무승부 1 (33.3%)",
-                        "승 0 (0%)",
-                        "3.00",
-                        "경기당 득점",
-                        "1.67"
-                    ],
-                    "matches": [
-                        {
-                            "row_data": [
-                                "ENG U21LC2026.10.12",
-                                "브리스톨시티 U21",
-                                "3-5",
-                                "엑세터 U21"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG U21LC2025.02.03",
-                                "엑세터 U21",
-                                "2-2",
-                                "브리스톨시티 U21"
-                            ]
-                        },
-                        {
-                            "row_data": [
-                                "ENG U21LC2024.11.11",
-                                "브리스톨시티 U21",
-                                "0-2",
-                                "엑세터 U21"
-                            ]
-                        }
-                    ]
-                },
-                "fixtures": {
-                    "home": [],
-                    "away": [
-                        {
-                            "league": "England U21 Professional Development League 2",
-                            "match_time": "2026-12-15 13:00:00",
-                            "teams": "12.15 2026 vs 브리스톨시티 U21 vs 카디프 U21 vs 8 일",
-                            "interval": "시작전"
-                        },
-                        {
-                            "league": "England U21 Professional Development League 2",
-                            "match_time": "2027-01-12 13:00:00",
-                            "teams": "01.12 2027 vs 브리스톨시티 U21 vs QPR U21 vs 36 일",
-                            "interval": "36 일"
-                        },
-                        {
-                            "league": "England U21 Professional Development League 2",
-                            "match_time": "2027-01-19 13:00:00",
-                            "teams": "01.19 2027 vs 밀월 U21 vs 브리스톨시티 U21 vs 43 일",
-                            "interval": "43 일"
                         }
                     ]
                 }
