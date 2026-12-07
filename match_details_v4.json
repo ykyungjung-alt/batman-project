@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-07 11:25:37",
+    "updated_at": "2026-12-07 22:04:05",
     "leagues": {
         "34": {
             "league_id": 34,
@@ -8862,7 +8862,7 @@
         },
         "218": {
             "league_id": 218,
-            "league_name": "디비전 1 - 북부",
+            "league_name": "스웨덴 디비전 1 - 북부",
             "league_name_error": null,
             "active_round": "30/60",
             "active_round_error": null,
@@ -10124,7 +10124,7 @@
         },
         "10": {
             "league_id": 10,
-            "league_name": "프리미어 리그",
+            "league_name": "러시아 프리미어 리그",
             "league_name_error": null,
             "active_round": "18/30",
             "active_round_error": null,
@@ -10584,7 +10584,7 @@
         },
         "119": {
             "league_id": 119,
-            "league_name": "프리미어 리그",
+            "league_name": "우크라이나 프리미어 리그",
             "league_name_error": null,
             "active_round": "15/30",
             "active_round_error": null,
@@ -11239,7 +11239,7 @@
         },
         "124": {
             "league_id": 124,
-            "league_name": "수페르리가",
+            "league_name": "루마니아 수페르리가",
             "league_name_error": null,
             "active_round": "18/30",
             "active_round_error": null,
@@ -13285,7 +13285,7 @@
         },
         "129": {
             "league_id": 129,
-            "league_name": "수페르리가",
+            "league_name": "세르비아 수페르리가",
             "league_name_error": null,
             "active_round": "18/26",
             "active_round_error": null,
@@ -15607,10 +15607,6 @@
             "active_round_error": null,
             "total_rounds": 34,
             "standing_legends": [
-                {
-                    "color": "",
-                    "description": "승부차기[3-5], 원정 승"
-                },
                 {
                     "color": "#00CCFF",
                     "description": "Play Offs: 1/8-finals"
@@ -20909,6 +20905,10 @@
                 {
                     "color": "#FFFF00",
                     "description": "Title Play-offs"
+                },
+                {
+                    "color": "#B1A7A7",
+                    "description": "강등팀"
                 }
             ],
             "standing_legends_error": null,
@@ -21060,8 +21060,8 @@
                 {
                     "rank": "13",
                     "team": "인터 카쉬",
-                    "tag_color": "",
-                    "tag_label": "일반",
+                    "tag_color": "#B1A7A7",
+                    "tag_label": "강등팀",
                     "경기수": "7",
                     "승": "0",
                     "무": "2",
@@ -21430,7 +21430,7 @@
         },
         "1409": {
             "league_id": 1409,
-            "league_name": "프리미어리그",
+            "league_name": "자메이카 프리미어리그",
             "league_name_error": null,
             "active_round": "13/39",
             "active_round_error": null,
@@ -21853,7 +21853,7 @@
         },
         "1456": {
             "league_id": 1456,
-            "league_name": "프리미어 리그",
+            "league_name": "케냐 프리미어 리그",
             "league_name_error": null,
             "active_round": "12/34",
             "active_round_error": null,
