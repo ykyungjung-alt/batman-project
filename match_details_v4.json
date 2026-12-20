@@ -1,12 +1,12 @@
 {
-    "updated_at": "2026-12-20 20:56:47",
+    "updated_at": "2026-12-21 02:09:06",
     "leagues": {
         "34": {
             "league_id": 34,
-            "league_name": "세리에 A",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "16/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -26,7 +26,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -269,14 +269,14 @@
                     "승점": "9"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "39": {
             "league_id": 39,
-            "league_name": "잉글랜드 리그 1",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "8/46",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 46,
             "standing_legends": [
                 {
@@ -292,7 +292,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -583,14 +583,14 @@
                     "승점": "12"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "40": {
             "league_id": 40,
-            "league_name": "세리에 B",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "18/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -610,7 +610,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -853,14 +853,14 @@
                     "승점": "12"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "36": {
             "league_id": 36,
-            "league_name": "잉글랜드 프리미어리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "16/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -876,7 +876,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -1119,15 +1119,15 @@
                     "승점": "11"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "37": {
             "league_id": 37,
-            "league_name": "EFL 챔피언십",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "23/46",
-            "active_round_error": null,
-            "total_rounds": 46,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -1142,7 +1142,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -1433,14 +1433,14 @@
                     "승점": "15"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "31": {
             "league_id": 31,
-            "league_name": "라리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "17/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -1460,7 +1460,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -1703,15 +1703,15 @@
                     "승점": "5"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "33": {
             "league_id": 33,
-            "league_name": "스페인 라리가2",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "19/42",
-            "active_round_error": null,
-            "total_rounds": 42,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -1726,7 +1726,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -1993,15 +1993,15 @@
                     "승점": "7"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "8": {
             "league_id": 8,
-            "league_name": "분데스리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "14/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FF9966",
@@ -2024,7 +2024,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -2243,15 +2243,15 @@
                     "승점": "6"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "9": {
             "league_id": 9,
-            "league_name": "분데스리가 2부리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "16/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -2270,7 +2270,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -2489,15 +2489,15 @@
                     "승점": "12"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "11": {
             "league_id": 11,
-            "league_name": "프랑스 리그 1",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "15/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FF9966",
@@ -2528,7 +2528,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -2747,15 +2747,15 @@
                     "승점": "8"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "12": {
             "league_id": 12,
-            "league_name": "프랑스 리그 2",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "16/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -2774,7 +2774,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -2993,14 +2993,14 @@
                     "승점": "11"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "25": {
             "league_id": 25,
-            "league_name": "J1 리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "21/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -3016,7 +3016,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -3259,15 +3259,15 @@
                     "승점": "9"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "15": {
             "league_id": 15,
-            "league_name": "K리그 1",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "33/43",
-            "active_round_error": null,
-            "total_rounds": 43,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "",
@@ -3278,7 +3278,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -3353,15 +3353,15 @@
                     "승점": "29"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "1292": {
             "league_id": 1292,
-            "league_name": "K리그 2",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "34/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -3372,7 +3372,7 @@
                     "description": "승격 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -3579,15 +3579,15 @@
                     "승점": "18"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "35": {
             "league_id": 35,
-            "league_name": "잉글랜드 리그 2",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "20/46",
-            "active_round_error": null,
-            "total_rounds": 46,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -3602,7 +3602,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -3893,14 +3893,14 @@
                     "승점": "16"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "90": {
             "league_id": 90,
-            "league_name": "잉글랜드 FA 컵",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "1/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -3908,17 +3908,17 @@
                     "description": "비고: 색칠 팀은 다음 라운드에 진출할 수 있습니다."
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [],
-            "standings_error": "[조건 불일치] ul#standingList li 행 1개 발견했으나 팀 데이터 추출 실패"
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "83": {
             "league_id": 83,
-            "league_name": "코파 이탈리아",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "1/10",
-            "active_round_error": null,
-            "total_rounds": 10,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "",
@@ -3933,17 +3933,17 @@
                     "description": "비고: 색칠 팀은 다음 라운드에 진출할 수 있습니다."
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [],
-            "standings_error": "[조건 불일치] ul#standingList li 행 1개 발견했으나 팀 데이터 추출 실패"
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "23": {
             "league_id": 23,
-            "league_name": "리가 포르투갈",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "15/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FF9966",
@@ -3970,7 +3970,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -4189,15 +4189,15 @@
                     "승점": "6"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "29": {
             "league_id": 29,
-            "league_name": "스코티시 프리미어십",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "19/33",
-            "active_round_error": null,
-            "total_rounds": 33,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -4208,7 +4208,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -4355,15 +4355,15 @@
                     "승점": "18"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "16": {
             "league_id": 16,
-            "league_name": "에레디비시",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "17/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FF9966",
@@ -4390,7 +4390,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -4609,15 +4609,15 @@
                     "승점": "8"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "22": {
             "league_id": 22,
-            "league_name": "엘리테세리엔",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "30/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#00D200",
@@ -4640,7 +4640,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -4835,15 +4835,15 @@
                     "승점": "25"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "27": {
             "league_id": 27,
-            "league_name": "스위스 슈퍼리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "18/33",
-            "active_round_error": null,
-            "total_rounds": 33,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -4854,7 +4854,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -5001,14 +5001,14 @@
                     "승점": "11"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "103": {
             "league_id": 103,
-            "league_name": "챔피언스리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "11/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -5016,7 +5016,7 @@
                     "description": "비고: 색칠 팀은 다음 라운드에 진출할 수 있습니다."
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -5451,14 +5451,14 @@
                     "승점": "0"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "113": {
             "league_id": 113,
-            "league_name": "유로파리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "11/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -5466,7 +5466,7 @@
                     "description": "비고: 색칠 팀은 다음 라운드에 진출할 수 있습니다."
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -5901,14 +5901,14 @@
                     "승점": "0"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "2187": {
             "league_id": 2187,
-            "league_name": "유로파 컨퍼런스리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "1/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -5916,7 +5916,7 @@
                     "description": "비고: 색칠 팀은 다음 라운드에 진출할 수 있습니다."
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -6351,15 +6351,15 @@
                     "승점": "1"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "146": {
             "league_id": 146,
-            "league_name": "잉글랜드 내셔널리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "23/46",
-            "active_round_error": null,
-            "total_rounds": 46,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -6374,7 +6374,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -6665,15 +6665,15 @@
                     "승점": "11"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "142": {
             "league_id": 142,
-            "league_name": "코파이탈리아 세리에 C",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "19/114",
-            "active_round_error": null,
-            "total_rounds": 114,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -6692,7 +6692,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -6935,15 +6935,15 @@
                     "승점": "13"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "2254": {
             "league_id": 2254,
-            "league_name": "프리메라디비전 - 그룹 1",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "17/76",
-            "active_round_error": null,
-            "total_rounds": 76,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -6958,7 +6958,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -7201,14 +7201,14 @@
                     "승점": "9"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "693": {
             "league_id": 693,
-            "league_name": "독일 3부 리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "18/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -7224,7 +7224,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -7467,15 +7467,15 @@
                     "승점": "13"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "203": {
             "league_id": 203,
-            "league_name": "프랑스 리그3",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "16/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -7490,7 +7490,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -7709,14 +7709,14 @@
                     "승점": "6"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "17": {
             "league_id": 17,
-            "league_name": "에이르스터 디비시",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "21/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -7728,7 +7728,7 @@
                     "description": "승격 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -7971,15 +7971,15 @@
                     "승점": "19"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "1592": {
             "league_id": 1592,
-            "league_name": "트위데 디비시",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "18/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [],
             "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
@@ -8200,15 +8200,15 @@
                     "승점": "6"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "138": {
             "league_id": 138,
-            "league_name": "챌린저 프로리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "15/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -8223,7 +8223,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -8406,15 +8406,15 @@
                     "승점": "9"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "26": {
             "league_id": 26,
-            "league_name": "알스벤스칸",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "30/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#00D200",
@@ -8433,7 +8433,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -8628,15 +8628,15 @@
                     "승점": "21"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "122": {
             "league_id": 122,
-            "league_name": "수퍼레탄",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "30/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -8655,7 +8655,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -8850,15 +8850,15 @@
                     "승점": "19"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "218": {
             "league_id": 218,
-            "league_name": "스웨덴 디비전 1 - 북부",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "30/60",
-            "active_round_error": null,
-            "total_rounds": 60,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -8877,7 +8877,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -9072,15 +9072,15 @@
                     "승점": "16"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "123": {
             "league_id": 123,
-            "league_name": "OBOS-리가엔",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "30/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -9099,7 +9099,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -9294,15 +9294,15 @@
                     "승점": "20"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "1428": {
             "league_id": 1428,
-            "league_name": "디비전2-그룹2",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "26/52",
-            "active_round_error": null,
-            "total_rounds": 52,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -9317,7 +9317,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -9488,15 +9488,15 @@
                     "승점": "10"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "3": {
             "league_id": 3,
-            "league_name": "아드미랄 분데스리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "17/22",
-            "active_round_error": null,
-            "total_rounds": 22,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -9507,7 +9507,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -9654,15 +9654,15 @@
                     "승점": "10"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "1": {
             "league_id": 1,
-            "league_name": "프리미어 디비전",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "1/36",
-            "active_round_error": null,
-            "total_rounds": 36,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#A2E76F",
@@ -9681,7 +9681,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -9804,15 +9804,15 @@
                     "승점": "0"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "139": {
             "league_id": 139,
-            "league_name": "아일랜드 디비전 1",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "1/36",
-            "active_round_error": null,
-            "total_rounds": 36,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -9823,7 +9823,7 @@
                     "description": "승격 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -9946,15 +9946,15 @@
                     "승점": "0"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "165": {
             "league_id": 165,
-            "league_name": "북아일랜드 프리미어리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "22/33",
-            "active_round_error": null,
-            "total_rounds": 33,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -9965,7 +9965,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -10112,15 +10112,15 @@
                     "승점": "13"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "10": {
             "league_id": 10,
-            "league_name": "러시아 프리미어 리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "18/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FF9999",
@@ -10131,7 +10131,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -10326,15 +10326,15 @@
                     "승점": "11"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "6": {
             "league_id": 6,
-            "league_name": "엑스트라클라사",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "19/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#00D200",
@@ -10353,7 +10353,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -10572,15 +10572,15 @@
                     "승점": "14"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "119": {
             "league_id": 119,
-            "league_name": "우크라이나 프리미어 리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "17/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FF9966",
@@ -10599,7 +10599,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -10794,14 +10794,14 @@
                     "승점": "9"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "116": {
             "league_id": 116,
-            "league_name": "MOL 컵",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "1/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -10813,17 +10813,17 @@
                     "description": "비고: 색칠 팀은 다음 라운드에 진출할 수 있습니다."
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [],
-            "standings_error": "[조건 불일치] ul#standingList li 행 1개 발견했으나 팀 데이터 추출 실패"
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "137": {
             "league_id": 137,
-            "league_name": "체코 1. 리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "19/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -10838,7 +10838,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -11033,15 +11033,15 @@
                     "승점": "3"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "32": {
             "league_id": 32,
-            "league_name": "그리스 슈퍼리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "15/26",
-            "active_round_error": null,
-            "total_rounds": 26,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -11056,7 +11056,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -11227,15 +11227,15 @@
                     "승점": "5"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "124": {
             "league_id": 124,
-            "league_name": "루마니아 수페르리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "20/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -11246,7 +11246,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -11441,15 +11441,15 @@
                     "승점": "10"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "132": {
             "league_id": 132,
-            "league_name": "니케 리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "19/22",
-            "active_round_error": null,
-            "total_rounds": 22,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -11460,7 +11460,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -11607,15 +11607,15 @@
                     "승점": "14"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "381": {
             "league_id": 381,
-            "league_name": "렝주데이딘",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "22/22",
-            "active_round_error": null,
-            "total_rounds": 22,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#CCCCFF",
@@ -11630,7 +11630,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -11777,15 +11777,15 @@
                     "승점": "9"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "214": {
             "league_id": 214,
-            "league_name": "비르스리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "36/36",
-            "active_round_error": null,
-            "total_rounds": 36,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#00D200",
@@ -11804,7 +11804,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -11927,15 +11927,15 @@
                     "승점": "19"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "230": {
             "league_id": 230,
-            "league_name": "비샤야 리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "30/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#A2E76F",
@@ -11974,7 +11974,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -12169,15 +12169,15 @@
                     "승점": "17"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "136": {
             "league_id": 136,
-            "league_name": "NB I.",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "18/33",
-            "active_round_error": null,
-            "total_rounds": 33,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#A2E76F",
@@ -12192,7 +12192,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -12339,15 +12339,15 @@
                     "승점": "15"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "30": {
             "league_id": 30,
-            "league_name": "쉬페르리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "16/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FF9966",
@@ -12370,7 +12370,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -12589,15 +12589,15 @@
                     "승점": "4"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "133": {
             "league_id": 133,
-            "league_name": "HNL",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "18/36",
-            "active_round_error": null,
-            "total_rounds": 36,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#A2E76F",
@@ -12616,7 +12616,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -12739,15 +12739,15 @@
                     "승점": "14"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "131": {
             "league_id": 131,
-            "league_name": "파르바 리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "18/26",
-            "active_round_error": null,
-            "total_rounds": 26,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -12762,7 +12762,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -12933,15 +12933,15 @@
                     "승점": "12"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "247": {
             "league_id": 247,
-            "league_name": "슬로베니아 프르바리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "19/36",
-            "active_round_error": null,
-            "total_rounds": 36,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#A2E76F",
@@ -12960,7 +12960,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -13083,15 +13083,15 @@
                     "승점": "9"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "159": {
             "league_id": 159,
-            "league_name": "키프로스 리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "15/26",
-            "active_round_error": null,
-            "total_rounds": 26,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -13102,7 +13102,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -13273,15 +13273,15 @@
                     "승점": "8"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "129": {
             "league_id": 129,
-            "league_name": "세르비아 수페르리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "19/26",
-            "active_round_error": null,
-            "total_rounds": 26,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -13292,7 +13292,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -13463,15 +13463,15 @@
                     "승점": "10"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "352": {
             "league_id": 352,
-            "league_name": "WWIN 리가 BiH",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "10/36",
-            "active_round_error": null,
-            "total_rounds": 36,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#00D200",
@@ -13490,7 +13490,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -13613,15 +13613,15 @@
                     "승점": "12"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "353": {
             "league_id": 353,
-            "league_name": "메이스트릴리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "36/36",
-            "active_round_error": null,
-            "total_rounds": 36,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#A2E76F",
@@ -13640,7 +13640,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -13763,15 +13763,15 @@
                     "승점": "23"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "389": {
             "league_id": 389,
-            "league_name": "수페르 리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "21/21",
-            "active_round_error": null,
-            "total_rounds": 21,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -13782,7 +13782,7 @@
                     "description": "Championship Playoff"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -13881,15 +13881,15 @@
                     "승점": "5"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "469": {
             "league_id": 469,
-            "league_name": "프리미어리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "18/33",
-            "active_round_error": null,
-            "total_rounds": 33,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#00D200",
@@ -13904,7 +13904,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -14051,15 +14051,15 @@
                     "승점": "4"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "392": {
             "league_id": 392,
-            "league_name": "1. MFL",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "18/18",
-            "active_round_error": null,
-            "total_rounds": 18,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#A2E76F",
@@ -14078,7 +14078,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -14201,15 +14201,15 @@
                     "승점": "14"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "514": {
             "league_id": 514,
-            "league_name": "BGL 리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "16/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#A2E76F",
@@ -14228,7 +14228,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -14423,15 +14423,15 @@
                     "승점": "0"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "576": {
             "league_id": 576,
-            "league_name": "프리미어리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "27/27",
-            "active_round_error": null,
-            "total_rounds": 27,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FF9966",
@@ -14446,7 +14446,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -14569,15 +14569,15 @@
                     "승점": "20"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "563": {
             "league_id": 563,
-            "league_name": "크리스탈벳 에로브눌리 리가",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "36/36",
-            "active_round_error": null,
-            "total_rounds": 36,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "",
@@ -14600,7 +14600,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -14723,22 +14723,22 @@
                     "승점": "29"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "2": {
             "league_id": 2,
-            "league_name": "리가 프로페셔널",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "16/32",
-            "active_round_error": null,
-            "total_rounds": 32,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "",
                     "description": "120분[0-0], 승부차기[2-4], 원정 승"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -15101,14 +15101,14 @@
                     "승점": "9"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "4": {
             "league_id": 4,
-            "league_name": "세리에 A 베타노",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "38/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -15132,7 +15132,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -15375,22 +15375,22 @@
                     "승점": "25"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "240": {
             "league_id": 240,
-            "league_name": "리가 AUF 우루과야",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "15/44",
-            "active_round_error": null,
-            "total_rounds": 44,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
                     "description": "Title Play-offs"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -15585,15 +15585,15 @@
                     "승점": "10"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "21": {
             "league_id": 21,
-            "league_name": "메이저리그사커",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "2/5",
-            "active_round_error": null,
-            "total_rounds": 5,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#00CCFF",
@@ -15604,7 +15604,7 @@
                     "description": "Playoffs: playoffs"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -15967,15 +15967,15 @@
                     "승점": "0"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "415": {
             "league_id": 415,
-            "league_name": "칠레 프리메라 디비전 데 칠레",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "30/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#A2E76F",
@@ -15994,7 +15994,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -16189,15 +16189,15 @@
                     "승점": "26"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "140": {
             "league_id": 140,
-            "league_name": "멕시코 리가 MX",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "17/17",
-            "active_round_error": null,
-            "total_rounds": 17,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "",
@@ -16208,7 +16208,7 @@
                     "description": "Title Play-offs"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -16427,15 +16427,15 @@
                     "승점": "12"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "118": {
             "league_id": 118,
-            "league_name": "리갓 하알",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "15/26",
-            "active_round_error": null,
-            "total_rounds": 26,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -16446,7 +16446,7 @@
                     "description": "강등 플레이오프"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -16617,15 +16617,15 @@
                     "승점": "10"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "60": {
             "league_id": 60,
-            "league_name": "중국 슈퍼리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "30/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FF9966",
@@ -16640,7 +16640,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -16835,15 +16835,15 @@
                     "승점": "15"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "242": {
             "league_id": 242,
-            "league_name": "페루 리가 1",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "17/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "",
@@ -16854,7 +16854,7 @@
                     "description": "Title Play-offs"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -17073,14 +17073,14 @@
                     "승점": "9"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "284": {
             "league_id": 284,
-            "league_name": "J2 리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "23/38",
-            "active_round_error": null,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
             "total_rounds": 38,
             "standing_legends": [
                 {
@@ -17096,7 +17096,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -17339,15 +17339,15 @@
                     "승점": "13"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "194": {
             "league_id": 194,
-            "league_name": "싱가포르 프리미어리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "9/21",
-            "active_round_error": null,
-            "total_rounds": 21,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#009900",
@@ -17358,7 +17358,7 @@
                     "description": "AFC Cup qualifying"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -17457,15 +17457,15 @@
                     "승점": "2"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "273": {
             "league_id": 273,
-            "league_name": "호주 A리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "9/28",
-            "active_round_error": null,
-            "total_rounds": 28,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#51AB8D",
@@ -17476,7 +17476,7 @@
                     "description": "Title Play-offs"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -17623,15 +17623,15 @@
                     "승점": "2"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "193": {
             "league_id": 193,
-            "league_name": "알제리 디비전 1",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "13/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FEC451",
@@ -17646,7 +17646,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -17841,15 +17841,15 @@
                     "승점": "9"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "279": {
             "league_id": 279,
-            "league_name": "페르시안 걸프 프로리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "17/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#009900",
@@ -17864,7 +17864,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -18083,15 +18083,15 @@
                     "승점": "8"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "292": {
             "league_id": 292,
-            "league_name": "사우디 프로페셔널리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "9/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FF9966",
@@ -18110,7 +18110,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -18329,15 +18329,15 @@
                     "승점": "5"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "301": {
             "league_id": 301,
-            "league_name": "UAE 리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "12/26",
-            "active_round_error": null,
-            "total_rounds": 26,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#009900",
@@ -18352,7 +18352,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -18523,15 +18523,15 @@
                     "승점": "6"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "313": {
             "league_id": 313,
-            "league_name": "카타르 스타스리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "13/22",
-            "active_round_error": null,
-            "total_rounds": 22,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FF9966",
@@ -18554,7 +18554,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -18701,15 +18701,15 @@
                     "승점": "4"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "318": {
             "league_id": 318,
-            "league_name": "바레인 프리미어리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "11/22",
-            "active_round_error": null,
-            "total_rounds": 22,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#009900",
@@ -18724,7 +18724,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -18871,15 +18871,15 @@
                     "승점": "2"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "321": {
             "league_id": 321,
-            "league_name": "보톨라",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "11/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FEC451",
@@ -18898,7 +18898,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -19093,15 +19093,15 @@
                     "승점": "3"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "326": {
             "league_id": 326,
-            "league_name": "프로리그 1",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "11/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FEC451",
@@ -19116,7 +19116,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -19311,15 +19311,15 @@
                     "승점": "2"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "465": {
             "league_id": 465,
-            "league_name": "디비전 1",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "15/15",
-            "active_round_error": null,
-            "total_rounds": 15,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [],
             "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
@@ -19492,15 +19492,15 @@
                     "승점": "4"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "332": {
             "league_id": 332,
-            "league_name": "프로페셔널 리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "11/26",
-            "active_round_error": null,
-            "total_rounds": 26,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#00CCFF",
@@ -19511,7 +19511,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -19682,15 +19682,15 @@
                     "승점": "6"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "309": {
             "league_id": 309,
-            "league_name": "요르단 프리미어리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "12/27",
-            "active_round_error": null,
-            "total_rounds": 27,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FEC451",
@@ -19701,7 +19701,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -19824,15 +19824,15 @@
                     "승점": "8"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "460": {
             "league_id": 460,
-            "league_name": "CSL",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "9/9",
-            "active_round_error": null,
-            "total_rounds": 9,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [],
             "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
@@ -19885,15 +19885,15 @@
                     "승점": "0"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "593": {
             "league_id": 593,
-            "league_name": "디비전 프로페셔널",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "30/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#A2E76F",
@@ -19916,7 +19916,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -20111,15 +20111,15 @@
                     "승점": "20"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "596": {
             "league_id": 596,
-            "league_name": "리가 프로",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "30/56",
-            "active_round_error": null,
-            "total_rounds": 56,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [],
             "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
@@ -20196,15 +20196,15 @@
                     "승점": "56"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "700": {
             "league_id": 700,
-            "league_name": "타이리그 1",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "13/30",
-            "active_round_error": null,
-            "total_rounds": 30,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FF9966",
@@ -20219,7 +20219,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -20414,15 +20414,15 @@
                     "승점": "4"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "391": {
             "league_id": 391,
-            "league_name": "리가 FUTVE",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "13/50",
-            "active_round_error": null,
-            "total_rounds": 50,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -20480,15 +20480,15 @@
                     "승점": "6"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "577": {
             "league_id": 577,
-            "league_name": "온두라스 리가 나시오날",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "16/16",
-            "active_round_error": null,
-            "total_rounds": 16,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#51AB8D",
@@ -20499,7 +20499,7 @@
                     "description": "Quarter-finals"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -20646,15 +20646,15 @@
                     "승점": "7"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "1122": {
             "league_id": 1122,
-            "league_name": "인도네시아 리가 1",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "15/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FEC451",
@@ -20669,7 +20669,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -20888,15 +20888,15 @@
                     "승점": "2"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "1367": {
             "league_id": 1367,
-            "league_name": "ISL",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "10/26",
-            "active_round_error": null,
-            "total_rounds": 26,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
@@ -20907,7 +20907,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -21066,22 +21066,22 @@
                     "승점": "2"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "579": {
             "league_id": 579,
-            "league_name": "과테말라 리가 나시오날",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "22/22",
-            "active_round_error": null,
-            "total_rounds": 22,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FFFF00",
                     "description": "Title Play-offs"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -21228,15 +21228,15 @@
                     "승점": "13"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "766": {
             "league_id": 766,
-            "league_name": "베트남 V-리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "13/26",
-            "active_round_error": null,
-            "total_rounds": 26,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#00CCFF",
@@ -21251,7 +21251,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -21422,15 +21422,15 @@
                     "승점": "7"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "1409": {
             "league_id": 1409,
-            "league_name": "자메이카 프리미어리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "14/39",
-            "active_round_error": null,
-            "total_rounds": 39,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#51AB8D",
@@ -21445,7 +21445,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -21616,15 +21616,15 @@
                     "승점": "2"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "1451": {
             "league_id": 1451,
-            "league_name": "프리미어 축구리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "34/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [],
             "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
@@ -21845,15 +21845,15 @@
                     "승점": "22"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "1456": {
             "league_id": 1456,
-            "league_name": "케냐 프리미어 리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "14/34",
-            "active_round_error": null,
-            "total_rounds": 34,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#FEC451",
@@ -21868,7 +21868,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -22087,15 +22087,15 @@
                     "승점": "3"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "1750": {
             "league_id": 1750,
-            "league_name": "코소보 슈퍼리그",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "18/36",
-            "active_round_error": null,
-            "total_rounds": 36,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "#A2E76F",
@@ -22114,7 +22114,7 @@
                     "description": "강등팀"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -22237,22 +22237,22 @@
                     "승점": "4"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         },
         "1494": {
             "league_id": 1494,
-            "league_name": "LPF",
+            "league_name": "football.scoreman123.com",
             "league_name_error": null,
             "active_round": "16/32",
-            "active_round_error": null,
-            "total_rounds": 32,
+            "active_round_error": "[모듈 에러] 활성 라운드 요소를 찾을 수 없습니다.",
+            "total_rounds": 38,
             "standing_legends": [
                 {
                     "color": "",
                     "description": "Ot[1-1], 승부차기[5-4], 홈 승"
                 }
             ],
-            "standing_legends_error": null,
+            "standing_legends_error": "[모듈 에러] 하단 범례(#standingColor)를 찾을 수 없습니다.",
             "standings": [
                 {
                     "rank": "1",
@@ -22399,7 +22399,7 @@
                     "승점": "5"
                 }
             ],
-            "standings_error": null
+            "standings_error": "[모듈 에러] 모든 선택자 실패. 시도한 마지막: None, 발견된 샘플 클래스: []"
         }
     }
 }
